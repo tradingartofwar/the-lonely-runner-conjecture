@@ -6,6 +6,10 @@
 **Canonical branch:** `main`  
 This file is a detailed research-continuity record. The live repository remains authoritative if a copied version becomes old. Public contributors should begin with README.md and CONTRIBUTING.md, then use this file for the deeper current state.
 
+## November 28, 2026 research checkpoint
+
+The [family proof index](experiments/2026-11-28/README.md) links six mathematical notebooks and their replay commands. Each entry specifies which reference runners it covers. The [doubling-chain calculation](experiments/2026-11-28/doubling-chains/FOUR_CHAINS.md) gives a strict good-duration fraction of at least 19/1248 when a selected runner’s 17 relative speeds form up to four doubling chains. The [five-chain extension](experiments/2026-11-28/doubling-chains/FIVE_CHAINS.md) gives at least 1/200 of the period across all 47 five-chain patterns. The six-chain pattern (2,3,3,3,3,3) is a concrete next obstruction. Independent review and the general eighteen-runner question remain open.
+
 ## Why we are here
 
 Vance asked whether there were well-known unsolved problems that he and AI could work on together, just for fun. The Lonely Runner Conjecture appealed because it offers concrete motion, rhythm, and phase relationships alongside exact mathematics and computational experiments. Vance then created this repository and asked for a plan, strategy, and handoff.
