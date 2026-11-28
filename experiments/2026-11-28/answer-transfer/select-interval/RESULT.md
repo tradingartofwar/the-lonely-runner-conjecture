@@ -41,3 +41,5 @@ python audit.py
 ```
 
 The replay writes the deterministic results.json and verifies each returned time by rational distances and ordered meeting lists. The audit separately constructs every possible time at which a runner first reaches 1/N in a lap. Every nonempty feasible window starts at such a time, including singleton windows. It evaluates the distances on those times and on the prime ticks, then uses exact interval endpoints to decide which specified cells contain a passing time. The two calculations agree on all counts above. The general conjecture remains open. The publication records these bounded observations and the local arguments for review.
+
+The [follow-up on the 2,951 abstentions](remaining/RESULT.md) recovered 2,938 at other prespecified denominators and 12 more in a subsequent check at the start. The remaining nine-runner example gives a precise limit to every collision clock in that range.

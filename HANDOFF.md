@@ -12,6 +12,8 @@ The [answer-transfer archive](experiments/2026-11-28/answer-transfer/README.md) 
 
 A [speed-based interval test](experiments/2026-11-28/answer-transfer/select-interval/RESULT.md) now answers the next selection question for a bounded domain. After a reference meeting at a small rational clock, the slowest colliding speed sets the earliest opening time. The other speeds decide whether it clears the threshold before the next meeting.
 
+Follow-up scoring leaves one [nine-runner counterexample to small-clock selection](experiments/2026-11-28/answer-transfer/select-interval/remaining/RESULT.md) after checking other denominators and the synchronized start. Its first window follows the 1/17 meeting. The next question is how to predict a larger-denominator starting meeting from the input speeds.
+
 ## Why we are here
 
 Vance asked whether there were well-known unsolved problems that he and AI could work on together, just for fun. The Lonely Runner Conjecture appealed because it offers concrete motion, rhythm, and phase relationships alongside exact mathematics and computational experiments. Vance then created this repository and asked for a plan, strategy, and handoff.
