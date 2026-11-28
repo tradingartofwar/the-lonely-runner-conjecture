@@ -13,3 +13,7 @@ Research checkpoint, November 28, 2026. All runners start together on the unit c
 The notebooks include code, figures and recorded output. Run all cells in Python 3 with IPython, NumPy, Matplotlib and a C++17 compiler on the path. The three Markdown notes include self-contained Python checks. Observers in the figure use a shared classical clock. All peak heights, witness tests and reported counts use exact arithmetic.
 
 The next experiment starts with moving speeds (1,2,3,13) and (1,3,4,5,9). In each, a slower runner whose meeting is outside the interval defeats the adjacent-meeting forecast. The next question is whether that runner's time to clear can pick the correction, and what other lineups break the correction.
+
+## Follow-up result
+
+The [threshold correction](threshold-window/RESULT.md) resolves both saved misses. For the 256 held-out nine-runner lineups it recovers 484 additional passing intervals and names the two conflicting deadlines in each rejected interval. Both methods already found a witness in every held-out lineup. The remaining problem is to identify a qualifying interval without searching all of them.
