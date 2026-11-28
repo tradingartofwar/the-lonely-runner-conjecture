@@ -1,0 +1,342 @@
+{
+  "stage_order": [
+    "prime",
+    "shift_n",
+    "shift_n_minus_one"
+  ],
+  "by_runner_count": [
+    {
+      "n": 7,
+      "prime_modulus": 11,
+      "eligible": 1586,
+      "baseline_hits": 218,
+      "baseline_misses": 1368,
+      "independent_hits": {
+        "prime": 1051,
+        "shift_n": 1124,
+        "shift_n_minus_one": 567
+      },
+      "independent_abstentions": {
+        "prime": 535,
+        "shift_n": 462,
+        "shift_n_minus_one": 1019
+      },
+      "incremental_hits": {
+        "prime": 1051,
+        "shift_n": 348,
+        "shift_n_minus_one": 19
+      },
+      "pipeline_hits": 1418,
+      "pipeline_abstentions": 168,
+      "first_examples": {
+        "prime": {
+          "speeds": [
+            1,
+            2,
+            3,
+            7,
+            12,
+            15
+          ],
+          "time": "9/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "4/5",
+            "5/6"
+          ]
+        },
+        "shift_n": {
+          "speeds": [
+            1,
+            2,
+            4,
+            6,
+            14,
+            15
+          ],
+          "time": "29/98",
+          "clearance": "1/7",
+          "meeting_interval": [
+            "2/7",
+            "1/3"
+          ]
+        },
+        "baseline": {
+          "speeds": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            15
+          ],
+          "time": "1/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "1/15",
+            "2/15"
+          ]
+        },
+        "shift_n_minus_one": {
+          "speeds": [
+            2,
+            3,
+            6,
+            7,
+            12,
+            15
+          ],
+          "time": "4/21",
+          "clearance": "1/7",
+          "meeting_interval": [
+            "1/6",
+            "1/5"
+          ]
+        }
+      },
+      "first_miss": {
+        "speeds": [
+          1,
+          3,
+          7,
+          11,
+          12,
+          15
+        ],
+        "optimum": "3/13",
+        "first_optimal_time": "3/13",
+        "meeting_interval": [
+          "1/5",
+          "1/4"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "prime_modulus": 11,
+      "eligible": 5702,
+      "baseline_hits": 1177,
+      "baseline_misses": 4525,
+      "independent_hits": {
+        "prime": 3335,
+        "shift_n": 2241,
+        "shift_n_minus_one": 3586
+      },
+      "independent_abstentions": {
+        "prime": 2367,
+        "shift_n": 3461,
+        "shift_n_minus_one": 2116
+      },
+      "incremental_hits": {
+        "prime": 3335,
+        "shift_n": 870,
+        "shift_n_minus_one": 885
+      },
+      "pipeline_hits": 5090,
+      "pipeline_abstentions": 612,
+      "first_examples": {
+        "shift_n_minus_one": {
+          "speeds": [
+            1,
+            2,
+            3,
+            5,
+            8,
+            14,
+            18
+          ],
+          "time": "17/112",
+          "clearance": "1/8",
+          "meeting_interval": [
+            "1/7",
+            "1/6"
+          ]
+        },
+        "shift_n": {
+          "speeds": [
+            1,
+            2,
+            3,
+            5,
+            14,
+            16,
+            18
+          ],
+          "time": "17/128",
+          "clearance": "1/8",
+          "meeting_interval": [
+            "1/8",
+            "1/7"
+          ]
+        },
+        "prime": {
+          "speeds": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            10,
+            18
+          ],
+          "time": "9/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "4/5",
+            "5/6"
+          ]
+        },
+        "baseline": {
+          "speeds": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            18
+          ],
+          "time": "1/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "1/18",
+            "1/9"
+          ]
+        }
+      },
+      "first_miss": {
+        "speeds": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          18
+        ],
+        "optimum": "2/13",
+        "first_optimal_time": "3/13",
+        "meeting_interval": [
+          "2/9",
+          "1/4"
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "prime_modulus": 11,
+      "eligible": 26934,
+      "baseline_hits": 2429,
+      "baseline_misses": 24505,
+      "independent_hits": {
+        "prime": 9919,
+        "shift_n": 19947,
+        "shift_n_minus_one": 13868
+      },
+      "independent_abstentions": {
+        "prime": 17015,
+        "shift_n": 6987,
+        "shift_n_minus_one": 13066
+      },
+      "incremental_hits": {
+        "prime": 9919,
+        "shift_n": 12926,
+        "shift_n_minus_one": 1918
+      },
+      "pipeline_hits": 24763,
+      "pipeline_abstentions": 2171,
+      "first_examples": {
+        "shift_n": {
+          "speeds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            18,
+            21
+          ],
+          "time": "91/162",
+          "clearance": "1/9",
+          "meeting_interval": [
+            "5/9",
+            "4/7"
+          ]
+        },
+        "prime": {
+          "speeds": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            18,
+            20
+          ],
+          "time": "9/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "4/5",
+            "5/6"
+          ]
+        },
+        "shift_n_minus_one": {
+          "speeds": [
+            1,
+            2,
+            3,
+            5,
+            9,
+            16,
+            18,
+            21
+          ],
+          "time": "19/144",
+          "clearance": "1/9",
+          "meeting_interval": [
+            "1/8",
+            "1/7"
+          ]
+        },
+        "baseline": {
+          "speeds": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            18,
+            19
+          ],
+          "time": "1/11",
+          "clearance": "2/11",
+          "meeting_interval": [
+            "1/18",
+            "2/19"
+          ]
+        }
+      },
+      "first_miss": {
+        "speeds": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          18,
+          21
+        ],
+        "optimum": "3/19",
+        "first_optimal_time": "3/19",
+        "meeting_interval": [
+          "1/7",
+          "1/6"
+        ]
+      }
+    }
+  ]
+}

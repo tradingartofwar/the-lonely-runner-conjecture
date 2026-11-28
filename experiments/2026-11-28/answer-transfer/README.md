@@ -17,3 +17,5 @@ The next experiment starts with moving speeds (1,2,3,13) and (1,3,4,5,9). In eac
 ## Follow-up result
 
 The [threshold correction](threshold-window/RESULT.md) resolves both saved misses. For the 256 held-out nine-runner lineups it recovers 484 additional passing intervals and names the two conflicting deadlines in each rejected interval. Both methods already found a witness in every held-out lineup. The remaining problem is to identify a qualifying interval without searching all of them.
+
+The [speed-only selection test](select-interval/RESULT.md) finds a qualifying interval in 31,271 of 34,222 grid-obstructed lineups using the speeds alone. An independent full-period calculation also finds witnesses for all 2,951 misses. The report gives the fixed rule, exact examples, and a structured 1,000-runner witness.

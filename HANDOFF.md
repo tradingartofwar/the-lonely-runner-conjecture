@@ -10,6 +10,8 @@ This file is a detailed research-continuity record. The live repository remains 
 
 The [answer-transfer archive](experiments/2026-11-28/answer-transfer/README.md) records solved examples, the proposed reconstruction from four-runner subraces, inherited safe windows, and exact meeting-schedule tests. It includes the original counterexamples and the outstanding general lower-bound question.
 
+A [speed-based interval test](experiments/2026-11-28/answer-transfer/select-interval/RESULT.md) now answers the next selection question for a bounded domain. After a reference meeting at a small rational clock, the slowest colliding speed sets the earliest opening time. The other speeds decide whether it clears the threshold before the next meeting.
+
 ## Why we are here
 
 Vance asked whether there were well-known unsolved problems that he and AI could work on together, just for fun. The Lonely Runner Conjecture appealed because it offers concrete motion, rhythm, and phase relationships alongside exact mathematics and computational experiments. Vance then created this repository and asked for a plan, strategy, and handoff.
