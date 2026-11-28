@@ -21,3 +21,5 @@ The [threshold correction](threshold-window/RESULT.md) resolves both saved misse
 The [speed-only selection test](select-interval/RESULT.md) finds a qualifying interval in 31,271 of 34,222 grid-obstructed lineups using the speeds alone. An independent full-period calculation also finds witnesses for all 2,951 misses. The report gives the fixed rule, exact examples, and a structured 1,000-runner witness.
 
 The [prime-factor comparison archive](prime-comparison/README.md) preserves the three Möbius studies and the runner-transfer review, including their original frozen checks and failed forecasts.
+
+The [earlier 18- and 19-runner findings and evidence](../RESEARCH_PACKET.md) include the moved-corner, prime-grid and two-newcomer tests. The [six family notebooks and doubling-chain arguments](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/7) are available in their original review.

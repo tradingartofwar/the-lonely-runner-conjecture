@@ -1,0 +1,2967 @@
+{
+  "counts": {
+    "binary-lifts": {
+      "roles": 128,
+      "any_grid_witness": 126,
+      "five_prime_witness": 120
+    },
+    "square-of-31": {
+      "roles": 128,
+      "any_grid_witness": 108,
+      "five_prime_witness": 108
+    },
+    "all-grid-collisions": {
+      "roles": 128,
+      "any_grid_witness": 0,
+      "five_prime_witness": 0
+    }
+  },
+  "lineups": [
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "19": 2,
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8,
+          "first_numerators": {
+            "19": 2,
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 9,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 10,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 12,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 13,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 15,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        24
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "23": 2,
+            "961": 83
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "19": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 25,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 26,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 27,
+          "first_numerators": {
+            "19": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 28,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 29,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 30,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 31,
+          "first_numerators": {
+            "23": 2,
+            "961": 83
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        40
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 3,
+            "31": 4,
+            "961": 74
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "19": 2,
+            "29": 4,
+            "31": 9,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "29": 5,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 40,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 41,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 42,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 43,
+          "first_numerators": {
+            "23": 2,
+            "29": 5,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 44,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 45,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 46,
+          "first_numerators": {
+            "19": 2,
+            "29": 4,
+            "31": 9,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 47,
+          "first_numerators": {
+            "29": 3,
+            "31": 4,
+            "961": 74
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        56
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "961": 70
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "23": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "23": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 9,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "19": 2,
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 56,
+          "first_numerators": {
+            "19": 2,
+            "23": 2,
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 57,
+          "first_numerators": {
+            "29": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 58,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 59,
+          "first_numerators": {
+            "23": 9,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 60,
+          "first_numerators": {
+            "23": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 61,
+          "first_numerators": {
+            "23": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 62,
+          "first_numerators": {
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 63,
+          "first_numerators": {
+            "961": 70
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        72
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "23": 2,
+            "31": 4,
+            "961": 68
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 4,
+            "961": 69
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 5,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 3,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "19": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 72,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 73,
+          "first_numerators": {
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 74,
+          "first_numerators": {
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 75,
+          "first_numerators": {
+            "19": 2,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 76,
+          "first_numerators": {
+            "29": 3,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 77,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 5,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 78,
+          "first_numerators": {
+            "23": 2,
+            "29": 4,
+            "31": 4,
+            "961": 69
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 79,
+          "first_numerators": {
+            "23": 2,
+            "31": 4,
+            "961": 68
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        88
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2,
+            "961": 67
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "19": 2,
+            "961": 67
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 88,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 89,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 90,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 91,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 92,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 93,
+          "first_numerators": {
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 94,
+          "first_numerators": {
+            "19": 2,
+            "961": 67
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 95,
+          "first_numerators": {
+            "29": 2,
+            "961": 67
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        104
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2,
+            "31": 3,
+            "961": 66
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 2,
+            "31": 4,
+            "961": 66
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 5,
+            "31": 4,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "19": 4,
+            "23": 4,
+            "29": 4,
+            "31": 5,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 4,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 4,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "29": 3,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "29": 11,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 104,
+          "first_numerators": {
+            "29": 11,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 105,
+          "first_numerators": {
+            "29": 3,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 106,
+          "first_numerators": {
+            "23": 4,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 107,
+          "first_numerators": {
+            "23": 4,
+            "29": 4,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 108,
+          "first_numerators": {
+            "19": 4,
+            "23": 4,
+            "29": 4,
+            "31": 5,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 109,
+          "first_numerators": {
+            "29": 5,
+            "31": 4,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 110,
+          "first_numerators": {
+            "29": 2,
+            "31": 4,
+            "961": 66
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 111,
+          "first_numerators": {
+            "29": 2,
+            "31": 3,
+            "961": 66
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "binary-lifts",
+      "weights": [
+        1,
+        2,
+        4,
+        120
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2,
+            "961": 65
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 2,
+            "961": 66
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "19": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 120,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 121,
+          "first_numerators": {
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 122,
+          "first_numerators": {
+            "19": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 123,
+          "first_numerators": {
+            "23": 2,
+            "31": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 124,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 125,
+          "first_numerators": {
+            "23": 2,
+            "29": 2,
+            "961": 61
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 126,
+          "first_numerators": {
+            "29": 2,
+            "961": 66
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 127,
+          "first_numerators": {
+            "29": 2,
+            "961": 65
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        7688
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "19": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7688,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7689,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7690,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7691,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7692,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7693,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7694,
+          "first_numerators": {
+            "19": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7695,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        23064
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 11
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 5
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "19": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23064,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23065,
+          "first_numerators": {
+            "19": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23066,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23067,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23068,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23069,
+          "first_numerators": {
+            "29": 5
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23070,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 23071,
+          "first_numerators": {
+            "29": 11
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        38440
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "19": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "29": 3
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38440,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38441,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38442,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38443,
+          "first_numerators": {
+            "23": 2,
+            "29": 3
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38444,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38445,
+          "first_numerators": {
+            "19": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38446,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 38447,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        53816
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "19": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53816,
+          "first_numerators": {
+            "19": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53817,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53818,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53819,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53820,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53821,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53822,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 53823,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        69192
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "19": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69192,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69193,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69194,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69195,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69196,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69197,
+          "first_numerators": {
+            "19": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69198,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 69199,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        84568
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "19": 2,
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84568,
+          "first_numerators": {
+            "19": 2,
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84569,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84570,
+          "first_numerators": {
+            "23": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84571,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84572,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84573,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84574,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 84575,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        99944
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 11
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {
+            "23": 10,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "23": 4,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "19": 2,
+            "23": 9,
+            "29": 5
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99944,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99945,
+          "first_numerators": {
+            "23": 2,
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99946,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99947,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99948,
+          "first_numerators": {
+            "19": 2,
+            "23": 9,
+            "29": 5
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99949,
+          "first_numerators": {
+            "23": 4,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99950,
+          "first_numerators": {
+            "23": 10,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 99951,
+          "first_numerators": {
+            "29": 11
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "square-of-31",
+      "weights": [
+        1,
+        2,
+        4,
+        115320
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {
+            "19": 4,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {
+            "29": 3
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {
+            "23": 2,
+            "29": 11
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115320,
+          "first_numerators": {
+            "23": 2,
+            "29": 11
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115321,
+          "first_numerators": {
+            "23": 2,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115322,
+          "first_numerators": {
+            "29": 3
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115323,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115324,
+          "first_numerators": {
+            "19": 4,
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115325,
+          "first_numerators": {
+            "29": 4
+          },
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115326,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 115327,
+          "first_numerators": {
+            "29": 2
+          },
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        1656310408
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310408,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310409,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310410,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310411,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310412,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310413,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310414,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1656310415,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        4968931224
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931224,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931225,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931226,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931227,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931228,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931229,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931230,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4968931231,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        8281552040
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552040,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552041,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552042,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552043,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552044,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552045,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552046,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 8281552047,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        11594172856
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172856,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172857,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172858,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172859,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172860,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172861,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172862,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 11594172863,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        14906793672
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793672,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793673,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793674,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793675,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793676,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793677,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793678,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 14906793679,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        18219414488
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414488,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414489,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414490,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414491,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414492,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414493,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414494,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 18219414495,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        21532035304
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035304,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035305,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035306,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035307,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035308,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035309,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035310,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 21532035311,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    },
+    {
+      "arm": "all-grid-collisions",
+      "weights": [
+        1,
+        2,
+        4,
+        24844656120
+      ],
+      "roles": [
+        {
+          "runner": 0,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 1,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 2,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 3,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 4,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 5,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 6,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 7,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656120,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656121,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656122,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656123,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656124,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656125,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656126,
+          "first_numerators": {},
+          "control_time": "1/16"
+        },
+        {
+          "runner": 24844656127,
+          "first_numerators": {},
+          "control_time": "1/16"
+        }
+      ]
+    }
+  ]
+}
