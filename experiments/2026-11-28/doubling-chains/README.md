@@ -6,6 +6,8 @@ Fix one reference runner among 18 common-start runners on a unit track. Suppose 
 
 The estimate concerns the designated reference. Changing the reference changes the relative speeds. Independent review of the argument and the priority of this particular duration estimate are open.
 
+The [four-chain extension](FOUR_CHAINS.md) retains unequal lengths in each overlap, improves the three-chain guarantee to 8699/104832 and covers all four-chain partitions.
+
 ## Count the blocked times within one chain
 
 Write $E_m=\{t\bmod 1:\min_{0\le j<m}\|2^j t\|\le1/18\}$ and $B_m=|E_m|$. For a chain of scale $a$, the bad set is the inverse image of $E_m$ under multiplication by $a$. This preserves its measure. All interval boundaries have measure zero.
@@ -37,7 +39,7 @@ For scales from 1 to 400 all endpoints of $E_m$ are multiples of $1/M$, where $M
 
 ## Combine the chains
 
-Sort the lengths $m_1\le\cdots\le m_h$. Count the longest chain's bad times first. Each other chain adds at most its own blocked measure minus its overlap with the longest chain. The two chains both contain initial segments of length $r_i=\min(m_i,6)$, so their overlap is at least $I_{r_i}$. This counts no time twice as a guaranteed saving. Equivalently, the union lies in the anchor set together with the other sets minus the anchor. The strict good duration is at least
+Sort the lengths $m_1\le\cdots\le m_h$. Count the longest chain's bad times first. Each other chain adds at most its own blocked measure minus its overlap with the longest chain. The two chains both contain initial segments of length $r_i=\min(m_i,6)$, so their overlap is at least $I_{r_i}$. A time blocked by the anchor and two other chains is counted three times by the initial sum and twice by the subtractions. More generally, the union lies in the anchor set together with the other sets minus the anchor. The strict good duration is at least
 
 $$1-\sum_{i=1}^h B_{m_i}+\sum_{i=1}^{h-1}I_{r_i}.$$
 
@@ -59,6 +61,6 @@ Run the standard-library verifier from the repository root.
 python3 experiments/2026-11-28/doubling-chains/verify.py
 ```
 
-The script also checks scales $(2,3,13)$ at lengths $(5,6,6)$ by direct interval union. A four-chain control of lengths $(3,3,3,8)$ has estimate $-5/96$ despite positive directly measured good duration $99613/443520$ at scales $(3,5,7,11)$. This identifies exactly where using only equally long prefixes loses information. A separate calculation could use the full unequal chains in each overlap.
+The script also checks scales $(2,3,13)$ at lengths $(5,6,6)$ by direct interval union. A four-chain control of lengths $(3,3,3,8)$ has estimate $-5/96$ despite positive directly measured good duration $99613/443520$ at scales $(3,5,7,11)$. This identifies exactly where using only equally long prefixes loses information. The [follow-up calculation](FOUR_CHAINS.md) uses unequal chains to resolve all four-chain patterns.
 
 Steinerberger (2010) studies globally lacunary speed lists. Perarnau and Serra (2016) study correlations between individual runners' blocked events. The present calculation applies a similar measure question to whole finite blocks with arbitrary interlacing. The earlier repository note treats an infinite dyadic core and one extra speed. The source comparison is preliminary. [Steinerberger](https://cs.uwaterloo.ca/journals/JIS/VOL13/Steinerberger/steinerberger2.pdf) · [Perarnau and Serra](https://doi.org/10.37236/5123) · [Earlier project note](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/2d868ab19dba2f55f287ce522a661ec4e8b213f1/experiments/forced-overlap/DYADIC_EXTENSION.md)

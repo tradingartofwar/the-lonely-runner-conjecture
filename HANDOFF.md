@@ -8,7 +8,7 @@ This file is a detailed research-continuity record. The live repository remains 
 
 ## November 28, 2026 research checkpoint
 
-The [family proof index](experiments/2026-11-28/README.md) links six mathematical notebooks and their replay commands. Each entry specifies which reference runners it covers. The [doubling-chain calculation](experiments/2026-11-28/doubling-chains/README.md) gives a positive-duration bound when a selected runner’s 17 relative speeds form up to three doubling chains. Independent review and the general eighteen-runner question remain open.
+The [family proof index](experiments/2026-11-28/README.md) links six mathematical notebooks and their replay commands. Each entry specifies which reference runners it covers. The [doubling-chain calculation](experiments/2026-11-28/doubling-chains/FOUR_CHAINS.md) gives a strict good-duration fraction of at least 19/1248 when a selected runner’s 17 relative speeds form up to four doubling chains. Five chains remain open in general. Independent review and the general eighteen-runner question remain open.
 
 ## Why we are here
 

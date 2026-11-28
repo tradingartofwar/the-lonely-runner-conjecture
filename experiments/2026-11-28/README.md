@@ -10,11 +10,11 @@ All runners start together. Each reference runner may use its own time. The note
 | How far does the phase method carry outside rectangular grids? | [Three other families](notebooks/Lonely-Runner-Three-Families.ipynb) |
 | What short integer relations must an almost tight lineup satisfy? | [Working backward from tightness](notebooks/Lonely-Runner-Tightness-Forces-Structure.ipynb) |
 | What happens to a designated runner after up to six unbounded replacements in the consecutive speeds? | [Six replacements](notebooks/Lonely-Runner-Six-Unbounded-Replacements.ipynb) |
-| Can several doubling chains guarantee a positive duration at the eighteen-runner threshold? | [Three arbitrary chains, proof and exact verifier](doubling-chains/README.md) |
+| Can several doubling chains guarantee a positive duration at the eighteen-runner threshold? | [Four arbitrary chains, proof and exact verifier](doubling-chains/FOUR_CHAINS.md) |
 
 ## Reproduction
 
-Run from the repository root with Python 3.10+, NumPy and a C++17 compiler available as `g++` on the path (the notebooks specify their compiler commands). Each notebook includes its derivation, code and captured output. The replay compares each code cell's printed result with the checked-in copy. Some exhaustive searches take several minutes.
+Run from the repository root with Python 3.10+, NumPy and a C++17 compiler available as `c++` on the path (the notebooks specify their compiler commands). Each notebook includes its derivation, code and captured output. The replay compares each code cell's printed result with the checked-in copy. Some exhaustive searches take several minutes.
 
 ```sh
 for book in experiments/2026-11-28/notebooks/*.ipynb; do
