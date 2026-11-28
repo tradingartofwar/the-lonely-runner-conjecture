@@ -19,6 +19,10 @@ This additional check leaves exactly **one** lineup in the full benchmark where 
 
 For this last case the meeting at $1/17$ gives a concrete reconstruction. Speed 17 needs $1/(9\cdot17)=1/153$ more time to move $1/9$ lap. Speed 18 is also inside the forbidden zone at $1/17$, so a longer-denominator clock requires checking runners that were already close. At $1/17+1/153=10/153$, the distances in speed order have numerators $20,73,63,17,27,37,47,57$ over 153. The minimum is exactly $17/153=1/9$. This reconstruction uses the diagnosed interval. Choosing a larger-denominator meeting from the speeds before seeing the interval is the next prediction problem.
 
+## How often were the small collisions sufficient on their own?
+
+A retrospective whole-period audit also examined eligible lineups on which the prime rule had already succeeded. Counting the initial meeting and all reduced denominators through the runner count, **34,218 of 34,222** lineups had a feasible interval immediately adjacent to at least one such meeting. Four had none. Three were eight-runner lineups, with moving speeds $(1,5,6,7,16,17,19)$, $(2,5,6,7,8,17,19)$ and $(2,5,6,7,16,17,19)$. All three have a witness on the separate 11-tick clock. The fourth was the nine-runner example above. [Whole-period audit](../audit.py)
+
 ## Verification
 
 For every one of the 2,951 lineups, an independent whole-period check considered all times $(N j+1)/(Nv)$ where any speed $v$ first reaches the target after lap $j$. Every nonempty feasible component begins at such a time, including a singleton. Direct modular distances identified the feasible times. The check compared their placement in the two adjacent cells of each reduced anchor with the selector's prediction, for every denominator from 2 through $N$. All 148,650 oriented comparisons agreed. The repository's exact maximum and interval checker independently verified the first remaining example at each runner count.

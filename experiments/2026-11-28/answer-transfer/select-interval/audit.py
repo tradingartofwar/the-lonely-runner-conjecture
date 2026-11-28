@@ -25,7 +25,7 @@ def benchmark(n, p):
     # strict next meeting of each possible speed after that anchor. Array indices
     # permit a direct interval query against the whole-period set of safe times.
     anchors = {}
-    for q in (n, n - 1):
+    for q in range(2, n + 1):
         anchors[q] = []
         for a in range(1, q):
             if gcd(a, q) == 1:
@@ -42,10 +42,12 @@ def benchmark(n, p):
 
     counts = dict.fromkeys(("eligible", "all_period", "reciprocal", "prime",
                             "at_n", "at_n_minus_1", "extra_at_n",
-                            "extra_at_n_minus_1", "misses"), 0)
+                            "extra_at_n_minus_1", "misses", "no_small_adjacent",
+                            "prime_only_after_all_shifts", "no_method"), 0)
     covered = {v: sum(1 << q for q in range(2, n + 1) if v % q == 0)
                for v in speeds}
     required = sum(1 << q for q in range(2, n + 1))
+    small_clock_exceptions = []
     for row in combinations(speeds, n - 1):
         if row[-1] <= 2 * n or gcd(*row) != 1:
             continue
@@ -59,6 +61,15 @@ def benchmark(n, p):
         prime_ok = bool(feasible & prime)
         n_ok = has_adjacent_window(n, row, feasible)
         smaller_ok = has_adjacent_window(n - 1, row, feasible)
+        start_ok = bool(feasible & ((1 << bisect_left(times, F(1, max(row)))) - 1))
+        any_small = n_ok or smaller_ok or start_ok or any(
+            has_adjacent_window(q, row, feasible) for q in range(2, n - 1)
+        )
+        if not any_small:
+            small_clock_exceptions.append(row)
+        counts["no_small_adjacent"] += not any_small
+        counts["prime_only_after_all_shifts"] += prime_ok and not any_small
+        counts["no_method"] += not (prime_ok or any_small)
         counts["eligible"] += 1
         counts["all_period"] += bool(feasible)
         counts["reciprocal"] += bool(feasible & reciprocal)
@@ -68,7 +79,7 @@ def benchmark(n, p):
         counts["extra_at_n"] += n_ok and not prime_ok
         counts["extra_at_n_minus_1"] += smaller_ok and not (prime_ok or n_ok)
         counts["misses"] += not (prime_ok or n_ok or smaller_ok)
-    return counts
+    return {**counts, "small_clock_exceptions": small_clock_exceptions}
 
 
 if __name__ == "__main__":
