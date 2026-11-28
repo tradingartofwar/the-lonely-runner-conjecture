@@ -6,6 +6,10 @@
 **Canonical branch:** `main`  
 This file is a detailed research-continuity record. The live repository remains authoritative if a copied version becomes old. Public contributors should begin with README.md and CONTRIBUTING.md, then use this file for the deeper current state.
 
+## November 28, 2026 · What transfers between runner lineups
+
+The [answer-transfer archive](experiments/2026-11-28/answer-transfer/README.md) records solved examples, the proposed reconstruction from four-runner subraces, inherited safe windows, and exact meeting-schedule tests. It includes the original counterexamples and the outstanding general lower-bound question.
+
 ## Why we are here
 
 Vance asked whether there were well-known unsolved problems that he and AI could work on together, just for fun. The Lonely Runner Conjecture appealed because it offers concrete motion, rhythm, and phase relationships alongside exact mathematics and computational experiments. Vance then created this repository and asked for a plan, strategy, and handoff.
