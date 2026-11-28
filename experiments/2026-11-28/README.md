@@ -10,6 +10,7 @@ All runners start together. Each reference runner may use its own time. The note
 | How far does the phase method carry outside rectangular grids? | [Three other families](notebooks/Lonely-Runner-Three-Families.ipynb) |
 | What short integer relations must an almost tight lineup satisfy? | [Working backward from tightness](notebooks/Lonely-Runner-Tightness-Forces-Structure.ipynb) |
 | What happens to a designated runner after up to six unbounded replacements in the consecutive speeds? | [Six replacements](notebooks/Lonely-Runner-Six-Unbounded-Replacements.ipynb) |
+| Can several doubling chains guarantee a positive duration at the eighteen-runner threshold? | [Three arbitrary chains, proof and exact verifier](doubling-chains/README.md) |
 
 ## Reproduction
 
