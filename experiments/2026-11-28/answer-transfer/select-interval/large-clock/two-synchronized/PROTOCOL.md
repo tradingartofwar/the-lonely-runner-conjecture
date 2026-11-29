@@ -1,0 +1,9 @@
+# A second test with two synchronized opponents
+
+The original fresh benchmark yielded only three abstentions from the previous prime-and-small-collision rule. This separate stress design was fixed after seeing that number and before drawing or scoring this panel. Keep the larger-clock predictors and their budgets unchanged.
+
+For N=7,8,9,10,11 let L=lcm(1,…,N) and p be the smallest prime above N. Include the two moving speeds L and pL in every lineup. At every reduced clock a/q with q≤N those two runners meet the observer. Until the faster runner returns, the slower one cannot clear 1/N because p>N. Reflection handles the preceding meeting interval; the same argument covers the synchronized start. Every nonzero p-grid tick collides with speed pL. These inputs force abstention by every stage of the previous rule.
+
+For each N use Python random.Random(2912000+N). Keep the first 64 distinct sorted tuples of N−3 freely sampled speeds from 1 through 10N with gcd of the full moving list equal to one. Combine each with L and pL to obtain N−1 moving speeds. Score all 320 lineups separately from the first benchmark. Report success at zero through three jumps, the two-cell and extreme-speed controls, and full-union successes. Preserve the first complete miss at each N with its true earliest witness if any. Report any unsafe answer or wrong first-witness prediction as an error.
+
+For the separate oracle, obtain the closed feasible windows of the small speeds at fixed target 1/N. In the coordinate u=L t mod 1, the two synchronized speeds have phases u and p u. Compute their closed feasible windows over one u period, then intersect their periodic copies with each small-speed window. This exactly determines the earliest witness or proves absence within the lineup. All intervals are closed, including singletons. The benchmark is deliberately structured and does not estimate a rate for arbitrary lineups.

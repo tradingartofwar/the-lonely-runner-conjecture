@@ -1,0 +1,5 @@
+# Constructed controls for the frozen prime fallback
+
+Input schedule fixed before running this panel. Use all sixteen subset-sum runners. Test in order the five primes 17,19,23,29,31 and 961. Physical test is nearest-integer distance ≥1/16 against every opponent at the given rational time. Score a grid as a hit if any nonzero numerator works. These are constructed controls distinct from the ordinary withheld panel; the rules to generate them are public.
+
+Use eight odd factors j=1,3,…,15. In each of three arms set weights (1,2,4,8*j*K) where K=1, 961, or 17*19*23*29*961. The three arms include a consecutive baseline, a collision specific to 31 and its square, and collisions across the full menu. Since K and j are odd, every set has all sixteen distinct residues modulo 16 and every role must clear at 1/16. On the last arm a toggled weight makes each runner collide on every tested grid. Keep all cases, failures and the positive control. This panel measures failure mechanisms only; it cannot estimate prevalence.

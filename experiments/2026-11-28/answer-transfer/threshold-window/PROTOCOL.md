@@ -1,0 +1,7 @@
+# Threshold repair test
+
+Frozen after replaying the two existing endpoint-only misses and choosing the rational interval test, before computing any score for this batch. The case generation below is separate from the worked examples.
+
+Use eight moving speeds and runner zero, so the clearance target is 1/9. Draw 256 distinct primitive lineups, each an eight-element subset of 1 through 40 with at least one speed above 16. Use Python random.Random(28112026), sorted samples without replacement, discard repeated lineups or those failing either condition. Check every meeting-free interval in a full period, retaining singleton windows. Each interval counts once, including its reflected partner.
+
+First balance the slowest runners meeting at the immediate left and right endpoints and test all speeds at that time. For the repair, compute the last time any runner first clears the threshold in this lap cell and the first time any runner ceases to clear it. If the bounds overlap, move the forecast to the nearest point of that closed intersection. Otherwise report the two speeds defining the incompatible bounds. Compare each complete predicted interval with the independent closed-interval intersection in the repository checker. Record endpoint-forecast passes, rescued good cells, cells certified empty, singleton windows and whole-lineup successes. Any wrong interval, witness or rejection invalidates the audit. This tests the implementation; validity across all possible cells follows from the interval argument.
