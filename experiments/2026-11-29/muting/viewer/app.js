@@ -3,6 +3,7 @@
   const cases={
     six:{s:[1,3,4,6,18,24],muted:[1,6],startActive:true,t:[3,7],muteTime:[6,7],note:'Start at 3/7: four opponents are exactly 2/7 away. Double the time. Only speeds 1 and 6 are now closer than 3/7. Muting them raises the full-period peak to 3/7.'},
     nine:{s:[1,3,4,6,10,15,18,24,25],muted:[1,6,15],startActive:true,t:[3,7],muteTime:[6,7],note:'Start at 3/7: six opponents are exactly 2/7 away. Double the time to see speeds 1, 6 and 15 take their place near zero. Mute those three to expose the new peak at 6/7.'},
+    exchange:{s:[1,3,4,6,10,13,18,24,25],muted:[1,6,13],startActive:true,t:[8,23],muteTime:[6,7],note:'Every pair mute preserves the peak of 2/7. Mute 1, 6 and 13 to reach 3/7 at time 6/7.'},
     triple:{s:[1,2,4,5,7,8],muted:[1,2,4],t:[1,13],note:'In this race every single and every pair mute keeps the full-period peak at 1/3. Mute speeds 1, 2 and 4 together, then inspect 1/13.'},
     pair:{s:[1,3,8,10],muted:[1,10],t:[2,11],note:'Speeds 1 and 10 flank zero at 2/11. Either one alone keeps the peak at 4/11. Mute both to see the opening between speeds 3 and 8.'},
     tight:{s:[1,4,5,6,7,11,13],muted:[],t:[1,8],note:'The original best clearance is exactly 1/8. Each single mute exposes more room somewhere in the period. Try speed 4, then inspect the revised peak.'},
@@ -17,9 +18,17 @@
     parent.append(n);return n;
   }
   const fmt=x=>x===null?'—':M.label(x);
-  function load(key) {
+  function load(key, selectedTime, selectedMutes) {
     c=cases[key];threshold=M.frac(1,c.s.length+1);times=M.events(c.s);
-    base=M.analyze(c.s,times,threshold);mutes=new Set(c.startActive?[]:c.muted);t=c.t;
+    base=M.analyze(c.s,times,threshold);mutes=new Set(selectedMutes ?? (c.startActive?[]:c.muted));t=selectedTime ?? c.t;
+    $('race').value=key;
+    $('teams').hidden=key!=='nine' && key!=='exchange';
+    if (!$('teams').hidden) {
+      $('swap').textContent=key==='nine'?'Replace 15 with 13':'Replace 13 with 15';
+      $('teamReason').textContent=key==='nine'
+        ? 'With speed 15, each of these teams covers the whole period: (1, 3, 4), (6, 18, 24) and (10, 15, 25).'
+        : 'At 8/23, speeds 3, 6 and 18 need different teams. At 5/14, speed 25 must take the same team as 18. At 7/16, both 18 and 25 must cover different teams.';
+    }
     $('reading').textContent=c.note;$('timeError').textContent='';update();
   }
   function update() {
@@ -39,6 +48,12 @@
   function inspect(time){
     t=time;$('selectedTime').textContent=fmt(t);$('exactTime').value=fmt(t);$('timeError').textContent='';
     $('hereOld').textContent=fmt(M.clearance(c.s,t));$('hereNew').textContent=fmt(M.clearance(active,t));
+    if (!$('teams').hidden) {
+      $('closeSpeeds').textContent=c.s.filter(v=>M.compare(M.distance(v,t),base.best)<=0).join(', ');
+      for (const button of $('witnessTimes').children) {
+        button.setAttribute('aria-pressed', String(button.textContent===fmt(t)));
+      }
+    }
     const peaks=$('peaks');peaks.replaceChildren();
     if(!revised.best)peaks.textContent='Restore an opponent to measure clearance.';
     for(const p of revised.peaks){
@@ -138,6 +153,15 @@
       }
     }
   }
+  for (const button of $('witnessTimes').children) {
+    const [n,d]=button.textContent.split('/').map(Number);
+    button.onclick=()=>inspect(M.frac(n,d));
+  }
+  $('swap').onclick=()=>{
+    const [oldSpeed,newSpeed]=c===cases.nine?[15,13]:[13,15];
+    const selectedMutes=Array.from(mutes, v=>v===oldSpeed?newSpeed:v);
+    load(oldSpeed===15?'exchange':'nine',t,selectedMutes);
+  };
   $('race').onchange=e=>load(e.target.value);$('reset').onclick=()=>{mutes.clear();update();};
   $('example').onclick=()=>{mutes=new Set(c.muted);t=c.muteTime||c.t;update();};
   $('doubleTime').onclick=()=>inspect(M.frac(2*t[0]%t[1],t[1]));

@@ -69,10 +69,12 @@ All four strongest six-speed cases in this box have original peak $1/3$. This is
 
 The [follow-up proof and exhaustive six-speed census](below-third/README.md) settle this question. Below $1/3$, protecting the peak against any two mutes needs at least nine opponents. At $3/7$ in a nine-opponent example, six runners sit exactly $2/7$ from the observer. Double the clock and all six are $3/7$ away. The three different runners that now block the opening form an improving mute set of minimum size. The six- and nine-opponent presets let you replay that comparison.
 
+The [three-instant comparison](below-third/trio-cover/README.md) changes speed 15 to 13 in the nine-opponent example. The two races have identical full-period peak heights and times. Only one can assign the task of covering the entire period to three separate trios. The display lets you switch that one speed while keeping the selected time and mutes.
+
 ## Using and checking the display
 
 The display opens at the triple's first new peak. Tap a runner chip or track marker to mute or restore it. Tap a revised peak on the curve or select its fraction to see exact positions and distances. Muted runners remain visible in gray. The two strips show all original-threshold windows, including isolated instants as diamonds. The race menu includes the Mission Control pair and the sixteen-runner equality example. The empty active set is shown as undefined.
 
-The browser uses all distance corners $k/(2v)$, crossings $k/(u+v)$ or $k/|u-v|$, and original-threshold crossings. Between consecutive events both clearance curves are affine. Arithmetic uses integers and reduced fractions for these small presets; conversion to floating point is for drawing. The Python comparison checks full peak lists and all closed threshold windows for 787 display states against the repository checker, including every mute combination for the paired six- and nine-opponent examples.
+The browser uses all distance corners $k/(2v)$, crossings $k/(u+v)$ or $k/|u-v|$, and original-threshold crossings. Between consecutive events both clearance curves are affine. Arithmetic uses integers and reduced fractions for these small presets; conversion to floating point is for drawing. The Python comparison checks full peak lists and all closed threshold windows for 1,299 display states against the repository checker, including every mute combination for the paired six- and nine-opponent examples.
 
 From this directory run `python study.py` and `python compare_viewer.py` (the latter requires Node). Open `viewer/index.html` for the offline display or use the hosted lab.
