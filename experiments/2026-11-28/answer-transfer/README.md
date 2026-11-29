@@ -25,3 +25,5 @@ The [prime-factor comparison archive](prime-comparison/README.md) preserves the 
 The [earlier 18- and 19-runner findings and evidence](../RESEARCH_PACKET.md) include the moved-corner, prime-grid and two-newcomer tests. The [six family notebooks and doubling-chain arguments](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/7) are available in their original review.
 
 The [follow-up on the missed lineups](select-interval/remaining/RESULT.md) identifies one nine-runner lineup that defeats the prime rule and every cell adjacent to a collision of denominator at most nine, including the start. Its first window opens after the meeting at 1/17.
+
+The [larger-clock experiment](select-interval/large-clock/RESULT.md) selects the 1/17 meeting directly from the nine-runner speeds. It gives a first-witness formula for an explicit family through 1,000 runners and beyond, and compares a fixed three-jump budget on two fresh samples.

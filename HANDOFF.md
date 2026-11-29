@@ -14,6 +14,8 @@ A [speed-based interval test](experiments/2026-11-28/answer-transfer/select-inte
 
 Follow-up scoring leaves one [nine-runner counterexample to small-clock selection](experiments/2026-11-28/answer-transfer/select-interval/remaining/RESULT.md) after checking other denominators and the synchronized start. Its first window follows the 1/17 meeting. The next question is how to predict a larger-denominator starting meeting from the input speeds.
 
+The [larger-clock experiment](experiments/2026-11-28/answer-transfer/select-interval/large-clock/RESULT.md) answers that selection question for the nine-runner exception and an explicit unbounded family. Jumping to the last exit of a currently blocking runner finds the exact first witness in at most three jumps for 4,800 of 5,120 fresh lineups and 302 of 320 separately constructed previous-rule misses. The outstanding question is how to recognize overlapping chains directly.
+
 ## Why we are here
 
 Vance asked whether there were well-known unsolved problems that he and AI could work on together, just for fun. The Lonely Runner Conjecture appealed because it offers concrete motion, rhythm, and phase relationships alongside exact mathematics and computational experiments. Vance then created this repository and asked for a plan, strategy, and handoff.
