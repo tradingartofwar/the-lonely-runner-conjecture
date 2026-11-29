@@ -62,6 +62,8 @@ We then froze a repair: when a candidate exceeds the horizon, record exactly one
 
 The incremental forecast failed. In `s7-05`, the smaller speeds $(3,4,12,19)$ first allow $8/133$. The repair recorded lap 41 of speed 823. At the actual opening that runner is already on lap 49 with phase $67/133$; speed 828 is also clear with phase $107/133$. The raw original candidate is physically correct in this case. The chronological list stopped too early to certify it. This example makes a concrete question for future work: what can the two fast speeds, considered together at the smaller runners' opening, say about the earliest gap they both allow?
 
+The [follow-up two-runner trial](pair/README.md) tests that question directly. It includes a local three-jump bound, an explicit pair attaining the bound, the first-window classification for two free speeds, and a separate three-fast-runner control.
+
 ## Reproduction, provenance and scope
 
 The primary checker intersects complete closed safe intervals. A separately structured verifier merges open forbidden intervals on an integer scale that contains every endpoint. They agree on both ends of the first window for all 384 prospective lineups. The primary score also re-evaluates proposed instants through integer remainders. The family is a separate AI-assisted proof candidate. The general conjecture, arbitrary observers of these lineups, and publication priority are outside these results.
