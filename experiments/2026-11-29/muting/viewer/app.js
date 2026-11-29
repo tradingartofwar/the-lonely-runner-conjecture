@@ -1,6 +1,8 @@
 (() => {
   const M=MutingModel, $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
   const cases={
+    six:{s:[1,3,4,6,18,24],muted:[1,6],startActive:true,t:[3,7],muteTime:[6,7],note:'Start at 3/7: four opponents are exactly 2/7 away. Double the time. Only speeds 1 and 6 are now closer than 3/7. Muting them raises the full-period peak to 3/7.'},
+    nine:{s:[1,3,4,6,10,15,18,24,25],muted:[1,6,15],startActive:true,t:[3,7],muteTime:[6,7],note:'Start at 3/7: six opponents are exactly 2/7 away. Double the time to see speeds 1, 6 and 15 take their place near zero. Mute those three to expose the new peak at 6/7.'},
     triple:{s:[1,2,4,5,7,8],muted:[1,2,4],t:[1,13],note:'In this race every single and every pair mute keeps the full-period peak at 1/3. Mute speeds 1, 2 and 4 together, then inspect 1/13.'},
     pair:{s:[1,3,8,10],muted:[1,10],t:[2,11],note:'Speeds 1 and 10 flank zero at 2/11. Either one alone keeps the peak at 4/11. Mute both to see the opening between speeds 3 and 8.'},
     tight:{s:[1,4,5,6,7,11,13],muted:[],t:[1,8],note:'The original best clearance is exactly 1/8. Each single mute exposes more room somewhere in the period. Try speed 4, then inspect the revised peak.'},
@@ -17,7 +19,7 @@
   const fmt=x=>x===null?'—':M.label(x);
   function load(key) {
     c=cases[key];threshold=M.frac(1,c.s.length+1);times=M.events(c.s);
-    base=M.analyze(c.s,times,threshold);mutes=new Set(c.muted);t=c.t;
+    base=M.analyze(c.s,times,threshold);mutes=new Set(c.startActive?[]:c.muted);t=c.t;
     $('reading').textContent=c.note;$('timeError').textContent='';update();
   }
   function update() {
@@ -137,11 +139,14 @@
     }
   }
   $('race').onchange=e=>load(e.target.value);$('reset').onclick=()=>{mutes.clear();update();};
-  $('example').onclick=()=>{mutes=new Set(c.muted);t=c.t;update();};
+  $('example').onclick=()=>{mutes=new Set(c.muted);t=c.muteTime||c.t;update();};
+  $('doubleTime').onclick=()=>inspect(M.frac(2*t[0]%t[1],t[1]));
   $('timeform').onsubmit=e=>{
     e.preventDefault();const raw=$('exactTime').value.trim(),m=/^(\d{1,6})(?:\/(\d{1,6}))?$/.exec(raw);
     if(!m||Number(m[2]||1)===0||Number(m[1])>Number(m[2]||1)){$('timeError').textContent='Enter a fraction from 0 to 1, such as 2/11.';return;}
     inspect(M.frac(Number(m[1]),Number(m[2]||1)));
   };
-  load('triple');new ResizeObserver(()=>chart()).observe($('chartbox'));
+  const key=new URLSearchParams(location.search).get('race');
+  const initial=Object.hasOwn(cases,key)?key:'triple';
+  $('race').value=initial;load(initial);new ResizeObserver(()=>chart()).observe($('chartbox'));
 })();

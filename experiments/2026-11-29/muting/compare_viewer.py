@@ -5,7 +5,7 @@ import json,subprocess
 from study import measured,feasible_intervals,F
 HERE=Path(__file__).resolve().parent
 cases=[]
-for speeds in [(1,2,4,5,7,8),(1,3,8,10),(1,4,5,6,7,11,13),tuple(range(1,16))]:
+for speeds in [(1,2,4,5,7,8),(1,3,8,10),(1,3,4,6,18,24),(1,3,4,6,10,15,18,24,25),(1,4,5,6,7,11,13),tuple(range(1,16))]:
     masks=([speeds,speeds[1:],()] if len(speeds)==15 else
            [s for k in range(len(speeds)+1) for s in combinations(speeds,k)])
     for active in masks:
