@@ -6,7 +6,7 @@
 **Canonical branch:** `main`  
 This file is a detailed research-continuity record. The live repository remains authoritative if a copied version becomes old. Public contributors should begin with README.md and CONTRIBUTING.md, then use this file for the deeper current state.
 
-**Resuming the November 28 thread?** Read the [last-blocker handoff](experiments/2026-11-28/NEXT_THREAD.md) first. It contains the seven-runner calibration, the 27 answer-withheld inputs, the scoring procedure and an index to the preserved research.
+**Resuming the November 28 research?** The [last-blocker trial and return-interval study](experiments/2026-11-28/last-blocker/README.md) continue the [original handoff](experiments/2026-11-28/NEXT_THREAD.md). The frozen rule got one first exit, 24 invalid forecasts and two abstentions in the 27 saved lineups. Every invalid forecast missed one runner that had been clear at the inspected start. The new record includes the forecasts committed before scoring, two indistinguishable endpoint records, the verified first returning interval of the four-weight example and a prospective structured success and control abstention. An open research question is how to identify which initially clear runner will enter during a projected window, within a budget fixed before a fresh panel. For the residue method, the corresponding question is when to split a group across laps.
 
 ## November 28, 2026 · Missing information in runner representations
 
