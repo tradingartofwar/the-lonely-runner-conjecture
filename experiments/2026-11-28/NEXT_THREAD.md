@@ -2,6 +2,8 @@
 
 **November 28, 2026.** Continue on `research/nov28-missing-representation` in `tradingartofwar/the-lonely-runner-conjecture`. The last research result before this handoff is commit `3ef03a76a956124850f1526f2a2cf3fa247d85d6`. The branch is under review in [PR #9](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/9), based on the earlier [answer-transfer PR #8](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/8). These branch references matter when resuming from a new checkout.
 
+Vance has given ongoing permission to write this project's research notes, code and results to the Lonely Runner repository as the work progresses.
+
 **The agreed next question.** Given the speeds alone, can we predict *which runner will be the last one too close to the observer, and on which lap*, before the first qualifying moment? Vance's intuition was to look inside solved races for what makes room. The distinction we can now test is why one departure of a particular runner has a successor and another departure of the same runner leaves a gap.
 
 ## Start with this one known race
