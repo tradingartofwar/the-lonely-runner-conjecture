@@ -80,3 +80,5 @@ python draw.py
 ```
 
 The main exact checker intersects closed allowed intervals. The independent computation merges open forbidden intervals. In the fresh-panel verifier, each opening and closing endpoint is also checked directly against every speed with integer remainders. Inputs, component caps, tie rules and failure conditions are recorded in the [frozen design](FREEZE.md).
+
+The [three-runner follow-up](../triple/README.md) recovers the eleven former abstentions and gives a sharp bound on the number of jumps, including the cutoff at which a uniform bound fails.
