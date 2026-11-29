@@ -65,7 +65,7 @@ The Python study partitions $[0,1/2]$ at the exact times $(k\pm C)/|v-v_0|$. It 
 | 5 | 252 | 14 | 0 |
 | 6 | 210 | 26 | 4 |
 
-All four strongest six-speed cases in this box have original peak $1/3$. This is a bounded census. The next question is whether **six moving speeds can require three mutes while starting below $1/3$**. If every double mute is neutral, each resulting five-runner race still has that peak. The known five-runner theorem gives a lower bound of $1/5$, leaving a concrete gap to investigate. [Exact discovery screen](triple-screen.csv)
+All four strongest six-speed cases in this box have original peak $1/3$. This is a bounded census. The next question is whether **six moving speeds can require three mutes while starting below $1/3$**. The nearby-runner count gives a narrower search range. Each of six nonzero integer speeds spends fraction $2C$ of a full period within $C$ of zero. If at least three are always there, and all six are there on a positive-length interval near the common start, the mean $12C$ is strictly greater than three. Thus $C>1/4$. If $C<1/3$, then at $t=1/3$ only multiples of three can count, so at least three speeds must be divisible by three. At $t=1/2$ at least three must be even. These necessary conditions focus the next search on $1/4<C<1/3$. [Exact discovery screen](triple-screen.csv)
 
 ## Using and checking the display
 
