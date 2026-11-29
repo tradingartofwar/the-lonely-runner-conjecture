@@ -1,5 +1,7 @@
 # Lonely Runner Observatory
 
+**Returning to the Observatory?** The [dedicated thread handoff](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/04a3c0840ae8fb140d13116eb8bf0eefe21f47ef/observatory/NEXT_THREAD.md) records the November 27 pilot closeout, the independently verified ordinary-lineup results, and the pending choice between fixed 4 and adaptive 4/7.
+
 Why did the predictors disagree on stretched middle-gap lineups? The four weights specify all fifteen moving speeds. The archived four-weight predictor tried seven sufficient conditions. It could abstain even when a simple reciprocal time was already clear. The new rule takes the four weights and tracks which residues their nonempty subset sums can reach. If zero is absent modulo a denominator from 2 through 16, its reciprocal works. The rule emits the first such reciprocal and otherwise abstains.
 
 ## Private live board
