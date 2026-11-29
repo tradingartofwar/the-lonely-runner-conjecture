@@ -78,3 +78,5 @@ python audit.py
 python families.py
 python draw.py
 ```
+
+The [four-runner follow-up](../four/README.md) closes the parked question. A full slow gap can be covered at $1/8$, the same coverage cannot recur one lap later, and the four-fast search has a sharp ceiling of fifteen jumps.
