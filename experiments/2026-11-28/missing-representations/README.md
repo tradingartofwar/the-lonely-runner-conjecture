@@ -35,6 +35,8 @@ Each meeting blocks an **open** interval of time. For one observer to be blocked
 
 This gives a specific obstruction to pursue. At the target clearance, a smallest counterexample must have a connected graph of speeds that can hand off, and those handoffs must admit a physically consistent winding cycle. The missing universal step is to rule out such a cycle, or force a complementary safe time, even in dense lineups. The sparse graph bound already certifies 572 of 34,222 archived difficult inputs. Its failures and a tighter calculation on the consecutive family are included. [Cycle criterion, arithmetic obstruction and controls](winding.md)
 
+The [follow-up handoff test](handoff-test/README.md) shows how a smaller race can rule out a full blocking chain even when its known safe time fails in the larger race. The graph certified 97 of 384 prespecified examples, with 64 certificates supplied by smaller groups. An exhaustive nine-runner control identifies where this representation requires almost all the original lap information.
+
 ## Other representations and replay
 
 - [Signed subset sums](energy.md) give an existence test using just coefficients of a polynomial made from the speeds. The second-power test certified 114 of 128 prespecified inputs. The proof explains why finite unweighted tests miss families whose best time just reaches equality.

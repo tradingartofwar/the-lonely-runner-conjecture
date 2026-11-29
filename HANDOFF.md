@@ -12,6 +12,8 @@ The [missing-representations packet](experiments/2026-11-28/missing-representati
 
 ## November 28, 2026 · What transfers between runner lineups
 
+The [handoff and speed-deletion test](experiments/2026-11-28/missing-representations/handoff-test/README.md) gives sufficient conditions for a smaller race to certify existence in the larger race. The graph and the earlier three-jump method together left 28 of 384 selected cases unresolved. The note gives the first seven-runner joint miss and an exact window for testing what distinguishes an apparent handoff from one that can continue.
+
 The [answer-transfer archive](experiments/2026-11-28/answer-transfer/README.md) records solved examples, the proposed reconstruction from four-runner subraces, inherited safe windows, and exact meeting-schedule tests. It includes the original counterexamples and the outstanding general lower-bound question.
 
 A [speed-based interval test](experiments/2026-11-28/answer-transfer/select-interval/RESULT.md) now answers the next selection question for a bounded domain. After a reference meeting at a small rational clock, the slowest colliding speed sets the earliest opening time. The other speeds decide whether it clears the threshold before the next meeting.
