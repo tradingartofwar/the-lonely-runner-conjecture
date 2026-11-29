@@ -6,6 +6,8 @@
 **Canonical branch:** `main`  
 This file is a detailed research-continuity record. The live repository remains authoritative if a copied version becomes old. Public contributors should begin with README.md and CONTRIBUTING.md, then use this file for the deeper current state.
 
+**Resuming the November 28 thread?** Read the [last-blocker handoff](experiments/2026-11-28/NEXT_THREAD.md) first. It contains the seven-runner calibration, the 27 answer-withheld inputs, the scoring procedure and an index to the preserved research.
+
 ## November 28, 2026 · Missing information in runner representations
 
 The [missing-representations packet](experiments/2026-11-28/missing-representations/README.md) gives exact pairs of races that agree on local blocking counts yet differ on whether a shared lap survives. Retaining shared phase also detects impossible chains of individually possible meetings. Two restricted proof candidates explain why one prime grid can serve all but two observers when speed residues are distinct, and how deleting a speed from a consecutive lineup creates a countable set of openings at any runner count. Tests include a thousand-runner example, the cases that defeat the proposed grid repairs, and a comparison with related published methods. Independent review and the exclusion of a physically compatible winding cycle in arbitrary lineups remain open.
