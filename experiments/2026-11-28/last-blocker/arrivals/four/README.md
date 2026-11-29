@@ -66,3 +66,5 @@ python score_panel.py | diff - answers.csv
 python summary.py
 python draw.py
 ```
+
+The [five-runner follow-up](../five/README.md) realizes all sixteen handoff orders at $1/10$, rules out consecutive slow-gap coverage using release times, and verifies a sharp 31-jump construction.
