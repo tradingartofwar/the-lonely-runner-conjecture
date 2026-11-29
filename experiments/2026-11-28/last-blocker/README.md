@@ -69,6 +69,8 @@ A different mistake is to look for **one photograph in which everyone is lonely*
 
 The forecast derived from the seven-runner example kept two windows for the three slowest runners. On the 27 saved lineups it found **one exact first opening, zero later qualifying times, 24 invalid times and two abstentions**. All 24 invalid forecasts missed one runner that had been clear at the inspected start. The challenger found two lineups giving identical wrapped positions at all four inspected endpoints and different first openings. Their difference is an extra turn inside one interval. [All scores, the seven-runner derivation and the challenger](FORECAST.md) · [27-row ledger](answers.csv)
 
+The [next frozen trial](arrivals/README.md) follows the missed runner's next passage and tests it on fresh lineups. It includes the one prediction the new rule could not certify and a separate two-fast-runner stress test.
+
 ## What was already known
 
 Bohman, Holzman and Kleitman used subsets of speeds, open blocking intervals, closed gaps and ordered threshold crossings in their six-runner argument. Perarnau and Serra describe the spatial picture through isolation in a graph of moving arcs. The team's interpretations have clear antecedents. [Six Lonely Runners, 2001, §2, Lemma 4 and Corollary 5](https://doi.org/10.37236/1602) · [Correlation Among Runners, 2016, §3, Observation 17](https://doi.org/10.37236/5123)
