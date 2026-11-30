@@ -61,3 +61,5 @@ For a tight race, the same count gives something to look for instead. With $m$ o
 
 **Research decision.** Fixed trios explain one construction. They cannot be a necessary criterion in the general search. Keep the identities of close runners across time and use those to examine single-blocker intervals in near-threshold matched races. The distinct [middle-order investigation](../../../../2026-11-28/last-blocker/arrivals/six/relay-test/README.md) remains bookmarked.
 
+
+The [November 30 continuation](../../../../2026-11-30/sole-blocker/README.md) applies those intervals to five tight and near-tight baselines, certifies all allowed single-speed replacements at a prescribed peak, and finds a five-lineup component separated from exact tightness.
