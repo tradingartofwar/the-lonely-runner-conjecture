@@ -1,0 +1,9 @@
+# A second prospective test — can an untimed record answer the question?
+
+This test was designed after the original scores and the 29/31 challenger were known. Add two marks exactly 1/n lap clockwise and counterclockwise from the observer. Both move with that observer. Encode the initial cyclic order just after the common start and the chronological sequence of which objects meet. Keep simultaneous meetings in one event, including which objects touched. The decoder gets runner rank labels, the observer, the two mark labels and this word. It receives no numerical speeds, times, distances or event durations.
+
+Prediction: that input alone determines the ordinal of the first qualifying event, both sets of nearest neighbor identities (all ties), and whether the first qualifying instant is isolated. After decoding, a separate clock maps that ordinal to a time. The reason is that only an object meeting can change circular order, equality at a boundary qualifies, and constant-speed objects reverse order at a meeting. This is an information test. Generating the word from speeds still takes work and does not establish that an event exists.
+
+Freeze the decoder and test design. Use a fresh seed 731081; draw eight unique lineups apiece for n=4..8, anchored at 0 with other speeds sampled without replacement from 1..61. Score every observer. Also check all roles of (0,6,13,29), (0,6,13,31), (0,3,16,18), and the 16-runner progression 0..15, kept separate as fixtures. Store calls and the exact untimed example prefixes before independently finding the reference openings. Require exact agreement for event time after translating the ordinal, both neighbor sets, and isolated versus positive duration. Publish any disagreement.
+
+For the original study also compute each observer's exact peak clearance, including abstentions, and retain that separate from first-opening performance. This retrospective outcome is descriptive.
