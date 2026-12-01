@@ -7,7 +7,7 @@ from math import ceil, floor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent))
+sys.path.append(str(HERE.parent))
 from projection import THRESHOLD, depth, pair_depth
 
 
