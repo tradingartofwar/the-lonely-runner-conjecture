@@ -43,6 +43,11 @@ def cell_peak(vs,l,r):
 
 
 def score():
+    control = (1,34,57,72,96,100)
+    assert verify_trial(control,63,Q(19,73))==([1,2],[])
+    assert verify_trial(control,63,Q(43,163))==([2],[2])
+    assert exact_peak((*control,63))==Q(4,15)
+    assert (2,Q(37,135),Q(37,135)) in contacts(control,63,Q(4,15))
     ledger = read('predictions.csv')
     checked,parts = [], []
     edge_data = defaultdict(list)
