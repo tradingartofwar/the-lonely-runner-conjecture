@@ -1,5 +1,7 @@
 # When a good opening disappears on doubling
 
+**Follow-up.** The [two-family proof](TRIANGLES.md) establishes the sharp two-time score for every retained sum triple and every retained three-term arithmetic progression, with arbitrary distinct positive integer additions.
+
 The proposed two-time rule survived. Its single-time shortcut fails on an infinite family, including an easy five-runner race. A known result about shifting starting positions also rules out the proposed way to defeat the full rule. Any genuine failure needs three separated groups of phases occupying less than one-fifth of the circle.
 
 ## The same race, with one time or two
