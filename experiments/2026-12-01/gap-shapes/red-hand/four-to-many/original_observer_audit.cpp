@@ -3,7 +3,8 @@
 // integer relative speeds have no magnitude bound. The fixed ruler is 1/17.
 //
 // Build: g++ -O3 -std=c++17 original_observer_audit.cpp -o audit
-// Run:   ./audit
+// Run:   ./audit            (original span-24 audit)
+//        ./audit --span26   (both bounded-magnitude lemmas for span 26)
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -11,21 +12,21 @@
 #include <map>
 #include <numeric>
 #include <stdexcept>
+#include <string_view>
+#include <limits>
 #include <utility>
 #include <vector>
 
 namespace {
 
 constexpr int hand_count = 17;
-constexpr int old_limit = 13;
-constexpr int max_old_speed = 24;
 constexpr int max_denominator = 84;
-using Mask = std::uint32_t;
+using Mask = std::uint64_t;
 using Flags = std::vector<unsigned char>;
 using Partition = std::vector<std::pair<Mask, std::vector<int>>>;
 
 int cardinality(Mask mask) {
-    return __builtin_popcount(mask);
+    return __builtin_popcountll(mask);
 }
 
 struct Center {
@@ -70,7 +71,7 @@ bool can_hit_all(std::vector<Mask> masks, int budget) {
 
     Mask disjoint_union = 0;
     int disjoint_count = 0;
-    std::array<int, max_old_speed> priority{};
+    std::array<int, std::numeric_limits<Mask>::digits> priority{};
     for (Mask mask : masks) {
         if ((mask & disjoint_union) == 0) {
             disjoint_union |= mask;
@@ -79,7 +80,7 @@ bool can_hit_all(std::vector<Mask> masks, int budget) {
         // Weight smaller masks more heavily when selecting a branching bit.
         const int weight = 1024 / cardinality(mask);
         for (Mask bits = mask; bits != 0; bits &= bits - 1) {
-            priority[__builtin_ctz(bits)] += weight;
+            priority[__builtin_ctzll(bits)] += weight;
         }
     }
     if (disjoint_count > budget) {
@@ -102,7 +103,8 @@ bool can_hit_all(std::vector<Mask> masks, int budget) {
 
 class UniformWindowAudit {
 public:
-    UniformWindowAudit() {
+    UniformWindowAudit(int maximum_speed, int budget)
+        : maximum_speed_(maximum_speed), budget_(budget) {
         for (int q = 2; q <= max_denominator; ++q) {
             for (int j = 1; 2 * j <= q; ++j) {
                 if (std::gcd(j, q) == 1) {
@@ -153,10 +155,12 @@ public:
                 }
             }
         }
-        return !can_hit_all(std::move(necessary_masks), old_limit);
+        return !can_hit_all(std::move(necessary_masks), budget_);
     }
 
 private:
+    const int maximum_speed_;
+    const int budget_;
     std::vector<Center> centers_;
     std::map<int, Partition> partitions_;
     std::map<std::pair<int, int>, Flags> pass_cache_;
@@ -194,7 +198,7 @@ private:
         std::map<Mask, std::vector<int>> grouped;
         for (int i = 0; i < static_cast<int>(centers_.size()); ++i) {
             Mask mask = 0;
-            for (int speed = 1; speed <= max_old_speed; ++speed) {
+            for (int speed = 1; speed <= maximum_speed_; ++speed) {
                 if (!safe(speed, scale, centers_[i])) {
                     mask |= Mask{1} << (speed - 1);
                 }
@@ -214,10 +218,8 @@ private:
     }
 };
 
-}  // namespace
-
-int main() {
-    UniformWindowAudit audit;
+int audit_three(int maximum_speed) {
+    UniformWindowAudit audit(maximum_speed, 13);
     const int root_scale = audit.inverse_width({});
     std::int64_t singles = 0, pairs = 0, triples = 0;
 
@@ -246,4 +248,38 @@ int main() {
     std::cout << "Denominator " << max_denominator << ", width 1/"
               << root_scale << ", branches " << singles << ' ' << pairs
               << ' ' << triples << '\n';
+    return 0;
+}
+
+int audit_two() {
+    UniformWindowAudit audit(34, 14);
+    const int root_scale = audit.inverse_width({});
+    int singles = 0, pairs = 0;
+    for (int a = 1; a <= 4 * root_scale / (hand_count - 4); ++a) {
+        ++singles;
+        const int first_scale = audit.inverse_width({a});
+        for (int b = a + 1; hand_count * b < 2 * first_scale; ++b) {
+            ++pairs;
+            if (!audit.certifies_all({a, b}, 0)) {
+                std::cerr << "Inconclusive pair: " << a << ", " << b << '\n';
+                return 1;
+            }
+        }
+    }
+    std::cout << "Denominator " << max_denominator << ", width 1/" << root_scale
+              << ", branches " << singles << ' ' << pairs << '\n';
+    return 0;
+}
+
+}  // namespace
+
+int main(int argc, char** argv) {
+    if (argc == 1) {
+        return audit_three(24);
+    }
+    if (argc == 2 && std::string_view(argv[1]) == "--span26") {
+        return audit_two() == 0 ? audit_three(26) : 1;
+    }
+    std::cerr << "Usage: audit [--span26]\n";
+    return 2;
 }
