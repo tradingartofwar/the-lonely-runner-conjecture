@@ -1,4 +1,4 @@
-"""Witness for a nearby added observer outside both original residue classes."""
+"""Witness for a nearby added observer outside all original residue classes."""
 from fractions import Fraction
 
 from adaptive_returns import choose_modulus, eta, pick_clear_time, simultaneous_multiple
@@ -10,7 +10,7 @@ def near_exterior(clock, additions, red):
     p, n = clock.p, clock.n
     cap = 2*p*p
     if red not in additions or any(((red-c)/p).denominator == 1 for c in clock.columns):
-        raise ValueError("Expected an added observer outside the two original classes.")
+        raise ValueError("Expected an added observer outside all original classes.")
     if max(abs(red-clock.low), abs(red-clock.high)) > cap:
         raise ValueError("Observer exceeds the nearby case's physical span.")
     gaps = [Fraction(s)-red for s in additions if s != red]
@@ -22,11 +22,15 @@ def near_exterior(clock, additions, red):
     increments = [(c-red)/p for c in clock.columns]
     increments.extend(d/(b*p) for d in bounded)
     clearance = eta(len(increments))
-    if clearance/(2*b) < Fraction(1,n):
+    ruler = Fraction(1,n)
+    spare = clearance/b - ruler
+    if spare < 0 or (fast and not spare):
         raise ValueError("The folded old clearance is smaller than the physical ruler.")
     numerator = simultaneous_multiple(increments)
     start = Fraction(numerator, b*p)
     if not fast:
         return start
-    stop = start + clearance/(2*b*cap)
-    return pick_clear_time(start, stop, fast, Fraction(1,n))
+    # The furthest retained speed moves at most cap times the time shift.
+    # Spend the actual spare clearance available after reserving one ruler.
+    stop = start + spare/cap
+    return pick_clear_time(start, stop, fast, ruler)

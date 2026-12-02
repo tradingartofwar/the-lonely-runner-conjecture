@@ -1,4 +1,4 @@
-"""An exact witness for an integer observer near the two original columns."""
+"""An exact witness for an integer observer near an original residue class."""
 
 from fractions import Fraction as F
 from math import lcm
@@ -15,8 +15,8 @@ def _arc(low, high, red, anchor, x, period, p):
     return int(phase*den), int(width*den), int(step*den), den
 
 
-def near_witness(clock, additions, red):
-    """Use original same-column spacing and rotate the opposite column as one arc."""
+def near_witness(clock, additions, red, *, max_offset=None):
+    """Use original same-column spacing and rotate each opposing column as one arc."""
     p, n = clock.p, clock.n
     k = len(additions)
     red = F(red)
@@ -35,18 +35,25 @@ def near_witness(clock, additions, red):
     fractional = [c for c in fixed if c.denominator > 1]
     anchor = simultaneous_multiple(fractional) if fractional else 1
     clearance = eta(k)
+    # The multi-column proof can narrow the offset interval before rotating.
+    groups = len(clock.columns)
+    upper = max_offset
+    if upper is None:
+        upper = F(2,3*p) if groups == 2 else (1+F(1,6*groups))/n
+    if not ruler < upper <= F(2,3*p):
+        raise ValueError("Offset interval falls outside the proved range")
     obstacles = []
     for coefficient in fixed:
-        if coefficient.denominator == 1 and 4*coefficient <= 5*p:
-            # Modulo one this phase is coefficient*x, between a ruler and 5/6.
+        if coefficient.denominator == 1 and coefficient*upper <= 1-ruler:
+            # Modulo one this phase is coefficient*x, between a ruler and 1-ruler.
             continue
-        if coefficient.denominator > 1 and 2*coefficient <= clearance*p:
+        if coefficient.denominator > 1 and coefficient*upper <= clearance-ruler:
             # At x=0 we placed it at least clearance from zero. Its subsequent
-            # displacement is at most clearance/3 throughout the offset interval.
+            # displacement leaves at least one ruler throughout the offset interval.
             continue
         obstacles.append((coefficient, coefficient*anchor, ruler))
 
-    x = pick_clear_time(ruler, F(2,3*p), (), ruler, extra=obstacles)
+    x = pick_clear_time(ruler, upper, (), ruler, extra=obstacles)
     packets = [_arc(col[0], col[-1], red, anchor, x, period, p)
                for c, col in clock.columns.items() if c != int(red) % p]
     packets.extend(_arc(red+d, red+d, red, anchor, x, period, p) for d in rotating)

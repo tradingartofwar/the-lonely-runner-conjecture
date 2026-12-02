@@ -54,7 +54,7 @@ class Clock:
         self.n = sum(map(len,self.columns.values())) + self.k
         self.low = min(col[0] for col in self.columns.values())
         self.high = max(col[-1] for col in self.columns.values())
-        assert len(self.columns) == 2 and self.high-self.low < self.p**2
+        assert len(self.columns) >= 2 and self.high-self.low < self.p**2
         assert 4*self.n >= 7*self.p and self.p > self.k
         assert self.p >= 2 and all(self.p % d for d in range(2,isqrt(self.p)+1))
         for c, col in self.columns.items():
