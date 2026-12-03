@@ -1,5 +1,7 @@
 # What can a fourth group erase?
 
+**Follow-up.** The [two-prime construction](TWO_PRIME_OPENINGS.md) now covers all four remainder labels, populations, and occupied places at these parameters, including four large consecutive classes.
+
 Take one million distinct original integer speeds in a common interval of length strictly less than $p^2$, with $p=500009$. Three original residue labels modulo $p$ are $r-c,r,r+c$, with $c\ne0$. The fourth is $r+\tau c$, where $\tau\notin\{0,1,-1\}$. Between 2 and 22 new speeds can be any distinct real numbers different from the originals. Set $N=1000000+k$. Each observer is entitled to its own time.
 
 **All-red result.** If the middle class $r$ contains at most 352,324 originals, **499,918 of the 500,006 possible fourth remainders** work with every distribution and placement of the other originals in these four classes. For each red hand $w$, old or added, there is a positive time $t$ with $\|(v-w)t\|\ge1/N$ for every other hand. In particular four groups of 250,000 work, with holes anywhere in all four groups. The fourth class can also fill all $p$ of its available places. The middle limit applies to the distinguished class $r$, not to the fourth class. All four original classes are nonempty.
