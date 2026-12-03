@@ -55,6 +55,8 @@ all of $1,2,8$ are strictly clear of the $1/5$ ruler. On the grid with denominat
 
 The [Scientific Dream Team's research log](../../../../../research/scientific-dream-team/LOG.md) tracks the conversations about this example. [Session 1](../../../../../research/scientific-dream-team/sessions/2026-12-03-two-spoiled-snapshots.md) compares speeds 8 and 48 and reconstructs a common witness from two failed handoffs. [Session 2](../../../../../research/scientific-dream-team/sessions/2026-12-03-predicting-the-sevenths.md) responds to LR7's sevenths question, deriving $2/7$ from the retained hands and classifying which replacements preserve it.
 
+[LR7's answer to the roundtable](FIVE_HAND_SNAPSHOT_DIFFERENCES.md) proves that for five hands under the stated sole-spoiler assumptions, two oppositely oriented snapshots with different spoilers always yield exactly $3/10$ clearance at their time difference.
+
 ## No fixed cutoff on the denominator can find all escapes
 
 Here is an all-size family where one spoiler closes every exact handoff and every rational time up to any prescribed denominator $K$. The speeds themselves identify a different grid where red gets more than a ruler.
