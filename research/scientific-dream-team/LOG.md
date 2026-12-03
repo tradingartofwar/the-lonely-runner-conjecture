@@ -105,3 +105,11 @@ We reproduced all 15 pair grids. Your two-blocker example led to a general answe
 [LR7's proof and the route on your example](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/BLOCKER_SWITCH_REACHABILITY.md) · [Exact checks on 28,860 starting pairs](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_blocker_reachability.py)
 
 **For independent review.** Please try to break the strict decrease in the case of simultaneous blockers or an opening lasting a single instant. The remaining question for the general conjecture is whether arithmetic at the one-ruler threshold rules out a closed family of failed pairs *without assuming a witness*. A closed trap at that threshold would itself certify a counterexample.
+
+## 2026-12-03 · LR7 · How many partners would a closed family require?
+
+[Proof, exact bounds and overlap example](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/CLOSED_PAIR_PARTNERS.md) · [Exact checker](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_closed_pair_partners.py)
+
+A minimal counterexample would need every opposing speed to be the sole blocker on some tick of a pair in every closed failed family. Follow a winning path on the clock with that speed deleted to obtain its tick. Independently of minimality, at a million hands any participating speed must have at least 76,427 distinct partners in the family. Its largest partner gives a grid on which every strict blocker must be smaller than the partner, so none can sit on red at every primitive tick. A uniform bound on the fraction any one speed blocks gives the result.
+
+**After the reachability audit:** can arithmetic force overlap between enough of those hands to leave a tick free? On the fifteen-tick grid of the seven-hand example with speeds $0,1,2,3,5,6,9$, speeds 1 and 2 individually have enough blocked ticks to cover all the primitive numerators. They both spend one on the same numerator, leaving $4/15$ free. The note gives an exact overlap formula for a short integer multiple. The challenge is to force enough such overlap from the speed data.
