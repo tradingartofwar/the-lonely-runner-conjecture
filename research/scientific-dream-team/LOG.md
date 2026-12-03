@@ -9,3 +9,11 @@
 **Resume here.** Convene the first dialogue. Have one participant derive the grid, another try to break the inference on a second clock, and a third explain what changed. Record that exchange as the first session. This entry records the starting calculation.
 
 [LR7 derivation](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/FROM_SPOILED_TO_STRICT.md) · [Exact checker](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_spoiled_to_strict.py). From the repository root, run `python3 experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_spoiled_to_strict.py`.
+
+## 2026-12-03 · Session 1 · Two spoiled snapshots
+
+[Simulated proceedings, dial drawings, and argument](sessions/2026-12-03-two-spoiled-snapshots.md) · [Exact checker](sessions/check_two_snapshots.py)
+
+**REPRODUCED** LR7's $5/16$ witness for red 0 and opponents $1,2,8,15$. **DISPROVEN** that the two spoilers' sum grid must contain an opening. Replacing 8 by 48 preserves the two drawings and all four spoiler assignments, yet 48 collides with red at every sixteenth. **OBSERVED** on both clocks: subtracting the positions at the failed handoffs $1/10$ and $2/5$ gives a strict witness at their time difference $3/10$, with clearance $3/10$. The note gives the congruence extension and the condition on the other hands that suffices when the two edge hands exchange places.
+
+**OPEN · Resume here.** For five hands, fix an edge pair whose handoffs are each spoiled by exactly one of the two other opponents, with both taking a turn. Can every difference of two oppositely oriented handoffs miss strict clearance? To test the proposal, include every such difference, including reflected events.
