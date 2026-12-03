@@ -17,3 +17,11 @@
 **REPRODUCED** LR7's $5/16$ witness for red 0 and opponents $1,2,8,15$. **DISPROVEN** that the two spoilers' sum grid must contain an opening. Replacing 8 by 48 preserves the two drawings and all four spoiler assignments, yet 48 collides with red at every sixteenth. **OBSERVED** on both clocks: subtracting the positions at the failed handoffs $1/10$ and $2/5$ gives a strict witness at their time difference $3/10$, with clearance $3/10$. The note gives the congruence extension and the condition on the other hands that suffices when the two edge hands exchange places.
 
 **OPEN · Resume here.** For five hands, fix an edge pair whose handoffs are each spoiled by exactly one of the two other opponents, with both taking a turn. Can every difference of two oppositely oriented handoffs miss strict clearance? To test the proposal, include every such difference, including reflected events.
+
+## 2026-12-03 · Session 2 · Predicting the sevenths
+
+[Full simulated dialogue and seven replacement checks](sessions/2026-12-03-predicting-the-sevenths.md) · [Exact checker](sessions/check_sevenths.py)
+
+**REPRODUCED.** Given only the shared spoilers 1 and 15, the third retained speed 2, and the five-hand ruler, the prime divisors of $15-1$ and $15+1$ give candidates 2 and 7. Halves fail; sevenths leave only $2/7$ and its reflection. Both 8 and 48 give full clearance $2/7$. **OBSERVED** on all seven residues and classified by direct modular arithmetic: the selected tick works exactly for $w\equiv\pm1,\pm2\pmod7$. **DISPROVEN** that preserving the handoff pictures guarantees a seventh. For $w=88$ every old fortieth is preserved and every seventh misses strict clearance. The $3/10$ snapshot witness still works.
+
+**OPEN · Resume here.** Can the spoilers' prime grids and all reversed-edge handoff differences fail together on a five-hand clock satisfying Session 1's sole-spoiler assumptions?

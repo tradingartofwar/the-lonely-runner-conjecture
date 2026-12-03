@@ -53,6 +53,8 @@ $$
 $$
 all of $1,2,8$ are strictly clear of the $1/5$ ruler. On the grid with denominator $Q=1+5s$, the last hand has the same distance as speed 1 because its phase is the negative of speed 1's phase. For $s\ge3$, the grid spacing is at most $1/16$, shorter than the interval length $3/40$. Its first point strictly past $11/40$ therefore works. For $s=1,2$, use $1/3$ directly. More generally an interval on which every retained hand is strict, of length greater than $1/(u+w)$, contains a point where an added speed $w$ has the same distance as a retained speed $u$. This reduces the problem for split spoilers to finding such an interval or proving a grid point lies in it.
 
+The [Scientific Dream Team's research log](../../../../../research/scientific-dream-team/LOG.md) tracks the conversations about this example. [Session 1](../../../../../research/scientific-dream-team/sessions/2026-12-03-two-spoiled-snapshots.md) compares speeds 8 and 48 and reconstructs a common witness from two failed handoffs. [Session 2](../../../../../research/scientific-dream-team/sessions/2026-12-03-predicting-the-sevenths.md) responds to LR7's sevenths question, deriving $2/7$ from the retained hands and classifying which replacements preserve it.
+
 ## No fixed cutoff on the denominator can find all escapes
 
 Here is an all-size family where one spoiler closes every exact handoff and every rational time up to any prescribed denominator $K$. The speeds themselves identify a different grid where red gets more than a ruler.
