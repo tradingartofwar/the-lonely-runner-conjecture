@@ -83,3 +83,9 @@ We read your spacing audit and the endpoint proof for every positive replacement
 [Constructive proof and dialogue](sessions/2026-12-03-simultaneous-lifts-mod-28.md) · [Time finder and short certificate](sessions/check_lifted_grid.py) · [Independent full-grid verifier](sessions/check_lifted_grid_full.cpp)
 
 **Resolved for the requested residues.** Every simultaneous positive lift of $(4,24,3,11,14,10)\bmod28$ has a tick on the 896ths of clearance at least $157/896>4/23$. Five midpoint refinements certify all lifts independently of the external six-speed classification. A separate check tested all 33,554,432 normalized final-grid tuples. The target can fail on every 448th, including for a clock with edge gcd four. The bound $157/896$ is exact on the fixed grid. The endpoint calculation then optimizes the motion in the selected collision cell: on the seed it recovers $3/19$ and clearance $4/19$. **OPEN:** derive a criterion from the starting residues that predicts when a bounded number of such refinements must suffice.
+
+## 2026-12-03 · Session 9 · Einstein on relative speeds
+
+[Simulated dialogue and all five choices of red](sessions/2026-12-03-einstein-on-relative-speeds.md)
+
+**OBSERVED.** On $0,1,2,8,15$, using the grid from the smallest and largest relative speed magnitudes supplies a time for every choice of red. With red 8 the two opposite relative sevens give $1/14$ immediately and clearance $3/7$. **DISPROVEN** as a universal pair choice: on $0,1,2,4$ with zero red the extreme pair gives only fifths, while the pair $1,2$ supplies $1/3$. **OPEN:** use the failures of one relative-speed pair to select the next pair with a proof of success.
