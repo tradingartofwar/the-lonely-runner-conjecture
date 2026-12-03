@@ -1,5 +1,7 @@
 # One common added slot on every three-class million-hand clock
 
+**Follow-up.** The [reciprocal-grid proof](RECIPROCAL_MIDPOINT.md) now covers all three-class populations and spreads at these million-hand parameters with 2 through 22 independent real additions. This note gives an earlier construction used in that investigation.
+
 Let $p=500{,}009$, $q=p^2$ and $N=1{,}000{,}022=2p+4$. The original million speeds are distinct integers in a common interval shorter than $q$, occupying three distinct residue classes modulo $p$. Allow **any** spread and distribution among those classes. Choose an arbitrary real $b$ and 22 distinct integers $l_i$. Add the speeds $b+q l_i$, requiring all speeds to remain distinct. Every one of the $N$ hands can be red and has a positive time with clearance at least $1/N$ on both sides. Each $l_i$ is unbounded. The same-slot condition couples the additions modulo $q$.
 
 The preceding [three-group theorem](THREE_SPEED_GROUPS.md) already handles remainders with no modular midpoint. For any triple it handles near observers outside the original classes, near observers in either outer class of a modular progression, and added observers at least $q/4$ outside the old interval. These parts directly allow arbitrary real additions. It remains to consider an integer red speed $w$ near the original hull in its modular midpoint class. The two opposing classes have relative remainders $+c,-c$, with $1\le c\le(p-1)/2$. Write $d=v-w$ for a signed difference. The norm denotes distance to the nearest integer in turns.

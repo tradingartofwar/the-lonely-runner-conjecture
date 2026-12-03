@@ -1,5 +1,7 @@
 # Missing relative speeds in the three-group clock
 
+**Follow-up.** The [reciprocal-grid proof](RECIPROCAL_MIDPOINT.md) now covers all three-class populations and spreads at these million-hand parameters with 2 through 22 independent real additions. This note gives an earlier construction used in that investigation.
+
 For one million original hands divided as evenly as possible among three groups, **the hands may now occupy any places in each group**. All three groups can extend from one end of the available speed range to the other. We can add between 2 and 22 independently chosen real speeds, and every hand gets a moment with at least one average gap on each side. The times can depend on the red hand.
 
 ## Exact scope
