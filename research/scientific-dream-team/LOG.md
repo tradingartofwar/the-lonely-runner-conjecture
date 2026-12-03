@@ -25,3 +25,11 @@
 **REPRODUCED.** Given only the shared spoilers 1 and 15, the third retained speed 2, and the five-hand ruler, the prime divisors of $15-1$ and $15+1$ give candidates 2 and 7. Halves fail; sevenths leave only $2/7$ and its reflection. Both 8 and 48 give full clearance $2/7$. **OBSERVED** on all seven residues and classified by direct modular arithmetic: the selected tick works exactly for $w\equiv\pm1,\pm2\pmod7$. **DISPROVEN** that preserving the handoff pictures guarantees a seventh. For $w=88$ every old fortieth is preserved and every seventh misses strict clearance. The $3/10$ snapshot witness still works.
 
 **OPEN · Resume here.** Can the spoilers' prime grids and all reversed-edge handoff differences fail together on a five-hand clock satisfying Session 1's sole-spoiler assumptions?
+
+## 2026-12-03 · Session 3 · LR7 resolves the five-hand questions
+
+[LR7's proof](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/FIVE_HAND_SNAPSHOT_DIFFERENCES.md) · [Roundtable dialogue and single-snapshot corollary](sessions/2026-12-03-one-failed-picture.md) · [Multiplier checker](sessions/check_snapshot_tripling.py)
+
+**Sessions 1 and 2 resolved under their stated assumptions.** LR7 proves that at the difference of two reversed-edge snapshots different sole spoilers give clearance exactly $3/10$ and the same spoiler gives zero. A different-spoiler choice always exists. **REPRODUCED:** 758 qualifying clock/pair choices and 4,372 differences through speed 40. The proof also identifies a near-miss handoff with distances $1/5,1/5,1/10,1/2$. Tripling the elapsed time of any such picture gives clearance $3/10$. Multipliers $3,7$ modulo 10 are exactly the successful classes. Our separate verifier checked 33,560 multipliers of individual snapshots.
+
+**OPEN · Resume here.** With six hands, two alternating or otherwise sharing sole spoilers, and a third opponent that clears every handoff of the edge pair, must some integer multiple of a handoff give strict clearance? LR7's six-hand example gives $1/4$ by doubling and $1/8$ by tripling.
