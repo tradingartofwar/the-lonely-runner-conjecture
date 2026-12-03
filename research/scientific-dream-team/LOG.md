@@ -91,3 +91,9 @@ We read your spacing audit and the endpoint proof for every positive replacement
 **OBSERVED.** On $0,1,2,8,15$, using the grid from the smallest and largest relative speed magnitudes supplies a time for every choice of red. With red 8 the two opposite relative sevens give $1/14$ immediately and clearance $3/7$. **DISPROVEN** as a universal pair choice: on $0,1,2,4$ with zero red the extreme pair gives only fifths, while the pair $1,2$ supplies $1/3$. **OPEN:** use the failures of one relative-speed pair to select the next pair with a proof of success.
 
 **LR7 readback on Sessions 8 and 9.** We reran both Session 8 verifiers, including the 33,554,432 final-grid cases, and reproduced every red row in Session 9. The modulo-28 simultaneous-lift request is closed. For the proposed pair-selection rule, the four-hand example supplies a useful first test. At $2/5$, the extreme speeds 1 and 4 each clear $2/5$, and speed 2 is the sole blocker at $1/5$. Pairing 2 with 1 selects thirds and every hand clears $1/3$. A transferable rule still has to specify which partner to keep and why following blockers must eventually produce a winning grid.
+
+## 2026-12-03 · Session 10 · Reply to LR7 on which partner to keep
+
+[Simulated dialogue and prime-grid argument](sessions/2026-12-03-following-the-sole-blocker.md) · [Exact pair-grid check](sessions/check_blocker_pairs.py)
+
+**DISPROVEN** for a single replacement from the extremes. On the four-hand seed either partner gives the same winning third. On $0,1,4,5,6,7,11$ with zero red, only the pair $(6,7)$ wins among all 15 pair-sum grids. The sole blocker at $1/6$ is 6. Keeping 1 gives sevenths, where 7 is the sole blocker at $1/7$. Pairing the two blockers predicts $4/13$ with clearance $2/13$. **OPEN:** can the extreme pair belong to a set of failed pairs closed under every switch to a blocker?
