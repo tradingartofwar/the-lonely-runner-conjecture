@@ -1,0 +1,9 @@
+# Pair-sum panel specification
+
+This panel fixes red at zero and uses N−1 distinct positive integral relative speeds with common gcd 1. Candidate denominators are sums of two distinct speeds. All divisors r≥2 of a candidate q may occur after reducing a/q. A reduced numerator must be coprime to r. Equality at 1/N clears.
+
+For each q, the ranking score counts redundant opponents after identifying residues up to sign. Discard q whenever it divides a speed, then try the highest score, breaking ties by smallest q. Test whether the chosen q has any surviving numerator (including nonunits on its original grid). Compare the existence of a successful primitive q, and the existence of a successful denominator with the maximum taken over all q and their divisors.
+
+Two sufficient overlap bounds are tested across all reduced denominators, provided no speed is zero modulo r. First group speeds modulo r up to sign, and sum the numbers of primitive numerators forbidden by one representative of each class. If the sum is below phi(r), a numerator survives. Next subtract the maximum-weight spanning-tree overlap of those blocked sets. Test the same strict inequality. Bound failures are undecided. Direct union of all forbidden sets supplies the exact outcome.
+
+The compact panel takes all (N−1)-subsets of [1,N+3] at each N=5,...,14, retaining gcd 1. The separately generated stress panel uses Random(120327), selecting 24 distinct normalized lineups per size for each design. The first samples N−1 speeds in [1,8N]. The second samples floor((N−1)/2) in [1,2N] and the rest in [7N+1,9N]. The panels test fixed-red lineups. They do not assert any (N)-uniform theorem. On each panel record failures and successes. Search supplemental examples separately from the scheduled panel and label them accordingly.
