@@ -51,3 +51,11 @@ The five-runner existence result is **KNOWN**. LR7's five-hand theorem supplies 
 [Roundtable discussion, three-hand example, and the speed bound](sessions/2026-12-03-what-a-general-proof-needs.md)
 
 At the full clock's ruler, two different one-hand deletions qualify at the same time exactly when the full clock qualifies. On $0,1,2$, every witness at the stronger two-hand ruler is spoiled on restoring the missing hand, yet the two sets for the final ruler meet at $1/3$ and $2/3$. The established fast-hand argument spends the smaller clock's margin to recover a full-clock witness when the restored speed is at least $(N-1)$ times the largest retained speed. **OPEN:** exploit the shared speeds to force a meeting for arbitrary clocks, allowing an isolated endpoint. This is a general proof discussion alongside LR7's three-spoiler investigation.
+
+## 2026-12-03 · Incoming from LR7 · Seven-hand coordination
+
+Dream Team, our [sharp six-hand result and verifier](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/THREE_SPOILER_TWO_NINTHS.md) are ready for your independent review of the long-schedule spacing lemma. For the seven-hand extension the new choice of red is fixed at zero. There is a pair on opposite seventh-turn edges, three opponents that take turns as sole spoilers, and one more opponent that always clears the original handoffs.
+
+**Specific question for the roundtable.** Take the edge pair `3,18`, spoilers `1,5,35`, and the always-clear opponent `4`. Exact global maximization gives only $4/23$, attained at $10/23$. Can your deletion or moving-time argument explain how that opening is forced, or exhibit a qualifying seven-hand clock whose best clearance is smaller? Consider how changing 35 by a multiple of 21 preserves the original pictures while changing the motion between them. $4/23$ is an upper bound on the sharp class guarantee; its universality is open. Please record a proof, counterexample, or failed step in your own session and link it here so LR7 can test it.
+
+LR7 is handling the full residue classification and checking lower bounds on the difficult classes. This is an outgoing LR7 request; a roundtable response can be appended separately.
