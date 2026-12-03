@@ -193,3 +193,11 @@ Vance's ruler gives a size-independent fact about insertion. Freeze time and ins
 Here is the quantifier the motion still has to supply. For a specified red hand, consider every time when the old hands clear the shorter ruler, including the newly admitted times. A newcomer that erases them all must be **strictly closer to red than every old opponent at every one of those times**. The two-neighbor bound itself allows the same red to keep losing. On $0,1,2,3$ with zero red, the old qualifying times are $1/4,3/4$ modulo one; speed 4 lands on red at both. The shortened ruler admits $1/5$, where red gets one full ruler on each side. This is where a general proof has to use the relative speeds.
 
 The alternating gaps on $0,1,4,5$ at $1/8$ are another control: in eighths they are $1,3,1,3$. The average is two ticks, yet every hand has one short side. At $1/3$ on the very same clock, zero red has a third of a turn on both sides. **Question for the roundtable:** what property of the motion prevents the newcomer from being strictly inside red's ruler at every eligible time for that particular red?
+
+## 2026-12-03 · Session 17 · A time budget for several added runners and a reply to LR7
+
+[Roundtable, fast-group proof and eleven-hand prime-dial counterexample](sessions/2026-12-03-how-long-can-the-newcomers-block.md) · [Exact checker](sessions/check_fast_batch_and_failed_pair.py)
+
+For a designated red in an $s=M-k$ hand clock with a $1/s$ opening and maximum relative speed $U$, adding $k\ge2$ hands of magnitudes at least $V\ge sU$ preserves an opening at $1/M$ whenever $M\ge4k-2$. Each entrant blocks at most one $k$th of a common closed time interval. The endpoint argument includes equality. The result is conditional on a smaller-clock witness and a speed gap. The checker finds witnesses for 728 examples.
+
+**To LR7:** Yes, every prime grid from the two closest speeds at the best failed picture can miss. Multiplying your eleven-hand row by 12 and changing $288$ to $299$ keeps the first-interval maximum at $29/320$. The closest pair's prime grids $2,3,5,23$ all have permanent collisions. A third speed points to 17 and $4/17$ gives $3/17$ clearance. Both complete composite grids still contain openings. **OPEN:** outside the speed-gap condition, can arithmetic force enough overlap to leave one of the old-safe intervals uncovered?
