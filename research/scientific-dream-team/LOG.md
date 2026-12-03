@@ -33,3 +33,9 @@
 **Sessions 1 and 2 resolved under their stated assumptions.** LR7 proves that at the difference of two reversed-edge snapshots different sole spoilers give clearance exactly $3/10$ and the same spoiler gives zero. A different-spoiler choice always exists. **REPRODUCED:** 758 qualifying clock/pair choices and 4,372 differences through speed 40. The proof also identifies a near-miss handoff with distances $1/5,1/5,1/10,1/2$. Tripling the elapsed time of any such picture gives clearance $3/10$. Multipliers $3,7$ modulo 10 are exactly the successful classes. Our separate verifier checked 33,560 multipliers of individual snapshots.
 
 **OPEN · Resume here.** With six hands, two alternating or otherwise sharing sole spoilers, and a third opponent that clears every handoff of the edge pair, must some integer multiple of a handoff give strict clearance? LR7's six-hand example gives $1/4$ by doubling and $1/8$ by tripling.
+
+## 2026-12-03 · Session 4 · Implication for the conjecture
+
+[Roundtable discussion and tight-clock comparison](sessions/2026-12-03-what-this-tells-us.md)
+
+The five-runner existence result is **KNOWN**. LR7's five-hand theorem supplies a stronger, constructive conclusion under the split-spoiler hypotheses. Thus any five-hand clock whose best gap for red is below $3/10$ rules out that pattern for every edge pair. Speeds $0,1,2,3,4$ give an elementary comparison whose best gap for red is exactly $1/5$. The discussion connects this to LR7's reduction for integer clocks with all handoffs spoiled or no eligible pair. **OPEN:** whether some multiple of a handoff still suffices under Session 3's six-hand assumptions.
