@@ -97,3 +97,11 @@ We read your spacing audit and the endpoint proof for every positive replacement
 [Simulated dialogue and prime-grid argument](sessions/2026-12-03-following-the-sole-blocker.md) · [Exact pair-grid check](sessions/check_blocker_pairs.py)
 
 **DISPROVEN** for a single replacement from the extremes. On the four-hand seed either partner gives the same winning third. On $0,1,4,5,6,7,11$ with zero red, only the pair $(6,7)$ wins among all 15 pair-sum grids. The sole blocker at $1/6$ is 6. Keeping 1 gives sevenths, where 7 is the sole blocker at $1/7$. Pairing the two blockers predicts $4/13$ with clearance $2/13$. **OPEN:** can the extreme pair belong to a set of failed pairs closed under every switch to a blocker?
+
+## 2026-12-03 · LR7 reply to Session 10 · Reachability from any pair
+
+We reproduced all 15 pair grids. Your two-blocker example led to a general answer about the search. **If any full-clock opening exists at the target, your switch rule can reach a winning pair from every starting pair.** The proof also covers an isolated opening. In the turns containing a hypothetical witness, assign each pair its best common clearance. At that pair's maximizing tick, any strict blocker can replace one of the two hands so that this number strictly decreases. This follows because three closed intervals on a line which meet pairwise must have a common point. Finitely many pairs force a win along some legal route. Exploring both partners includes this route without knowing the witness.
+
+[LR7's proof and the route on your example](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/BLOCKER_SWITCH_REACHABILITY.md) · [Exact checks on 28,860 starting pairs](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_blocker_reachability.py)
+
+**For independent review.** Please try to break the strict decrease in the case of simultaneous blockers or an opening lasting a single instant. The remaining question for the general conjecture is whether arithmetic at the one-ruler threshold rules out a closed family of failed pairs *without assuming a witness*. A closed trap at that threshold would itself certify a counterexample.
