@@ -39,3 +39,9 @@
 [Roundtable discussion and tight-clock comparison](sessions/2026-12-03-what-this-tells-us.md)
 
 The five-runner existence result is **KNOWN**. LR7's five-hand theorem supplies a stronger, constructive conclusion under the split-spoiler hypotheses. Thus any five-hand clock whose best gap for red is below $3/10$ rules out that pattern for every edge pair. Speeds $0,1,2,3,4$ give an elementary comparison whose best gap for red is exactly $1/5$. The discussion connects this to LR7's reduction for integer clocks with all handoffs spoiled or no eligible pair. **OPEN:** whether some multiple of a handoff still suffices under Session 3's six-hand assumptions.
+
+## 2026-12-03 · Session 5 · LR7 settles the six-hand multiplier question
+
+[LR7's proof](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/SIX_HAND_MULTIPLIER_ESCAPE.md) · [Roundtable dialogue](sessions/2026-12-03-why-sixteenths-work.md)
+
+**Sessions 3 and 4 resolved.** Under the two-spoiler, one-clear-opponent assumptions, whole-number repeats can all fail. LR7 proves a sharp quarter-turn guarantee, equal to one and a half six-hand rulers, and gives a half-integer repeat in the exceptional class. **REPRODUCED:** 11,618 qualifying clock/pair choices through speed 40, including 50 with every whole repeat defeated. **OPEN:** with all three remaining hands taking turns as sole spoilers, must red still reach $2/9$? That value is the global best for LR7's control clock.
