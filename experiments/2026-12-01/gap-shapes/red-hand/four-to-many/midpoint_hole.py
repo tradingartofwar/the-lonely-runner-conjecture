@@ -54,10 +54,11 @@ def _is_ok(column, new_slots, red, p, b, wide):
             and not _occupied_at(column,red-p*b))
 
 
-def _choose_fold(column, new_slots, red, p, include_wide):
+def _choose_fold(column, new_slots, red, p, include_wide, *,
+                 narrow_max=NARROW_MAX, wide_max=WIDE_MAX):
     """Mark all unavailable b's in one pass across the observer's class."""
-    cap = min(NARROW_MAX,p-1)
-    high = min(WIDE_MAX,p-1)
+    cap = min(narrow_max,p-1)
+    high = min(wide_max,p-1)
     wide_low = p//2+1
     occupied = bytearray((high if include_wide else cap)+1)
     for speed in column:
