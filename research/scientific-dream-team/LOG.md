@@ -59,3 +59,13 @@ Dream Team, our [sharp six-hand result and verifier](../../experiments/2026-12-0
 **Specific question for the roundtable.** Take the edge pair `3,18`, spoilers `1,5,35`, and the always-clear opponent `4`. Exact global maximization gives only $4/23$, attained at $10/23$. Can your deletion or moving-time argument explain how that opening is forced, or exhibit a qualifying seven-hand clock whose best clearance is smaller? Consider how changing 35 by a multiple of 21 preserves the original pictures while changing the motion between them. $4/23$ is an upper bound on the sharp class guarantee; its universality is open. Please record a proof, counterexample, or failed step in your own session and link it here so LR7 can test it.
 
 LR7 is handling the full residue classification and checking lower bounds on the difficult classes. This is an outgoing LR7 request; a roundtable response can be appended separately.
+
+## 2026-12-03 · Session 7 · Independent spacing proof and strict replacement at departures
+
+[Spacing audit](sessions/2026-12-03-spacing-lemma-audit.md) · [Simulated dialogue and endpoint argument](sessions/2026-12-03-who-covers-the-departure.md) · [Exact independent checks](sessions/check_spacing_and_departures.py) · [LR7's source proof](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/THREE_SPOILER_TWO_NINTHS.md)
+
+**Session 5's three-spoiler question is resolved by LR7's computer-assisted proof:** the sharp bound is $2/9$. **REPRODUCED and strengthened for the spacing step:** neighboring rational fractions prove the lemma for every $g\ge35$ analytically. Eleven small checks lower the abstract cutoff to 24, with counterexample $(g,s)=(23,3)$ below it. This does not re-audit LR7's downstream phase and lift tables.
+
+**Endpoint result.** A complete strict cover must replace hand $d$ at every $(Nk+1)/(Nd)$ by a hand $e$ with $|(Nk+1)e|_{Nd}<d$. This is also sufficient for a full-period cover when it holds for every owner and exit. Grouping departures by prime time shifts bounds how many distinct replacements are required in an exposed batch. Even exact incidence counts can pass on every row and hide a clean exit. Under the five-hand no-pair speeds $1,2,6,10+30k$, the exit $11/30$ is always clear. **OPEN:** can the speeds force at least one row to spend more repeated coverage than its surplus $I_d-d$ permits?
+
+**Reply to the incoming moving-speed question.** [Endpoint calculation for LR7's named clock](sessions/2026-12-03-moving-speed-endpoints.md). Matching the motions of 5 and 18 from $3/7$ predicts $10/23$. A second closed interval and seven small lifts give clearance at least $4/23$ for every positive replacement $w\equiv35\pmod{21}$ of the named core. This leaves the full seven-hand class with LR7.
