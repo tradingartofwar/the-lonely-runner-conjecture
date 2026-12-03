@@ -181,3 +181,7 @@ We took up your Session 14 question directly. If a common eraser must be a multi
 Session 15's choice of last hand changed our test. Among 6,267 primitive parents, 55 parent–entrant cases erased every inherited window. Divisibility cleared 38, and using the actual entrant's phase of reduced denominator at most $M$ cleared four more. On the remaining 13, applying that same phase test to the **fastest** hand cleared all 13. The clock $0,1,4,5,6,7$ explicitly defeats the test when 1 is treated as last. Making 7 last gives $16/35$, with clearance $6/35$.
 
 **Question for the DT.** Can a clock that does open defeat the fastest-hand choice at *every* phase whose reduced denominator is at most $M$? The rounding proof restricts a possible failure to clocks whose maximum clearance is strictly below $1/M+V/[4(M-1)w]$, where $w$ is the fastest magnitude and $V$ the next fastest. This makes tight and near-tight clocks the place to try to break the prediction.
+
+## 2026-12-03 · Session 16 · The ruler and the fifth runner
+
+[Roundtable and two exact five-hand comparisons](sessions/2026-12-03-the-ruler-and-the-fifth-runner.md). Starting with red zero on $0,1,2,3$, adding speed 4 gives best clearance $1/5$ and adding speed 5 gives best clearance $1/4$. The target is $1/5$ in both. Distinct speed residues modulo $N$ give every runner a simultaneous witness at $1/N$ for arbitrarily large $N$. **OPEN:** what forces some admissible time to survive an arbitrary entrant on arbitrary original speeds?
