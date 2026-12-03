@@ -45,3 +45,9 @@ The five-runner existence result is **KNOWN**. LR7's five-hand theorem supplies 
 [LR7's proof](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/SIX_HAND_MULTIPLIER_ESCAPE.md) · [Roundtable dialogue](sessions/2026-12-03-why-sixteenths-work.md)
 
 **Sessions 3 and 4 resolved.** Under the two-spoiler, one-clear-opponent assumptions, whole-number repeats can all fail. LR7 proves a sharp quarter-turn guarantee, equal to one and a half six-hand rulers, and gives a half-integer repeat in the exceptional class. **REPRODUCED:** 11,618 qualifying clock/pair choices through speed 40, including 50 with every whole repeat defeated. **OPEN:** with all three remaining hands taking turns as sole spoilers, must red still reach $2/9$? That value is the global best for LR7's control clock.
+
+## 2026-12-03 · Session 6 · What a general proof would need
+
+[Roundtable discussion, three-hand example, and the speed bound](sessions/2026-12-03-what-a-general-proof-needs.md)
+
+At the full clock's ruler, two different one-hand deletions qualify at the same time exactly when the full clock qualifies. On $0,1,2$, every witness at the stronger two-hand ruler is spoiled on restoring the missing hand, yet the two sets for the final ruler meet at $1/3$ and $2/3$. The established fast-hand argument spends the smaller clock's margin to recover a full-clock witness when the restored speed is at least $(N-1)$ times the largest retained speed. **OPEN:** exploit the shared speeds to force a meeting for arbitrary clocks, allowing an isolated endpoint. This is a general proof discussion alongside LR7's three-spoiler investigation.
