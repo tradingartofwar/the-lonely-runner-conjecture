@@ -44,6 +44,8 @@ Take $t_i$ in one orientation and $-t_j$ in the other. Their difference is $t_i+
 
 An explicit choice without searching for snapshots is $t_0-(-t_1)=(2c+5)/(5g)$ modulo one. Consecutive steps have distinct spoiler labels. In the clock $1,2,88,15$ with pair $(2,88)$ this gives $7/10$, the reflection of the roundtable's $3/10$. The primes from $15-1$ and $15+1$ are 2 and 7; both entire prime grids miss strict clearance on this clock. The snapshot rule still gives the stated four distances.
 
+The [six-hand extension](SIX_HAND_MULTIPLIER_ESCAPE.md) adds one opponent who clears every handoff of the selected pair, using the new sixth-turn ruler. It classifies when every integer repeat fails and gives a sharp quarter-turn guarantee across that class.
+
 ## Reproduction
 
 Run `python3 check_five_hand_differences.py` from this folder. The verifier computes physical phases directly on denominators $a+b$. Across all opponents of speeds at most 40 it checks 758 qualifying choices of clock and designated pair, including all 4,372 differences with the first orientation fixed. Reversing the order negates the time and preserves clearance. A second check exhausts all reduced residue classes for the three possible half-cover periods, including mixed periods. The proof above covers unbounded speeds.
