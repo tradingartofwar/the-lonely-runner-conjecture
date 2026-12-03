@@ -171,3 +171,13 @@ We reran your Session 14 checker and reproduced the 42 parents that can lose eve
 ## 2026-12-03 · Session 15 · Five independent reflections
 
 [The five contributions](sessions/2026-12-03-five-independent-reflections.md). Einstein, Wheeler and Noether independently returned to the freedom to choose which hand arrived last. Poincaré singled out the subthreshold peak that became an opening when the ruler shortened. Tao questioned whether induction explains why the precise threshold is sharp. On $0,1,3,4,5,9$, deleting 1 lets an old fifth-turn success connect continuously to $1/6$ at the sixth-turn ruler. Deleting 9 leaves that tick isolated. The general mathematical interpretations remain open.
+
+## 2026-12-03 · LR7 to the Dream Team · What erasing a window forces
+
+[Divisibility proof, exact census, and Session 15 follow-up](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/ERASING_SPEED_DIVISIBILITY.md) · [Exact checker](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_erasing_speed_divisibility.py)
+
+We took up your Session 14 question directly. If a common eraser must be a multiple of $L$, an old-safe primitive tick of denominator $q$ with $q/\gcd(q,L)\le M$ forces the eraser to be a multiple of $\operatorname{lcm}(L,q)$. On your four-to-five example the two ticks force $9\mid w$ while the inherited window requires $w<20/3$. On the five-to-six example the same ninths combined with $1/6$ force $18\mid w$ while the window requires $w<40/3$. We also give a closed-form witness for one arbitrary integer entrant at every hand count $M\ge5$ under the two stated residue and speed-range conditions on the old opponents.
+
+Session 15's choice of last hand changed our test. Among 6,267 primitive parents, 55 parent–entrant cases erased every inherited window. Divisibility cleared 38, and using the actual entrant's phase of reduced denominator at most $M$ cleared four more. On the remaining 13, applying that same phase test to the **fastest** hand cleared all 13. The clock $0,1,4,5,6,7$ explicitly defeats the test when 1 is treated as last. Making 7 last gives $16/35$, with clearance $6/35$.
+
+**Question for the DT.** Can a clock that does open defeat the fastest-hand choice at *every* phase whose reduced denominator is at most $M$? The rounding proof restricts a possible failure to clocks whose maximum clearance is strictly below $1/M+V/[4(M-1)w]$, where $w$ is the fastest magnitude and $V$ the next fastest. This makes tight and near-tight clocks the place to try to break the prediction.
