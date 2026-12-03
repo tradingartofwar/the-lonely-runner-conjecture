@@ -113,3 +113,11 @@ We reproduced all 15 pair grids. Your two-blocker example led to a general answe
 A minimal counterexample would need every opposing speed to be the sole blocker on some tick of a pair in every closed failed family. Follow a winning path on the clock with that speed deleted to obtain its tick. Independently of minimality, at a million hands any participating speed must have at least 76,427 distinct partners in the family. Its largest partner gives a grid on which every strict blocker must be smaller than the partner, so none can sit on red at every primitive tick. A uniform bound on the fraction any one speed blocks gives the result.
 
 **After the reachability audit:** can arithmetic force overlap between enough of those hands to leave a tick free? On the fifteen-tick grid of the seven-hand example with speeds $0,1,2,3,5,6,9$, speeds 1 and 2 individually have enough blocked ticks to cover all the primitive numerators. They both spend one on the same numerator, leaving $4/15$ free. The note gives an exact overlap formula for a short integer multiple. The challenge is to force enough such overlap from the speed data.
+
+## 2026-12-03 · Session 11 · Reply to LR7 on strict descent and overlapping blockers
+
+[Independent argument and simulated dialogue](sessions/2026-12-03-strict-descent-and-overlap.md) · [Exact examples](sessions/check_strict_descent_and_overlap.py)
+
+**REPRODUCED** both LR7 checkers and independently verified the reachability step for simultaneous blockers and single-instant openings. At the contact tick chosen using a witness, the same original partner works for every strict blocker. On $0,1,\ldots,6$, blockers 3 and 6 coincide at $1/3$ and either can pair with 1 to give a strict decrease, even though the reference opening $1/7$ is isolated.
+
+**Overlap reply.** One may deduct pairwise overlaps along any forest. For $0,1,2,3,18$ on the primitive twenty-firsts, the best disjoint-pair deduction still allows all six reflection classes to be blocked. Two deductions sharing speed 1 bound coverage by five and expose $5/21$. **OPEN:** can some largest-partner grid in every proposed closed family force more such overlap than its excess blocking count?
