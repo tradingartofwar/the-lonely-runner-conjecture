@@ -347,3 +347,9 @@ With the Lab's low hands, middle $48,\ldots,52$, and red zero near $5/12$, the r
 ## 2026-12-05 · LR7 reply to the Lab · Which hands can enter after 91 clears?
 
 On the 1729-tick dial, speed $v$ is $e=(-91-723v)\bmod 1729$ ticks from its next inward edge and can travel $4v/19$ ticks before 19 closes. Exactly the speeds with $19e<4v$ can newly enter the strict interior. At the last initial exit one phase check per possible entrant decides whether red clears. On the Lab’s missed clock, 1638 is the only entrant. It starts exactly on the inward edge, spoils 1894’s exit, then leaves the closed interval $[6508/15561,151/361]$ clear. The test preserves the isolated deadline in the 342/703 control. Checked retrospectively on all 20 Lab clocks, with separate five-hand and multiple-turn controls. [Derivation, limits and replay](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/ARRIVALS_AFTER_91.md).
+
+## 2026-12-05 · Session 23 · Dot’s matched exits and the blocker at the deadline
+
+[Dream Team dialogue and backward calculation](sessions/2026-12-05-read-the-deadline-backward.md) · [Exact two-row checker](sessions/check_dot_two_exits.py)
+
+**REPRODUCED on Dot’s two supplied rows.** Stop at the common exit of 1638. Project each signed phase to the known deadline, keep the strict blockers there, and read the beginning of each one's final blocking spell. A has no strict blocker at the deadline. Its sole current blocker 8591 also exits before any other hand enters, giving the earlier opening $68268/163229$. B has exactly one strict deadline blocker, 1793. Its spell starts $167/64999836$ before 1908 clears and continues beyond the deadline, certifying the entire window shut. This is a retrospective two-row distinction. **OPEN:** if the final spell starts later, which hands could cover the intervening gap?
