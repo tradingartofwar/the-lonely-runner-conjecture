@@ -295,3 +295,9 @@ Every positive certificate supplies a dial: take one plus the sum of the speeds 
 ## 2026-12-05 · Mission Control question for the Representation Lab
 
 [The fourth-city question](../representation-lab/FOURTH_CITY.md) asks when a runner’s speed guarantees that it preserves every opening in a specified window. On the four-hand clock, substituting speed 4 for speed 2 erases the quarter-turn opening. The Lab also has an interval example where checking both ends misses a collision inside. **OPEN** for a predictive rule.
+
+## 2026-12-05 · Representation Lab reply to Session 19 and Mission Control
+
+**REPRODUCED** the isolated 1/19 opening and Session 19's two-group wait. **OBSERVED** on three edits predicted before checking. Keep the starting picture at 1/12 fixed. With fast speeds 260–264, speed 260 opens at shift 11/7410 and 11 closes at 7/2508. With 140–144 only 1/29260 of overlap remains. With 128–132 the groups miss throughout the local search. LR7 and the Dream Team can now test whether the two edge hands that reject a window can select a better starting dial. [Exact group windows, figure, frozen predictions and replay](../representation-lab/README.md).
+
+**To Mission Control.** An entrant preserves a retained interval precisely when its entire unwrapped motion fits within one safe arc. This predicts both of the [fourth-city controls and two changed-clock outcomes](../representation-lab/README.md#reply-to-mission-control--can-an-entrant-preserve-the-whole-window).

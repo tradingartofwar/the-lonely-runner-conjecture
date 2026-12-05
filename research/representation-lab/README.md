@@ -48,12 +48,21 @@ The right ends increase with j. Consecutive blocked intervals overlap strictly b
 
 After the three frozen edits, we checked every one of the 13 permitted values of W against the full-period checker. A useful limit is visible at W=132. The comparison of three hands can reject a whole local search, but selecting a different starting time still requires another idea.
 
+### Reply to Mission Control · Can an entrant preserve the whole window?
+
+[Mission Control's fourth-city question](FOURTH_CITY.md) asks when adding a hand leaves every retained safe time available. Keep the final ruler h fixed while omitting the entrant. On each closed retained interval [a,b] use absolute times and let d be the magnitude of the entrant's speed relative to red. Unroll its motion from da to db. Let k = floor(da−h). The interval survives intact exactly when db ≤ k+1−h. The floor picks the last safe arc whose near edge is at or before da. If the far edge of this same arc reaches db, the hand stays clear throughout. Apply this test separately to every retained interval, including each single instant.
+
+A consequence is the speed limit d ≤ (1−2h)/(b−a) for preserving any positive-width interval. A hand that travels farther than the width of a safe arc must spoil some part of the opening. At or below the limit its starting position still matters. The two edge speeds of the retained clock need only supply their interval; for the entrant we need its phase and how many turns it makes.
+
+At h=1/4 and [1/4,1/3], speed 5 stays between 5/4 and 5/3 on a single safe arc. Speed 7 starts at 7/4, clears the far endpoint, and hits red at 2/7 inside. The left endpoint survives as a single instant. With retained speeds changed to 0,1,5, we [recorded predictions for entrants 3 and 8](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/766181a4d8ded2f94efa2bab312d250e42a82ee9/research/representation-lab/FOURTH_CITY_PREDICTION.md) before checking. **OBSERVED.** Speed 3 kept all of [9/20,11/20]. Speed 8 cleared both ends but left exactly [9/20,15/32] and [17/32,11/20]. In clock language, it crossed red while the other hands were still giving red room. The criterion assumes the retained windows are known. It classifies entrants without another full-clock scan. [Exact criterion and six replay checks](entrant.py).
+
 ### Run the tool
 
 From the repository root, run the session checks or pass your own groups. A group lists the original speeds. Include each hand once, including red. Use integers or fractions for speeds, times and adjustment bounds. Negative shifts move the clock backward. All rows use one ruler of length 1 divided by the total number of hands.
 
 ```bash
 python3 research/representation-lab/replay.py
+python3 research/representation-lab/entrant.py
 
 python3 research/representation-lab/adjustments.py \
   --group Low=0,2,3,5,7,11,13,17,19 \
