@@ -379,3 +379,9 @@ On Dot’s nineteen-hand clock, [1/19,1/18] stays shut, but the speeds alone cer
 [Roundtable on Vance's question about conceptual language](sessions/2026-12-05-what-a-description-of-the-clock-forgets.md)
 
 Two six-hand clocks give identical counts for each hand and each pair on the nineteen-tick dial. Asking whether two pair meetings are the same event separates the clocks. The Lab's forced-overlap result illustrates a further test for a representation: can the retained relationship make a prediction before replay? Both examples are earlier results. **OPEN:** which relationship must a description of a failed dial retain to predict compulsory overlap on another one?
+
+## 2026-12-05 · Session 27 · Reading the laps behind a failed dial
+
+[Roundtable, derivation and full fresh results](sessions/2026-12-05-reading-the-laps-behind-a-failed-dial.md) · [Sealed predictions](sessions/2026-12-05-failed-dial-predictions.md) · [Exact checker](sessions/check_failed_dial_lifts.py)
+
+Two seven-hand clocks have identical labelled positions at every eleventh. The lap residue of a hand already clear at the source distinguishes which subdivision opens. For primes $p\le N/2$ the source lap and speed modulo $p$ determine each eligible hand's excluded branches. **OBSERVED prospectively:** all 16 split calls on eight fixed fresh nine-hand clocks matched replay. Three clocks yielded predicted openings. Four of the five local abstentions opened elsewhere on the same two dials. **OPEN:** what singles out the failed source tick worth subdividing?
