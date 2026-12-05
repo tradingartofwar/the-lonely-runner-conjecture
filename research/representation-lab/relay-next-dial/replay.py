@@ -168,6 +168,39 @@ def score_sealed_lr7():
     assert seen == claim_points and len(claim_points) == len(rows)
 
 
+def score_dream_points():
+    panel = list(clocks(HERE / "panel.tsv"))
+    calls = proposals(HERE / "dream-nominations.tsv", panel)
+    yield ("case", "status", "time", "clearance", "strict_blockers", "edge_hands",
+           "point_type", "fixed_hit", "selection_work")
+    for c in panel:
+        ruler = F(1, c.n)
+        nominated, work = calls[c.case, "Dream Team"]
+        first_hit = any(clearance(c.speeds, t) >= ruler for t in children(1, c.q))
+        if first_hit:
+            assert not nominated
+            yield (c.case, "first", "-", "-", "-", "-", "-", "-", work)
+            continue
+        fixed_hit = any(clearance(c.speeds, t) >= ruler for t in children(5, c.q))
+        if not nominated:
+            yield (c.case, "abstain", "-", "-", "-", "-", "-", fixed_hit, work)
+            continue
+        den = nominated[0].denominator
+        assert all(t.denominator == den for t in nominated)
+        assert den <= 3*c.q and den not in (c.q, 2*c.q, 3*c.q)
+        for t in nominated:
+            gap = clearance(c.speeds, t)
+            blockers = [v for v in c.speeds if clearance((v,), t) < ruler]
+            edges = [v for v in c.speeds if clearance((v,), t) == ruler]
+            if blockers:
+                kind = "blocked"
+            else:
+                sides = {(v*t) % 1 for v in edges}
+                kind = "isolated" if len(sides) == 2 else "positive-window"
+            yield (c.case, "hit" if not blockers else "miss", t, gap, formatted(blockers),
+                   formatted(edges), kind, fixed_hit, work)
+
+
 def verify_published_controls(panel):
     published = {"S27-F8": (F(5, 14), F(1, 7)), "S28-13-5": (F(5, 11), F(2, 11)),
                  "S28-13-7": (F(1, 14), F(3, 14)), "consecutive-0-8": (F(1, 9), F(1, 9))}
@@ -189,6 +222,15 @@ def check_matched_control():
         assert (p, p) in full if hand == 7 else (p, r) in full
 
 
+def audit_frozen_points():
+    # Compare the two sealed point-prediction arms with the fixed fallback.
+    panel = list(clocks(HERE / "panel.tsv"))
+    noms = {}
+    for filename in ("lr7-nominations.tsv", "dream-nominations.tsv"):
+        noms.update(proposals(HERE / filename, panel))
+    return scores(panel, noms)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--frozen-nominations", type=Path,
@@ -196,7 +238,21 @@ def main():
     parser.add_argument("--blocker-claims", type=Path, help="verify a frozen table of strict blockers")
     parser.add_argument("--sealed-lr7", action="store_true",
                         help="verify only LR7's publicly named times and strict blockers; no denominator scan")
+    parser.add_argument("--sealed-dream", action="store_true",
+                        help="verify only the Dream Team's published point nominations")
+    parser.add_argument("--audit-frozen-points", action="store_true",
+                        help="full circle and denominator audit for both frozen point rules")
     args = parser.parse_args()
+    if args.audit_frozen_points:
+        if args.sealed_lr7 or args.sealed_dream or args.frozen_nominations or args.blocker_claims:
+            parser.error("Use --audit-frozen-points alone.")
+        csv.writer(sys.stdout, delimiter="\t", lineterminator="\n").writerows(audit_frozen_points())
+        return
+    if args.sealed_dream:
+        if args.sealed_lr7 or args.frozen_nominations or args.blocker_claims:
+            parser.error("Use --sealed-dream alone.")
+        csv.writer(sys.stdout, delimiter="\t", lineterminator="\n").writerows(score_dream_points())
+        return
     if args.sealed_lr7:
         if args.frozen_nominations or args.blocker_claims:
             parser.error("Use --sealed-lr7 alone.")
