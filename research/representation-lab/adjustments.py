@@ -9,6 +9,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from lonely_runner.checker import ComputationLimitError, MAX_INTERVALS, rational
+from verification import verify_rows
 
 
 @dataclass(frozen=True)
@@ -97,6 +98,7 @@ def adjustments(groups, red, start, lo, hi):
 
 def print_rows(groups, red, start, lo, hi):
     labelled, common = adjustments(groups, red, start, lo, hi)
+    verify_rows(groups, red, start, lo, hi, labelled, common)
     print(f"red {red}, start {start}, ruler 1/{sum(map(len, groups.values()))}, shifts [{lo}, {hi}]")
     for name, row in [*labelled.items(), ("All groups together", common)]:
         print(name)
@@ -112,6 +114,8 @@ def print_rows(groups, red, start, lo, hi):
             shape = (f"instant {window.left}" if window.left == window.right
                      else f"[{window.left}, {window.right}]")
             print(f"  {shape}   opens: {', '.join(left)}   closes: {', '.join(right)}")
+
+    print("All rows verified with the repository exact checker.")
 
 
 if __name__ == "__main__":
