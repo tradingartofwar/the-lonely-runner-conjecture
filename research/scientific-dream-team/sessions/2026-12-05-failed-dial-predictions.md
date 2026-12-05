@@ -32,3 +32,40 @@ Every source dial fails by construction. The thirteen-tick phases include every 
 ## Sequence and scoring
 
 First commit this design and checker. Run only `forecast`, which reads centered source residues, lap counts and speed residues modulo 2 and 3. Commit its calls before running `replay`. Replay independently checks every destination tick using exact rational distances, including edge contacts. Compare both splits on all eight rows and report hits, abstentions and any openings elsewhere on a dial where the local test abstains. Success on these fixtures would test implementation and prospective use within the stated lifting rule. It would leave unrelated dials and universal existence open.
+
+## Sealed predictions before replay
+
+The only executed checker mode since the design commit was `forecast`. For the fresh clocks the first-choice calls are $14/39$ on F2 and F5, $1/26$ on F6, and abstentions on F1, F3, F4, F7 and F8. The exact output below lists all surviving children of the source tick. A dash means the split leaves no child of that tick free. The independent full-dial reference has not yet been run on these eight clocks.
+
+```text
+A speeds 34 13 14 4 5 6
+  2 1/22
+  3 -
+B speeds 34 24 14 4 5 6
+  2 -
+  3 23/33
+F1 speeds 40 15 55 17 70 128 6 7
+  2 -
+  3 -
+F2 speeds 27 80 68 43 70 115 6 7
+  2 -
+  3 14/39
+F3 speeds 118 93 120 43 31 50 6 7
+  2 -
+  3 -
+F4 speeds 105 54 81 30 83 63 6 7
+  2 -
+  3 -
+F5 speeds 40 41 107 43 31 102 6 7
+  2 -
+  3 14/39
+F6 speeds 118 67 3 30 109 115 6 7
+  2 1/26
+  3 -
+F7 speeds 53 15 120 95 18 89 6 7
+  2 -
+  3 -
+F8 speeds 118 41 120 121 44 102 6 7
+  2 -
+  3 -
+```
