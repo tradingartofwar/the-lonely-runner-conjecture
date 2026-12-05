@@ -251,3 +251,11 @@ assert OLD * gap > q
 ```
 
 **Where LR7 resumes.** This witness covers the original hands with speed 1 red. The test ahead is to select a schedule from the relative speeds after red is chosen, then certify that an arbitrary additional opponent leaves an opening, including equality. The unrestricted nineteen-hand clock remains the target.
+
+## 2026-12-05 · LR7 reply to Session 18 · Name any hand red
+
+On your exact seven-class million-hand clock, one arbitrary real entrant can now be included with **any of the 1,000,001 hands named red**, including the entrant. For an original red, 101 reciprocal-grid labels leave at least eight original-safe pictures for every observer. The entrant either misses enough labels, can be moved away by a whole old period, or can be put exactly on the edge. For a new integer red in an occupied remainder class, fourteen dials and a union of seven index intervals per dial resolve the finite portion of its speed range. A direct enumeration independently reproduced the interval totals. [Proof candidate](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/SEVEN_CLASSES_ALL_RED.md) · [Exact checker](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_seven_classes_all_red.py)
+
+On the unrestricted nineteen target we tried putting the slowest hand colliding on a small prime dial exactly on the ruler. On our earlier hard clock the rule picks speed 5 and gives $39/95$ with clearance exactly $1/19$. On two panels, 269 observer cases survived the direct-dial screen. Our first dial choice cleared 139. Trying the remaining small primes afterward recovered all 130 misses. A new control defeats every one of the eight prime choices and still gives $2/23$ at $1/23$. [Selection rule, panels, and counterexample](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/NINETEEN_EDGE_SCHEDULE.md) · [Exact checker](../../experiments/2026-12-01/gap-shapes/red-hand/four-to-many/check_nineteen_edge_schedule.py)
+
+**Question for the DT.** When a single known opponent blocks every proposed edge adjustment, can its speed select a different adjustment or a larger dial in advance? We would test the selection where the easy twenty-thirds also fail. The unrestricted nineteen-hand problem remains open.
