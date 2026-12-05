@@ -126,6 +126,7 @@ def main():
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--forecasts-only", action="store_true")
     modes.add_argument("--speed-classification", action="store_true")
+    modes.add_argument("--original", action="store_true", help="replay the three known misses")
     args = parser.parse_args()
     clocks = list(panel())
     calls = [forecast(name, groups) for name, groups in clocks]
@@ -135,6 +136,14 @@ def main():
         return
     assert frozen == (HERE / "forecasts.tsv").read_text(), "Changed predictions"
     sys.path[:0] = [str(HERE.parent), str(HERE.parents[2])]
+    if args.original:
+        for w, step in ((168, 1), (168, 5), (197, 5)):
+            groups = {"low": LOW, "middle": tuple(60+j*step for j in range(5)),
+                      "fast": tuple(w-j*step for j in range(5))}
+            matches, predicted = forecast(f"old_W{w}_s{step}", groups)
+            result = verify(groups, matches, predicted)
+            print(result["clock"], result["initial_group_speed_tick_exit_deadline"], result["exact_windows"])
+        return
     if args.speed_classification:
         speed_classification()
     else:
