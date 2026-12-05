@@ -1,0 +1,340 @@
+{
+  "small_controls": 86,
+  "settings": [
+    1,
+    2,
+    6,
+    12,
+    60,
+    420
+  ],
+  "panels": {
+    "7": {
+      "rows": 128,
+      "old_hits": 1,
+      "by_q": {
+        "1": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "2": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "6": {
+          "acyclic": 0,
+          "subraces": 5,
+          "abstain": 123,
+          "beyond_old_bound": 5
+        },
+        "12": {
+          "acyclic": 0,
+          "subraces": 5,
+          "abstain": 123,
+          "beyond_old_bound": 5
+        },
+        "60": {
+          "acyclic": 0,
+          "subraces": 24,
+          "abstain": 104,
+          "beyond_old_bound": 24
+        },
+        "420": {
+          "acyclic": 27,
+          "subraces": 20,
+          "abstain": 81,
+          "beyond_old_bound": 47
+        }
+      },
+      "examples": {
+        "abstain": {
+          "speeds": [
+            3,
+            5,
+            7,
+            9,
+            12,
+            16
+          ],
+          "q": 420
+        },
+        "subraces": {
+          "speeds": [
+            1,
+            6,
+            7,
+            12,
+            15,
+            16
+          ],
+          "q": 60,
+          "proper_supports": [
+            [
+              [
+                1,
+                6,
+                7,
+                15,
+                16
+              ],
+              "22/105"
+            ]
+          ]
+        },
+        "both_miss": {
+          "speeds": [
+            1,
+            6,
+            10,
+            14,
+            15,
+            16
+          ],
+          "first": "11/49"
+        }
+      },
+      "exploratory_removal": 13,
+      "removal_beyond_q420": 3,
+      "exploratory_jumps": {
+        "hits": 117,
+        "graph_only": 4,
+        "both_miss": 7
+      }
+    },
+    "8": {
+      "rows": 128,
+      "old_hits": 1,
+      "by_q": {
+        "1": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "2": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "6": {
+          "acyclic": 0,
+          "subraces": 3,
+          "abstain": 125,
+          "beyond_old_bound": 3
+        },
+        "12": {
+          "acyclic": 0,
+          "subraces": 3,
+          "abstain": 125,
+          "beyond_old_bound": 3
+        },
+        "60": {
+          "acyclic": 0,
+          "subraces": 4,
+          "abstain": 124,
+          "beyond_old_bound": 4
+        },
+        "420": {
+          "acyclic": 1,
+          "subraces": 12,
+          "abstain": 115,
+          "beyond_old_bound": 13
+        }
+      },
+      "examples": {
+        "subraces": {
+          "speeds": [
+            6,
+            7,
+            8,
+            12,
+            14,
+            15,
+            18
+          ],
+          "q": 6,
+          "proper_supports": [
+            [
+              [
+                7,
+                8,
+                12,
+                14,
+                15,
+                18
+              ],
+              "1/56"
+            ]
+          ]
+        },
+        "abstain": {
+          "speeds": [
+            4,
+            5,
+            7,
+            8,
+            12,
+            17,
+            18
+          ],
+          "q": 420
+        },
+        "both_miss": {
+          "speeds": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            15,
+            18
+          ],
+          "first": "11/48"
+        }
+      },
+      "exploratory_removal": 3,
+      "removal_beyond_q420": 0,
+      "exploratory_jumps": {
+        "hits": 117,
+        "graph_only": 1,
+        "both_miss": 10
+      }
+    },
+    "9": {
+      "rows": 128,
+      "old_hits": 1,
+      "by_q": {
+        "1": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "2": {
+          "acyclic": 0,
+          "subraces": 0,
+          "abstain": 128,
+          "beyond_old_bound": 0
+        },
+        "6": {
+          "acyclic": 0,
+          "subraces": 17,
+          "abstain": 111,
+          "beyond_old_bound": 16
+        },
+        "12": {
+          "acyclic": 0,
+          "subraces": 24,
+          "abstain": 104,
+          "beyond_old_bound": 23
+        },
+        "60": {
+          "acyclic": 1,
+          "subraces": 25,
+          "abstain": 102,
+          "beyond_old_bound": 25
+        },
+        "420": {
+          "acyclic": 5,
+          "subraces": 32,
+          "abstain": 91,
+          "beyond_old_bound": 36
+        }
+      },
+      "examples": {
+        "abstain": {
+          "speeds": [
+            4,
+            6,
+            7,
+            8,
+            10,
+            17,
+            18,
+            19
+          ],
+          "q": 420
+        },
+        "subraces": {
+          "speeds": [
+            1,
+            6,
+            7,
+            8,
+            9,
+            14,
+            15,
+            20
+          ],
+          "q": 6,
+          "proper_supports": [
+            [
+              [
+                1,
+                7,
+                8,
+                9,
+                14,
+                15,
+                20
+              ],
+              "10/63"
+            ]
+          ]
+        },
+        "both_miss": {
+          "speeds": [
+            1,
+            4,
+            8,
+            9,
+            18,
+            19,
+            20,
+            21
+          ],
+          "first": "14/81"
+        }
+      },
+      "exploratory_removal": 24,
+      "removal_beyond_q420": 0,
+      "exploratory_jumps": {
+        "hits": 112,
+        "graph_only": 5,
+        "both_miss": 11
+      }
+    }
+  },
+  "exploratory_nine_runner_limit": {
+    "speeds": [
+      2,
+      8,
+      9,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "period": 813960,
+    "settings_tested": 192,
+    "full_states": 114,
+    "passing": [
+      [
+        406980,
+        110,
+        "acyclic"
+      ],
+      [
+        813960,
+        114,
+        "acyclic"
+      ]
+    ]
+  }
+}

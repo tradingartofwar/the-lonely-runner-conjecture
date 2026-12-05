@@ -1,0 +1,7 @@
+# Can triangle geometry eliminate a whole family?
+
+Development family: stationary observer, retained speeds (a,b,a+b), 0<a<b. Prior panels give a minimum distinct-speed pair score of 9/20 at (1,4,5) with added speed 3. Test whether this is the sharp universal minimum, with no speed bound or primitivity assumption. A computation on the continuous two-coordinate model has given the prospective large-speed cutoff 90. Check all smaller primitive pairs and handle all common dilations, including additions that do not share the factor.
+
+Transfer test: before calculating its coverage or evaluating its residual instances here, fix the second family as positive three-term arithmetic progressions (b-d,b,b+d), 0<d<b, with arbitrary distinct positive added speeds. Predict that the same orbit-rounding principle certifies a two-time score of at least 9/20, using the same stricter clearance 5/24 and cutoff b>=90 after normalization. Use a conservative 240 by 240 cell construction to bound area from below. An area at most 9/10 in that construction is a failure of that geometric test. An actual score below 9/20 falsifies the proposed transfer. No claim about the sharp score or equality cases in progressions is frozen. Existing project panels can contain individual members of both families.
+
+Here a score is the maximum distance from zero of the added runner at a sum of two times when the retained three clear the original 1/5 threshold. Equality counts. We will report any limits of the transfer separately from the first family's result.

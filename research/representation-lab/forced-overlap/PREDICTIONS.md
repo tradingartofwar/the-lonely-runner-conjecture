@@ -1,0 +1,15 @@
+# Frozen speed-only predictions · 5 December 2026
+
+Question from Vance and Dream Team Session 24: which spells at *different* collision centers must spend time together, and can that time pay off an overly large blocking budget?
+
+[Every forecast](forecasts.tsv) gives the predicted total clear fraction **of the named cell**, its status, and the smallest prefix of our selected links sufficient to certify positive duration. [Every selected link](credits.tsv) names both relative speeds and their representations, and gives their shared time in full-clock units and as a fraction of the cell.
+
+## Rules fixed before looking at the exact timelines
+
+Use the Session 24 speed count to rank all coprime denominator pairs from 1 through the ruler denominator N, including nested determinant-one intervals. Break raw-budget ties by the smaller denominator, then the larger denominator, and reflect each interval into the lower half-turn. At each distinct center retain the slowest hand. For representations (i,j) of u and (p,q) of v, put D = |iq−jp|. Predict positive shared time precisely when ND < u+v. Weight that link by max(0,min(2u,2v,u+v−ND))/(Nuv). In decreasing weight order, keep a link if it connects previously disconnected sets of spells. Subtract the resulting credits from the sum of spell lengths. Predict a completely shut cell at zero remaining duration only when strict overlaps connect the two endpoint blockers. Otherwise predict an isolated opening.
+
+* Controls: Dot's 361-grid clock, first two ranks. LR7's hard row, first rank. Use the original lineups in the [Session 24 checker](../../scientific-dream-team/sessions/check_farey_spell_budget.py). Dot rank one is predicted shut. Rank two is predicted to have 96781763020/487057050837 of its length clear, even though the old budget exceeds 148% of the cell. Seven links suffice to get a positive lower bound.
+* Constructed boundary controls: (0,1,7,10,13), red 0, ruler 1/5, on [1/4,1/3]. Three hands overlap, and only two pair credits can be taken simultaneously. Predict 19/91 of the interval clear. On (0,1,…,18), red 0, ruler 1/19, [0,1/18], predict zero duration with a surviving instant.
+* Fresh panel: on Dot's 19-hand clock independently replace 123 by 121 or 125 and 332 by 330 or 334. For all four resulting lineups, use both red 0 and red 77 and freeze the first two ranked cells for each red. The original lineup includes speed 0 and all speeds in GRID_CONTROL. All hands start together. Use absolute speeds relative to red in the tables, keeping the ruler 1/19. For red 0 every rank-one cell is predicted shut and every rank-two cell positive. For red 77 all eight are predicted positive. Keep every miss or undecided case in the replay.
+
+Forecasts use integer speed representations, rational arithmetic and pair comparisons. They do not construct a row of clock positions, reconstruct the blocking intervals in time, or call the exact checker. The supplied controls are retrospective. The changed clocks and their two cells per observer are prospective. This is a structured sensitivity test of the amount of credit, not a statistical sample of clocks.

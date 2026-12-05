@@ -1,0 +1,21 @@
+clock	initial_group_speed_tick_exit_deadline	clock_prediction	predicted_time	clock_result	spoilers	exact_windows
+M60_W174_s1_lift0	none	open	723/1729	hit	-	[723/1729,151/361]
+M60_W174_s1_lift1729	none	open	723/1729	hit	-	[723/1729,15104/36119] [15106/36119,15123/36157]
+M60_W174_s5_lift0	none	open	723/1729	hit	-	[723/1729,151/361]
+M60_W174_s5_lift1729	none	open	723/1729	hit	-	[723/1729,15123/36157]
+M60_W198_s1_lift0	fast:196:-70:1559/3724:after	shut	-	certified shut	-	empty
+M60_W198_s1_lift1729	fast:1925:-70:15296/36575:before	open	15296/36575	hit	-	[15296/36575,15313/36613]
+M60_W198_s5_lift0	none	open	723/1729	hit	-	[723/1729,151/361]
+M60_W198_s5_lift1729	none	open	723/1729	hit	-	[723/1729,15313/36613]
+M84_W174_s1_lift0	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+M84_W174_s1_lift1729	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+M84_W174_s5_lift0	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+M84_W174_s5_lift1729	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+M84_W198_s1_lift0	middle:86:-66:685/1634:after fast:196:-70:1559/3724:after	shut	-	certified shut	-	empty
+M84_W198_s1_lift1729	middle:86:-66:685/1634:after fast:1925:-70:15296/36575:before	shut	-	certified shut	-	empty
+M84_W198_s5_lift0	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+M84_W198_s5_lift1729	middle:86:-66:685/1634:after	shut	-	certified shut	-	empty
+one-deadline	fast:342:19:151/361:at	open	151/361	hit	-	[151/361,151/361]
+tied-deadline	fast:342:19:151/361:at fast:703:-57:151/361:at	open	151/361	hit	-	[151/361,151/361]
+opposite-edge	none	open	723/1729	hit	-	[723/1729,723/1729] [6508/15561,151/361]
+late-arrival	fast:1894:-6:15049/35986:before	open	15049/35986	miss	1638	[6508/15561,151/361]

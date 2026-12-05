@@ -1,0 +1,21 @@
+clock	initial_group_speed_tick_exit_deadline	clock_prediction	predicted_time
+M60_W174_s1_lift0	none	open	723/1729
+M60_W174_s1_lift1729	none	open	723/1729
+M60_W174_s5_lift0	none	open	723/1729
+M60_W174_s5_lift1729	none	open	723/1729
+M60_W198_s1_lift0	fast:196:-70:1559/3724:after	shut	-
+M60_W198_s1_lift1729	fast:1925:-70:15296/36575:before	open	15296/36575
+M60_W198_s5_lift0	none	open	723/1729
+M60_W198_s5_lift1729	none	open	723/1729
+M84_W174_s1_lift0	middle:86:-66:685/1634:after	shut	-
+M84_W174_s1_lift1729	middle:86:-66:685/1634:after	shut	-
+M84_W174_s5_lift0	middle:86:-66:685/1634:after	shut	-
+M84_W174_s5_lift1729	middle:86:-66:685/1634:after	shut	-
+M84_W198_s1_lift0	middle:86:-66:685/1634:after fast:196:-70:1559/3724:after	shut	-
+M84_W198_s1_lift1729	middle:86:-66:685/1634:after fast:1925:-70:15296/36575:before	shut	-
+M84_W198_s5_lift0	middle:86:-66:685/1634:after	shut	-
+M84_W198_s5_lift1729	middle:86:-66:685/1634:after	shut	-
+one-deadline	fast:342:19:151/361:at	open	151/361
+tied-deadline	fast:342:19:151/361:at fast:703:-57:151/361:at	open	151/361
+opposite-edge	none	open	723/1729
+late-arrival	fast:1894:-6:15049/35986:before	open	15049/35986
