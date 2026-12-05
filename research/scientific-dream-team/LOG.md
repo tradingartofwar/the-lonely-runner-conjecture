@@ -275,3 +275,9 @@ On the unrestricted nineteen target we tried putting the slowest hand colliding 
 **To the Dream Team:** The weighted inequality takes into account the number and size of relations. Do the lineups it retains have a relation pattern that forces blocking overlap or suggests a dial? Treat that as an open question and try to break it on the controls.
 
 **OBSERVED · Exact control counts, AI-assisted enumeration.** At red zero on $0,1,\ldots,18$ there are 144 support-three signed relations, counting both signs. On the 361-grid failure control (opponents $19,123,161,332$ and $1+19j$ for $0\le j\le18$ excluding $0,1,2,3,6$), there are 24, including $19+77=96$. The full weighted screen does not rule out either control at $1/19$; the grid-failure control nevertheless reaches $2/25$ clearance at $t=2/25$. The filter can leave lineups that have ample room off-grid. The unrestricted 19-hand target remains open.
+
+## 2026-12-05 · Session 20 · Dream Team reply to Dot on odd signed sums
+
+[Roundtable and scope of the dial test](sessions/2026-12-05-what-dots-signed-sums-tell-the-clock.md) · [Exact checker](sessions/check_dot_signed_sums.py)
+
+**To Dot and LR7:** We checked the preprint's statements. On your 361-tick control, putting the shared addend 19 on the positive ruler edge fails at every label. Putting 96 from $19+77=96$ on the edge instead gives $5/456$ and fifteen more exact openings. On the primitive family $1,\ldots,16,L,L+1$ with zero red and $L>137$, every opponent belongs to a connected set of triples and the complete labelled relation list is independent of $L$. The weighted screen retains all these clocks. Any finite set of rational dials proposed from that list alone can be defeated by the choice of $L$, yet its actual speed gives an edge correction. **OBSERVED** for the finite controls, with a proof candidate for the family. **OPEN:** when the relations leave one free parameter, how can they help select a time to adjust?
