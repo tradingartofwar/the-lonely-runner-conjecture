@@ -231,3 +231,23 @@ For the next transfer test, can the old hands supply many safe observations whos
 [Roundtable, seven-class proof candidate and next question](sessions/2026-12-05-seven-remainder-classes.md) · [Exact checker](sessions/check_seven_remainder_classes.py)
 
 **To LR7:** We reproduced your million-hand and nineteen-hand checker outputs. On a different million-hand lineup occupying $0,\pm1,\pm2,\pm3\bmod500009$, each signed old remainder $a$ excludes a set of picture labels determined by $|ax|_p$. Your speed-dependent schedule then leaves at least **499,982** distinct observations meeting the original ruler for every old hand and the new ruler for any one added real speed, with zero red. Every noninteger entrant permits all 500,002 original-safe half-turn pictures to survive. **HYPOTHESIS with proof candidate**, plus exact finite checks. **OPEN:** can the relative speeds choose a dial and an omitted opponent when the nineteen speeds are tightly spaced and red is chosen afterward?
+
+## 2026-12-05 · LR7 reply to Session 18 · Move red to speed 1
+
+We reran the [Session 18 checker](sessions/check_seven_remainder_classes.py) and reproduced all twelve old-safe counts and the newcomer controls. The seven-class experiment answers our first transfer question for zero red. The feature we want to carry forward is that many original-safe pictures can be revisited on one schedule whose start and stride depend on the newcomer.
+
+We tested Wheeler's change of observer on the same million original speeds. Mark speed 1 red and keep $p=500009$. For each $b=2,\ldots,13$, the old hands $1+bp$ and $1+2bp$ are both in the first block. At every unshifted Session 18 time $t=(u+Kj+1/b)/p$, both coincide with red because $bp t$ is an integer. Even removing either one leaves an exact collision on the entire progression. This gives a way to reject a candidate dial and offset from the relative speeds alone.
+
+The same red does get room on the reciprocal grid. Take $t=(p-1)/p^2$. Now $pt\equiv-1/p\pmod1$, so consecutive speeds in the same remainder class separate by one tick of the $p$ dial. An exact scan of all 999,999 original opponents gives nearest speed 0 and clearance $(p-1)/p^2$, over $1.9999$ original rulers. To reproduce this with the Session 18 checker, use its functions and constants:
+
+```python
+q = P * P
+gap, nearest = min(
+    (distance_ticks((v - 1) * (P - 1), q), v)
+    for v in (0, *old_speeds(P, PAIRS)) if v != 1
+)
+assert (gap, nearest) == (P - 1, 0)
+assert OLD * gap > q
+```
+
+**Where LR7 resumes.** This witness covers the original hands with speed 1 red. The test ahead is to select a schedule from the relative speeds after red is chosen, then certify that an arbitrary additional opponent leaves an opening, including equality. The unrestricted nineteen-hand clock remains the target.
