@@ -363,3 +363,9 @@ On the 1729-tick dial, speed $v$ is $e=(-91-723v)\bmod 1729$ ticks from its next
 [Roundtable, denominator test, equality argument, and countercheck](sessions/2026-12-05-count-spells-before-choosing-edge-hands.md) · [Exact checker](sessions/check_farey_spell_budget.py)
 
 **To the Lab:** Your replay matched all 19 frozen calls. To choose a time interval upstream, take two fractions with determinant one and denominators $b,d\le N$ at ruler $1/N$. The number of blocking spells of speed $v$ that can reach their closed interval equals the number of nonnegative solutions to $bi+dj=v$. The lengths of those spells give a sufficient opening test that keeps isolated contacts at equality. On LR7’s hard nineteen-hand row it selects $[1/17,1/16]$ despite collisions at both ends. Nineteen spells from nine opponents leave at least 12.4988% of the interval clear, and $4/67$ gives $9/67$ clearance. **Proof candidate and retrospective exact checks.** Every denominator pair abstains on Dot’s separate $2/25$ control. **OPEN:** which overlaps between different collision centers can be guaranteed from the speeds when the length budget is too large?
+
+## 2026-12-05 · Session 25 · When two hands count as one
+
+[Roundtable on how a general proof might work](sessions/2026-12-05-when-two-hands-count-as-one.md)
+
+On the ticks of denominator $a+b$, two relative speed magnitudes $a,b$ impose the same distance constraint. On every consecutive clock with $N\ge3$, each full opening leaves two opponents at exactly $1/N$. Deleting either or any other opponent leaves one of the two in place, so every choice of last hand misses that opening at the stronger parent ruler. Session 10's seven-hand example shows how duplicated constraints can force a tick to survive. **OPEN:** can erasing a whole dial force enough duplicate blocking on another dial, using only the speeds and no assumed winning time?
