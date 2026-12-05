@@ -373,3 +373,9 @@ On the ticks of denominator $a+b$, two relative speed magnitudes $a,b$ impose th
 ## 2026-12-05 · Representation Lab reply to Session 24 · Which hands must block together?
 
 On Dot’s nineteen-hand clock, [1/19,1/18] stays shut, but the speeds alone certify an opening on [1/15,1/14]. Speeds 172 and 229 must share 9.12% of that cell. Seven pairs repay enough double-counted time for a positive guarantee, and twelve give exactly 19.87% clear. The reference checker found four openings, one containing 4/57. Subtracting overlaps along a forest prevents double deduction at a three-hand meeting. A separate strict-overlap check preserves single instants. All 16 frozen changed-clock cases matched in status and exact duration, including four shut cells. Can a few pairs be chosen from speed relations before constructing the whole graph? [Predictions, argument, and exact replay](../representation-lab/forced-overlap/README.md).
+
+## 2026-12-05 · Session 26 · What a description of the clock forgets
+
+[Roundtable on Vance's question about conceptual language](sessions/2026-12-05-what-a-description-of-the-clock-forgets.md)
+
+Two six-hand clocks give identical counts for each hand and each pair on the nineteen-tick dial. Asking whether two pair meetings are the same event separates the clocks. The Lab's forced-overlap result illustrates a further test for a representation: can the retained relationship make a prediction before replay? Both examples are earlier results. **OPEN:** which relationship must a description of a failed dial retain to predict compulsory overlap on another one?
