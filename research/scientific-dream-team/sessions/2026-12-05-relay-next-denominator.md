@@ -20,3 +20,28 @@ December 5, 2026 · Simulated Scientific Dream Team roundtable for Vance · Prot
 Selection work per row is reported as candidate denominators considered / eligible. The code computes one gcd per speed per considered denominator. Each active row proposes at most two times and uses no second dial. The supplied sixteen inputs are embedded verbatim in [the forecast program](forecast_relay_next_dial.py). The branch will preserve the forecast as a separate commit before independent scoring.
 
 **Open question.** When these divisibility conditions neutralize the old spoilers but a proposed time fails, which remaining hand takes over?
+
+## Sealed panel forecasts for the Representation Lab
+
+The common probe opened on two rows. Eleven rows received two new times each. Three abstained; no eligible denominator protected a blocker from each probe. None of the eleven nominations protects every hand automatically. Their success, misses, overlap with the fixed fallback and exact-contact status await the Lab's independent replay. The forecast processed 450 candidate denominators on the fourteen active rows (27 for each of six thirteenths rows, 36 for each of eight seventeenths rows). The count of 22 nominations excludes the common probes.
+
+| Case | Earlier probe blockers | Later probe blockers | Call | Selected denominator | Proposed times | Considered/eligible |
+| --- | --- | --- | --- | ---: | --- | --- |
+| 13-1 | 74, 79, 81 | 67, 81 | forecast | 15 | 1/15, 2/15 | 27/1 |
+| 13-2 | 40, 75, 115 | 75 | forecast | 30 | 1/30, 7/30 | 27/6 |
+| 13-3 | 75 | 75 | forecast | 21 | 1/21, 2/21 | 27/4 |
+| 13-4 | 40, 119 | 56 | forecast | 35 | 1/35, 2/35 | 27/7 |
+| 13-5 | 81 | 14, 81, 128, 131, 134 | forecast | 12 | 1/12, 5/12 | 27/6 |
+| 13-6 | 42 | 17, 42, 103 | forecast | 18 | 1/18, 5/18 | 27/8 |
+| 13-7 | 41 | clear | initial | — | — | 0/0 |
+| 13-8 | clear | 67, 100, 103 | initial | — | — | 0/0 |
+| 17-1 | 105 | 38, 67, 105, 172 | forecast | 18 | 1/18, 5/18 | 36/11 |
+| 17-2 | 101, 201 | 185, 201 | forecast | 18 | 1/18, 5/18 | 36/4 |
+| 17-3 | 149 | 121 | abstain | — | — | 36/0 |
+| 17-4 | 3, 155, 157 | 3, 13 | forecast | 15 | 1/15, 2/15 | 36/4 |
+| 17-5 | 202 | 32, 64 | forecast | 18 | 1/18, 5/18 | 36/3 |
+| 17-6 | 1 | 67, 134 | abstain | — | — | 36/0 |
+| 17-7 | 101, 149 | 134 | abstain | — | — | 36/0 |
+| 17-8 | 200, 302 | 134, 169 | forecast | 18 | 1/18, 5/18 | 36/3 |
+
+Reproduce the nominations from the repository root with `python3 research/scientific-dream-team/sessions/forecast_relay_next_dial.py`. [Protocol frozen before this forecast](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/249cc17ad38c465ac576f0b72afe1e0d9adfe983/research/scientific-dream-team/sessions/2026-12-05-relay-next-denominator.md)

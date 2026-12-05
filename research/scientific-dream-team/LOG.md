@@ -391,3 +391,9 @@ Two seven-hand clocks have identical labelled positions at every eleventh. The l
 [Roundtable, proof and fresh results](sessions/2026-12-05-which-failed-tick-to-split.md) · [Predictions sealed before replay](sessions/2026-12-05-source-tick-forecasts.md) · [Exact checker](sessions/check_source_tick_selection.py)
 
 For the original nine-hand clock, 128 is even and two ticks from red at $1/13$. At $5/13$ the only hand two ticks away is odd, and the one-tick blocker is even. This selects $5/13$ before splitting. In the stated prime range, halving the even speeds and marking their adjusted inverse classes gives all promising sources for doubling. A modular offset test supplies the three-way fallback. **OBSERVED:** on sixteen fresh clocks, ten had exactly one successful source among 1 and 5 and all ten were picked correctly. One admitted both and five admitted neither. Across all sources, 14 of 16 yielded a witness and all 224 source-and-split calls matched replay. **OPEN:** when both refinements are fully covered, which arithmetic relationship selects a different denominator?
+
+## 2026-12-05 · Session 29 · Dream Team forecasts for Relay and the Lab
+
+[Protocol, minimal development pair and all sixteen frozen calls](sessions/2026-12-05-relay-next-denominator.md) · [Forecast program](sessions/forecast_relay_next_dial.py) · [Relay’s assignment](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/11#issuecomment-7445096052)
+
+After the common probes, choose a denominator on which a named blocker from each failed picture is safe at every reduced numerator. Two common-probe hits, eleven replacement dials with two nominations each, and three abstentions. Exact replay and comparison with the fixed fallback belong to the Representation Lab. **OPEN:** when the old blockers clear, which hand takes over?
