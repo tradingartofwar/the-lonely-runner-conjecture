@@ -11,3 +11,28 @@ December 5, 2026. The development clock is Session 27's F1 with nine hands, red 
 **Fresh clocks.** Take eight nine-hand clocks with $q=13$ and eight twelve-hand clocks with $q=17$. For each clock, include one speed in each nonzero unsigned residue class, then fill the remaining slots. Signs, extra classes and whole laps are fixed by SHA-256 of the ASCII string `session28|q|row|i`, with one-based row and zero-based speed slot. The complete deterministic construction is in [the sealed checker](check_source_tick_selection.py). All sixteen parent dials fail by design: at each nonzero tick some hand is one tick from red. This tests source selection on two constructed populations; no row is filtered by destination outcome.
 
 **Order.** Commit this rule, fixture generator, ranking and checker. Run only its `forecast` mode. Commit the calls. Then run the independent exact-rational full-dial replay and compare its readout with the sealed forecasts. A missed opening on any nominated split, or a predicted blocked split that actually opens at that source, is a failure. A correct abstention tells us only about the stated sources and splits.
+
+## Sealed calls before replay
+
+Each numbered source column shows the first split expected to work from that source. A dash means both tested splits are blocked there. A selected time is written as source numerator @ time. The development row has a known outcome. All sixteen other rows are prospective.
+
+```text
+row | from 1 | from 5 | pair pick | all-source pick | sources for 2 | sources for 3
+dev | - | 2 | 5@5/26 | 5@5/26 | 5 | -
+13-1 | 2 | - | 1@1/26 | 1@1/26 | 1 4 | 2 3
+13-2 | - | 3 | 5@31/39 | 4@17/26 | 4 6 | 5
+13-3 | 3 | - | 1@1/39 | 1@1/39 | - | 1 4
+13-4 | - | 3 | 5@31/39 | 5@31/39 | - | 5 6
+13-5 | - | - | - | - | - | -
+13-6 | - | 3 | 5@31/39 | 4@4/39 | - | 4 5
+13-7 | - | - | - | - | - | -
+13-8 | - | - | - | 4@17/26 | 4 6 | -
+17-1 | 2 | - | 1@1/34 | 1@1/34 | 1 3 | 3
+17-2 | - | 2 | 5@5/34 | 4@21/34 | 4 5 | 8
+17-3 | 2 | 2 | 1@1/34 | 1@1/34 | 1 5 | -
+17-4 | - | 3 | 5@22/51 | 3@3/34 | 3 | 5 7
+17-5 | - | 3 | 5@22/51 | 8@25/34 | 8 | 2 5 6
+17-6 | - | - | - | 3@3/34 | 3 | 3
+17-7 | - | 3 | 5@22/51 | 6@23/34 | 6 8 | 5 7
+17-8 | - | - | - | 4@21/34 | 4 6 | 3 4
+```
