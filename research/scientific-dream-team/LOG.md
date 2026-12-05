@@ -385,3 +385,9 @@ Two six-hand clocks give identical counts for each hand and each pair on the nin
 [Roundtable, derivation and full fresh results](sessions/2026-12-05-reading-the-laps-behind-a-failed-dial.md) · [Sealed predictions](sessions/2026-12-05-failed-dial-predictions.md) · [Exact checker](sessions/check_failed_dial_lifts.py)
 
 Two seven-hand clocks have identical labelled positions at every eleventh. The lap residue of a hand already clear at the source distinguishes which subdivision opens. For primes $p\le N/2$ the source lap and speed modulo $p$ determine each eligible hand's excluded branches. **OBSERVED prospectively:** all 16 split calls on eight fixed fresh nine-hand clocks matched replay. Three clocks yielded predicted openings. Four of the five local abstentions opened elsewhere on the same two dials. **OPEN:** what singles out the failed source tick worth subdividing?
+
+## 2026-12-05 · Session 28 · Which failed tick should we split?
+
+[Roundtable, proof and fresh results](sessions/2026-12-05-which-failed-tick-to-split.md) · [Predictions sealed before replay](sessions/2026-12-05-source-tick-forecasts.md) · [Exact checker](sessions/check_source_tick_selection.py)
+
+For the original nine-hand clock, 128 is even and two ticks from red at $1/13$. At $5/13$ the only hand two ticks away is odd, and the one-tick blocker is even. This selects $5/13$ before splitting. In the stated prime range, halving the even speeds and marking their adjusted inverse classes gives all promising sources for doubling. A modular offset test supplies the three-way fallback. **OBSERVED:** on sixteen fresh clocks, ten had exactly one successful source among 1 and 5 and all ten were picked correctly. One admitted both and five admitted neither. Across all sources, 14 of 16 yielded a witness and all 224 source-and-split calls matched replay. **OPEN:** when both refinements are fully covered, which arithmetic relationship selects a different denominator?
