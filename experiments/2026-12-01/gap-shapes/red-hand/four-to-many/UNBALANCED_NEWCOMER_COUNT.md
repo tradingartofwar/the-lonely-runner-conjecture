@@ -26,7 +26,9 @@ The [prompt](LR7_ZETA_PAPER.md) points to Theorem III.3.1(b)–(c) on [page 70 o
 
 Take the ordinary half-turn observations $s_j=(j+1/2)/p$ and $D=2N$. At $w=2p+1/D$ the phase is $2j+1+s_j/D$. Every one of the 500,006 original-safe observations is spoiled, with positive distance less than $1/(2N)$. For example $j=1,2,3$ give three consecutive original-safe near misses. In fact the phase step has additive order $pD$, much greater than $4p$. A large order alone gives no clock bound. At $w=1/D$ even the entire time interval $[0,1]$ is spoiled.
 
-Both examples are rescued by taking $t_j=(Dj+1/2)/p$. Since $D$ is coprime to $p$, the original clock visits the same half-turn pictures in a different order, possibly in later periods. Both newcomers now have phases $j/p+1/(2pD)$ modulo one. Only $j=0$ can be too close and that index already fails the original-hand test. All 500,006 survive. The earlier [rotating-addition count](MIDPOINT_FOLDS.md) uses the same underlying fact about the spacing of clock phases.
+There is a direct rescue for both speeds. Look again exactly $N$ old periods later. Every original hand is in the identical position, and each newcomer has advanced half a turn modulo one. All 500,006 openings survive, in the same order.
+
+One can also rescue both examples by taking $t_j=(Dj+1/2)/p$. Since $D$ is coprime to $p$, the original clock visits the same half-turn pictures in a different order, possibly in later periods. Both newcomers now have phases $j/p+1/(2pD)$ modulo one. Only $j=0$ can be too close and that index already fails the original-hand test. All 500,006 survive. The earlier [rotating-addition count](MIDPOINT_FOLDS.md) uses the same underlying fact about the spacing of clock phases.
 
 ## Why the bound holds for every real newcomer
 

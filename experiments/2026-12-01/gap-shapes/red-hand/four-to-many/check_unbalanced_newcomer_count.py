@@ -90,6 +90,7 @@ def main():
     d = 2 * N
     for label, w in [("near red", Fraction(1, d)), ("near twice p", 2 * P + Fraction(1, d))]:
         survey(label + ", fixed times", w, 2, 1, 0, (500006, 500006, 0))
+        survey(label + ", N periods later", w, 2, 1, N, (500006, 0, 0))
         survey(label + ", stride D", w, 2, d, 0, (500006, 0, 0))
     survey("denominator divisible by p", Fraction(1, P), 2, 1, P // 2, (500006, 0, 0))
     survey("numerator divisible by p", Fraction(P, 2), 2, 2, 0, (500006, 0, 0))
