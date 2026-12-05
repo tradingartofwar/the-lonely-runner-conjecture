@@ -110,6 +110,12 @@ def verify(case, calls):
             if call == "point":
                 t = row[name+"_exit"]
                 spoilers = blocked(speeds, t)
+                # After scoring, audit the handoff from the exiting hand's ruler contact.
+                path = row["path"].split(",")
+                owner = int(path[0] if name == "single" else path[-1])
+                assert (owner*t) % 1 == (side*H) % 1
+                behind = [v for v in speeds if v and 0 < (side*(owner-v)*t) % 1 < 2*H]
+                assert behind == spoilers
                 passed = any(a <= t <= b for a, b in spans)
                 assert passed == (not spoilers)
                 assessment = "hit" if passed else "miss"
