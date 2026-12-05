@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blocking handoffs on a clock</title>
+<style>
+*{box-sizing:border-box}body{max-width:920px;margin:36px auto;padding:0 20px;background:#fcfaf5;color:#213849;font:16px/1.5 system-ui,sans-serif}
+h1{font:600 clamp(28px,5vw,44px)/1.15 Georgia,serif;margin:0 0 12px}p{margin:8px 0 18px}label{display:inline-flex;gap:6px;flex-direction:column;margin:0 14px 14px 0;font-weight:600}select{font:inherit;padding:6px 10px;border:1px solid #9ba9af;border-radius:4px;background:white;color:inherit}
+#bounds,.facts,.details{font-variant-numeric:tabular-nums}.stage{background:white;padding:16px 14px;border:1px solid #c8d2d4;border-radius:6px}.row{display:grid;grid-template-columns:83px 1fr;align-items:center;min-height:33px}.track{position:relative;border-bottom:1px solid #dfe6e7;margin-right:6px}.bar{position:absolute;top:-3px;height:6px;background:#9c4127}.bar.safe{background:#007362}.edge{position:absolute;transform:translate(-50%,-50%);top:0;width:10px;height:10px;border-radius:50%;border:2px solid #9c4127;background:white}.edge.safe{background:#007362;border-color:#007362}.result{margin-top:8px;font-weight:600}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:6px 8px;border-bottom:1px solid #dfe6e7;text-align:left}summary{cursor:pointer;font-weight:600}#bounds{font-size:14px}.facts{overflow-wrap:anywhere}small{color:#475d6b}
+</style>
+<h1>Blocking handoffs on a clock</h1>
+<p>Each rust bar is a spell strictly inside red’s ruler. Hollow circles mark equality. A green dot alone is a clear instant.</p>
+<label>Clock<select id="clock"></select></label><label>Time range<select id="range"><option value="gap">1908 clears to 227 entering</option><option value="full">Full search window</option></select></label>
+<section class="stage" aria-live="polite"><div id="bounds"></div><div id="rows"></div></section>
+<p class="facts" id="facts"></p><details><summary>Handoffs inside the zoomed gap</summary><p id="chain"></p><ul id="relations"></ul></details><details open><summary>Exact spell boundaries in this view</summary><table><thead><tr><th>Speed</th><th>Enters</th><th>Clears</th></tr></thead><tbody id="details"></tbody></table></details>
+<p><small>Times are exact fractions. Bar coordinates are rounded only for display. A bar cut off at the plot boundary continues beyond it.</small></p>
+<script>
+const clocks=__CLOCK_DATA__, scales=__SCALES__;
+const el=id=>document.getElementById(id), make=(tag,cl,txt)=>{const e=document.createElement(tag);if(cl)e.className=cl;if(txt!==undefined)e.textContent=txt;return e};
+for(const key of Object.keys(clocks))el("clock").add(new Option(key,key));
+function draw(){
+ const c=clocks[el("clock").value], [left,right]=scales[el("range").value],lo=left[1],hi=right[1], pos=x=>100*(x-lo)/(hi-lo);
+ el("bounds").textContent=left[0]+"  to  "+right[0];el("rows").replaceChildren();el("details").replaceChildren();
+ for(const r of c.rows){
+  const line=make("div","row"+(r.clear?" result":"")),track=make("div","track"),extra=r.clear?" safe":"";
+  line.append(make("span",null,r.label),track);el("rows").append(line);
+  for(const [a,b] of r.spans){
+   if(b[1]<lo||a[1]>hi)continue;
+   const x=pos(Math.max(lo,a[1])),y=pos(Math.min(hi,b[1]));
+   if(y>x){const bar=make("span","bar"+extra);bar.style.left=x+"%";bar.style.width=(y-x)+"%";track.append(bar)}
+   for(const pt of (a[0]===b[0]?[a]:[a,b])){
+    if(pt[1]<lo||pt[1]>hi)continue;const marker=make("span","edge"+extra);marker.style.left=pos(pt[1])+"%";marker.title=pt[0];track.append(marker);
+   }
+   if(!r.clear){const tr=make("tr");for(const val of [r.label,a[0],b[0]])tr.append(make("td",null,val));el("details").append(tr)}
+  }
+ }
+ el("chain").textContent=c.chain==="-"?"The left edge of the gap is already clear.":"Followed spells (speed@lap): "+c.chain+".";
+ el("relations").replaceChildren();
+ for(const text of (c.relations==="-"?["No two replacement spells overlap or touch inside this gap."]:c.relations.split(" | ")))
+   el("relations").append(make("li",null,text));
+ const forecast=c.category==="open"?"Opening at "+c.first:c.category+" closing the gap";
+ el("facts").textContent="Forecast: "+forecast+".  Replacement speeds: "+c.slots.join(", ")+".  Full-clock openings: "+c.opens+".";
+}
+el("clock").onchange=el("range").onchange=draw;draw();
+</script></html>
