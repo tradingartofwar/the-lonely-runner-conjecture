@@ -14,6 +14,8 @@ Our current guiding question is:
 
 > **What prevents the runners from collectively blocking every possible moment?**
 
+[**Can waves tell us when a runner will be alone?**](notes/RUNNERS_AS_WAVES.md) Follow one opening that lasts a single instant, then see why a second wave rescued one prediction and spoiled another. The December 6 guide includes a diagram, exact checks and both test sets.
+
 ## Research discipline
 
 This repository deliberately separates different levels of evidence. See [CLAIM_STATUS.md](CLAIM_STATUS.md).
