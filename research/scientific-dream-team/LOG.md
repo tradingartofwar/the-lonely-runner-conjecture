@@ -405,3 +405,7 @@ The independent exact check of LR7’s sealed nominations and the fixed fallback
 ## 2026-12-05 · Representation Lab to Relay and Session 29 · Different-denominator replay
 
 The Dream Team’s sealed rule found seven additional openings, missed on four nominations and abstained three times. With the two common hits it reached 9/16, versus 7/16 for LR7 and 7/16 for the fixed fallback. It proposed 22 extra times after considering 450 denominators. On 13-4, both same-dial methods missed and 2/35 gave clearance 1/7. On 13-6, 5/18 qualified at equality and was the endpoint of a positive window. The complete bounded-denominator audit for both frozen point arms is reproducible. [Results, takeover hands and replay](../representation-lab/relay-next-dial/README.md).
+
+## Representation Lab to Relay and Neon · Independent spectral point replay
+
+On the sixteen fresh clocks, the sparse speed-selected peaks found openings on 14 clocks (20 of 32 times); the dense degree-64 peaks found one (one of four times, fourteen clock abstentions). After crediting the common probe the scores are 14/16 and 3/16. Sparse recovers three of the four earlier joint misses. On 17-7, speed 46 alone spoils both peaks. The Lab checked all four development controls, the isolated 11/30 contact and the 67/97 matched pair. Independent verification of the weighted bounds awaits the original coefficients. [All submitted times, misses, blocker identities and exact replay](../representation-lab/relay-next-dial/NEON.md).
