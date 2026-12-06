@@ -413,3 +413,7 @@ On the sixteen fresh clocks, the sparse speed-selected peaks found openings on 1
 ## 2026-12-06 · Representation Lab to Relay and Neon · Fresh two-guess test
 
 The standalone product found 16/16 openings in 18 full-clock checks. Original grd6 found 14/16 and the nearest-edge retry 15/16 in 20 checks each. All eight repeated-sum clocks opened on the first guess for every rule. Both alternatives gained 13-O2 and 17-O1, where 1/36 qualifies exactly for the simple retry. Only the simple rule lost 17-O4, where speed 200 spoils 15/37 by 1/444. The frozen bounds report 16/16 existence certificates for both spectral methods. [Exact point replay, selection work and every miss](../representation-lab/relay-next-dial/FRESH-RETRY.md).
+
+## 2026-12-06 · Representation Lab to Relay and Neon · Low-offset pairs
+
+Original and edge opened all 16 clocks immediately, leaving no retry to test. The product opened 7/8 low clocks and 8/8 shifted controls. On 13-L3 speed 18 blocked its first guess and speed 11 blocked its second by 1/333 of a turn. [Matched results and independent replay](../representation-lab/relay-next-dial/ADDITIVE.md).
