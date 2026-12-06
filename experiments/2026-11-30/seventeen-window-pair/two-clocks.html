@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One runner at two clocks · Lonely Runner</title>
+<style>
+:root{--ink:#202d2b;--green:#066655;--paper:#f7f6f0;--muted:#485e57;--rule:#cbcec0}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:28px 20px 46px}h1,h2,p{margin:0 0 .55rem}h1{font:500 clamp(2.2rem,6vw,3.9rem)/1.08 Georgia,serif;letter-spacing:-.04em}h2{font:500 1.4rem Georgia,serif}section{padding:18px 0;border-top:1px solid var(--rule);margin-top:16px}.controls{background:#fff;border:1px solid var(--rule);padding:16px;border-radius:10px}.controls label{display:block;font-weight:650}input[type=range]{width:100%;accent-color:var(--green)}output,.nums{font-variant-numeric:tabular-nums}button{font:inherit;border:1px solid var(--rule);border-radius:5px;background:var(--paper);padding:.36rem .65rem;margin:.3rem .25rem 0 0;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--green)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{padding:18px;background:white;border:1px solid var(--rule);border-radius:10px}.card svg{display:block;width:100%;height:182px}.flag{font-weight:650;color:var(--green)}.flag[data-safe=false]{color:#953e28}.small{font-size:.9rem;color:var(--muted)}summary{cursor:pointer;font-weight:600}.line{display:flex;justify-content:space-between;gap:.5rem;border-top:1px solid #e1e4d9;padding:.32rem 0}.line strong{white-space:nowrap}@media(max-width:580px){.pair{gap:6px}.card{padding:9px}.line{display:block}.card svg{height:145px}.card h2{font-size:1.13rem}}
+</style></head><body><main><h1>One runner at two clocks</h1>
+<p>Watch speed zero. The other 15 core runners are clear at both times. Move the starting position of the seventeenth runner, speed 7, and see which clock still works.</p>
+<section class="controls"><label for="phase">Starting position of speed 7 <output id="offset" for="phase">0</output> laps</label>
+<input id="phase" type="range" min="0" max="476" step="1" value="0"><div><button data-step="0">Common start</button><button data-step="238">Half-lap start</button><button data-step="28">Exact equality</button></div></section>
+<section class="pair" aria-label="Clearance at the two clocks">
+<article class="card" id="a"><h2>Time 1/7</h2><svg viewBox="0 0 160 160" aria-label="Speed 7 on the track at time 1/7" role="img"></svg><div class="nums"></div></article>
+<article class="card" id="b"><h2>Time 3/14</h2><svg viewBox="0 0 160 160" aria-label="Speed 7 on the track at time 3/14" role="img"></svg><div class="nums"></div></article>
+</section>
+<p class="small">The dark mark at the top is the observer. The rust arc marks positions within 1/17 of zero. Its endpoints qualify. The green circle is speed 7.</p>
+<section><h2>Why one clock always survives</h2><p>These times are 1/14 of a period apart. Speed 7 travels exactly half a lap between them. Wherever it starts, at least one of its two positions is at least 1/4 of a lap from zero.</p>
+<details><summary>Race and scope</summary><p>The 16 common-start core speeds are 0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 15, 16, 17 and 18. Their nearest distances to zero at the two clocks are 1/7 and 1/14. Only speed 7 changes its starting position. This display tests observer zero. The slider uses exact multiples of 1/476 of a lap. The half-lap argument applies to every real starting position.</p></details></section>
+<script>
+const n=476, svgNS="http://www.w3.org/2000/svg";
+function fraction(x){let a=x,b=n;while(b){[a,b]=[b,a%b]}return n/a===1?String(x/a):(x/a)+"/"+(n/a)}
+function point(x){const angle=2*Math.PI*x/n;return [80+57*Math.sin(angle),80-57*Math.cos(angle)]}
+function shape(tag,attrs){const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e}
+function build(id,core,advance){
+  const card=document.getElementById(id),svg=card.querySelector("svg"),numbers=card.querySelector(".nums");
+  svg.append(shape("circle",{cx:80,cy:80,r:57,fill:"none",stroke:"#c4cdc3","stroke-width":3}));
+  svg.append(shape("path",{d:"M"+point(-28).join(" ")+" A57 57 0 0 1 "+point(28).join(" "),fill:"none",stroke:"#b86e54","stroke-width":5}));
+  svg.append(shape("path",{d:"M80 10 L75 19 L85 19 Z",fill:"#263c35"}));
+  const moving=shape("circle",{r:6,fill:"#086755",stroke:"white","stroke-width":2});svg.append(moving);
+  return start=>{
+    const phase=(start+advance)%n,dist=Math.min(phase,n-phase),nearest=Math.min(core,dist),p=point(phase);
+    moving.setAttribute("cx",p[0]);moving.setAttribute("cy",p[1]);
+    numbers.innerHTML='<div class="line"><span>Speed 7 distance</span><strong>'+fraction(dist)+'</strong></div><div class="line"><span>Nearest of all 16</span><strong>'+fraction(nearest)+'</strong></div><p class="flag" data-safe="'+(nearest>=28)+'">'+(nearest===28?'Qualifies at equality':nearest>28?'Qualifies':'Blocked')+'</p>';
+  };
+}
+const drawA=build("a",68,0),drawB=build("b",34,238),slider=document.getElementById("phase");
+function draw(){const p=Number(slider.value);document.getElementById("offset").value=fraction(p);drawA(p);drawB(p)}
+slider.oninput=draw;for(const b of document.querySelectorAll("button"))b.onclick=()=>{slider.value=b.dataset.step;draw()};
+draw();
+</script></main></body></html>

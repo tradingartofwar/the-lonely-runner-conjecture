@@ -1,0 +1,11 @@
+# Four fast runners after a slower opening
+
+Start at research commit 9de6c2d9. The nine-runner abstention and the 64 previous four-fast controls are development data. The exact bridge for speeds 111,114,121,180 at cutoff 1/8, four exploratory exact linear-arithmetic queries, and a fifteen-exit construction were used to develop the mathematical claims. These are separate from the prospective scores.
+
+The claims under test are that three faster runners can bridge a slow runner's entire closed safe gap at 1/8, cannot bridge two successive such gaps at 1/8, and cannot bridge even one at 1/9. Four fast speeds at 1/n, n≥8, should require at most 15 latest-active-exit jumps on any supplied gap. The cap should be attained at an actual first opening. Crossing one complete gap disproves the earlier proposed argument that the slowest can supply only one blockage.
+
+Freeze the four-speed method in four_rule.py. Preserve the earlier budgets on the three slowest runners, intermediate passages, and candidate gaps. Use all four fast speeds when inspecting a candidate. Retain two controls, the earlier three-fast method and four fast speeds with a one-jump cap. Any incorrect issued speed or meeting index, or exceeding the fifteen-jump cap, fails the associated claim.
+
+Use the full SHA of this commit as the seed for sample.py. Draw 32 per group for n=8,9,10, using nearby fast speeds, widely separated fast speeds, and ordinary primitive draws. Exclude the four historical input files specified in the generator. No conditioning on scores or peak clearance. Seal all 288 predictions and inputs before computing answers. Expect the former abstention to be recovered, at least one additional exact first in the fresh nearby-speed group compared with the predecessor, and at least one gain over the one-jump control. Record equality or a loss as a failed improvement forecast. No improvement quota for the other two groups.
+
+Score each named outgoing speed and lap against independent closed-safe-interval intersection and merged-open-block first windows. Report every case beside its exact full-period peak for observer zero. Separately challenge the mathematical claims with a second exact implementation, including equality endpoints and a physical realization of the sharp budget. The finite panel cannot establish a universal bound.

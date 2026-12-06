@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changes when one hand joins?</title>
+<style>
+:root{color-scheme:light;--ink:#192e35;--muted:#496167;--paper:#faf9f5;--rule:#bdcbc6;--green:#126452;--red:#8e392d;--card:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:36px 22px 54px}h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.15}h1{font-size:clamp(2rem,5.3vw,3.5rem);letter-spacing:-.035em}h2{font-size:1.55rem}header p,.intro{margin-top:8px;color:var(--muted)}section{margin-top:26px}.control{font-weight:700;display:block;margin-bottom:9px}.buttons{display:flex;gap:5px;flex-wrap:wrap}button{background:var(--card);border:1px solid var(--rule);color:var(--ink);border-radius:5px;padding:7px 12px;min-width:40px;cursor:pointer;font:inherit;font-variant-numeric:tabular-nums}button:hover{border-color:var(--ink)}button:focus-visible{outline:3px solid #397cc0;outline-offset:2px}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}.statrow{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--rule);gap:12px;padding:16px 0;margin:20px 0}.statrow dd,.statrow dt{margin:0}.statrow dd{font-family:Georgia,serif;font-size:2rem;line-height:1.1}.statrow dt,.muted{color:var(--muted);font-size:.92rem}.case{border:1px solid var(--rule);border-radius:12px;background:var(--card);display:grid;grid-template-columns:minmax(230px,.93fr) minmax(0,1.45fr);padding:20px;gap:22px;align-items:center}svg{display:block;width:100%;height:auto;max-height:360px}.case h2{margin-bottom:9px}.case .buttons{margin:8px 0 12px}.case button{font-size:.9rem;padding:6px}.status{font-weight:700}.clear{color:var(--green)}.blocked{color:var(--red)}#gap{margin-top:3px}#speeds{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.gridinfo{margin-bottom:3px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.94rem;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 10px;border-bottom:1px solid #d9e0dc}thead th{vertical-align:bottom;line-height:1.25;color:var(--muted);font-weight:600}th:first-child,td:first-child{text-align:left}tr.active{background:#e0efe9}footer{margin-top:20px;color:var(--muted);font-size:.9rem}#compare{margin:8px 0}.small{font-size:.92rem}a{color:#195c69}
+@media(max-width:650px){main{padding:22px 14px}.case{grid-template-columns:1fr;gap:8px;padding:14px}.case svg{max-height:270px}.statrow{grid-template-columns:1fr 1fr}.buttons{gap:4px}button{padding:6px 8px}table{min-width:610px}}
+</style>
+</head>
+<body><main>
+<header><h1>What changes when one hand joins?</h1><p>Five through fourteen hands, one red observer, one shared time.</p></header>
+<noscript><p>Open this file in a browser with JavaScript enabled to change the number of hands and the time.</p></noscript>
+<section><span class="control" id="hands-label">Number of hands</span><div id="sizes" class="buttons" role="group" aria-labelledby="hands-label"></div>
+<dl class="statrow">
+<div><dt>Red’s relative speeds</dt><dd id="nrelative"></dd></div><div><dt>Free speed ratios</dt><dd id="nratio"></dd></div><div><dt>Pairs on the clock</dt><dd id="npairs"></dd></div><div><dt>One ant ruler (turns)</dt><dd id="threshold"></dd></div></dl></section>
+<div class="case">
+<svg id="clock" viewBox="-147 -147 294 294" role="img" aria-labelledby="clock-title"></svg>
+<div><h2>The same 17-mark dial</h2>
+<p>Start at 8 hands and time 2/17. Choose 9 hands to add speed 16. The shaded arc extends one ant ruler to each side of red.</p>
+<p class="small" id="compare"></p>
+<span class="control" id="times-label">Time in turns of the unit-speed hand</span><div class="buttons" id="times" role="group" aria-labelledby="times-label"></div>
+<div aria-live="polite"><p class="status" id="outcome"></p><p id="gap"></p></div>
+<p class="muted" id="speeds"></p>
+</div></div>
+<section><h2>How the counts grow</h2><p class="intro">Subtract red’s speed and choose one nonzero difference as the speed unit. The remaining ratios specify the lineup up to translation and scale. Every pair difference follows from that same list.</p>
+<div class="table-scroll"><table><thead><tr><th>Hands</th><th>Relative<br>speeds</th><th>Free speed<br>ratios</th><th>All<br>pairs</th><th>Labeled lists on<br>the 17-mark dial</th><th>Distinct blocked-time<br>patterns on that dial</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="intro small">The last two columns assume integer speeds and exclude opponents whose difference from red is divisible by 17. Such an opponent collides with red at every displayed time. The other 16 nonzero remainders form eight opposite pairs with identical distances, giving eight choices per labeled opponent. Repeated choices are allowed. Times a/17 and (17−a)/17 also give identical distances. A pattern records exactly which of the eight time choices are blocked.</p>
+</section><footer>These counts describe one illustrative dial. The published proofs use several moduli and mathematical bounds to cover every possible speed list. <a href="https://arxiv.org/html/2511.22427v2">Nine and ten runners</a> · <a href="https://arxiv.org/abs/2604.23906">Eleven through thirteen</a> · <a href="https://arxiv.org/abs/2609.02604v2">Fourteen and fifteen</a></footer>
+</main><script>
+'use strict';
+const byId = id => document.getElementById(id);
+const line = [0,1,2,3,4,5,6,7,16,8,9,10,11,12];
+const numerators = Array.from({length:8}, (_,i)=>i+1);
+const sizes = Array.from({length:10}, (_,i)=>i+5);
+let n = 8;
+let numerator = 2;
+
+function distanceTick(residue) { return Math.min(residue, 17-residue); }
+function makeButton(label, value, container, onChoose) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = label;
+  button.dataset.value = value;
+  button.addEventListener('click', () => {onChoose(value); render();});
+  container.append(button);
+}
+function unionCount(total) {
+  const single = numerators.map(d => numerators.reduce((mask,a,index) =>
+    total*distanceTick(a*d%17)<17 ? mask | (1<<index) : mask, 0));
+  let states = new Set([0]);
+  for (let j=1; j<total; j++) {
+    const next = new Set();
+    for (const previous of states) for (const mask of single) next.add(previous | mask);
+    states = next;
+  }
+  return states.size;
+}
+function svgNode(name,attrs,content) {
+  const node=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [key,value] of Object.entries(attrs)) node.setAttribute(key,value);
+  if(content!==undefined) node.textContent=content;
+  byId('clock').append(node);
+  return node;
+}
+function point(angle,radius) { return [radius*Math.sin(angle),-radius*Math.cos(angle)]; }
+function draw(positions) {
+  byId('clock').textContent='';
+  svgNode('title',{id:'clock-title'},n+' hands at time '+numerator+'/17 with red at mark zero');
+  svgNode('circle',{cx:0,cy:0,r:104,fill:'#fffefa',stroke:'#75908b','stroke-width':1.4});
+  const theta=2*Math.PI/n;
+  const start=point(-theta,104), end=point(theta,104);
+  svgNode('path',{d:'M0,0 L'+start.join(',')+' A104,104 0 0 1 '+end.join(',')+' Z',fill:'#f6ded4'});
+  for(let k=0;k<17;k++){
+    const angle=2*Math.PI*k/17;
+    const [x1,y1]=point(angle,97),[x2,y2]=point(angle,105),[tx,ty]=point(angle,121);
+    svgNode('line',{x1,y1,x2,y2,stroke:'#839591','stroke-width':1.2});
+    svgNode('text',{x:tx,y:ty,'text-anchor':'middle','dominant-baseline':'central',fill:k?'#294346':'#9b3626','font-size':11},k);
+  }
+  for (const k of [...positions.slice(1),0]) {
+    const [x,y]=point(2*Math.PI*k/17,92);
+    svgNode('line',{x1:0,y1:0,x2:x,y2:y,stroke:k?'#2a5861':'#a5372d','stroke-width':k?2.1:3.5});
+    svgNode('circle',{cx:x,cy:y,r:k?3.2:4.1,fill:k?'#2a5861':'#a5372d'});
+  }
+  svgNode('circle',{cx:0,cy:0,r:4.2,fill:'#192e35'});
+}
+function render(){
+  for(const btn of byId('sizes').children) btn.setAttribute('aria-pressed',Number(btn.dataset.value)===n);
+  for(const btn of byId('times').children) btn.setAttribute('aria-pressed',Number(btn.dataset.value)===numerator);
+  for(const row of byId('rows').children) row.classList.toggle('active',Number(row.dataset.n)===n);
+  const speeds=line.slice(0,n);
+  const positions=speeds.map(v=>numerator*v%17);
+  const gap=Math.min(...positions.slice(1).map(distanceTick));
+  const clear=n*gap>=17;
+  byId('nrelative').textContent=n-1;
+  byId('nratio').textContent=n-2;
+  byId('npairs').textContent=n*(n-1)/2;
+  byId('threshold').textContent='1/'+n;
+  byId('outcome').textContent=clear?'Red has at least one ruler of room.':'Red has less than one ruler of room.';
+  byId('outcome').className='status '+(clear?'clear':'blocked');
+  byId('gap').textContent='Nearest gap '+gap+'/17 turn = '+(n*gap)+'/17 ant rulers.';
+  byId('speeds').textContent='Speeds (red first) '+speeds.join(', ')+'.';
+  byId('compare').textContent='At '+n+' hands one ruler spans '+(17/n).toFixed(2)+' of these 17 dial marks.';
+  draw(positions);
+}
+for(const value of sizes) {
+  makeButton(value,value,byId('sizes'),v=>{n=v;});
+  const row=document.createElement('tr'); row.dataset.n=value;
+  for(const count of [value,value-1,value-2,value*(value-1)/2,8**(value-1),unionCount(value)]){
+    const cell=document.createElement('td');cell.textContent=count.toLocaleString('en-US');row.append(cell);
+  }
+  byId('rows').append(row);
+}
+for(const a of numerators) makeButton(a+'/17',a,byId('times'),v=>{numerator=v;});
+render();
+</script></body></html>

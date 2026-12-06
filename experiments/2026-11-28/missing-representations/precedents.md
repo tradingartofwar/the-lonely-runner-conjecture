@@ -1,0 +1,29 @@
+# What these representations build on
+
+Source check, November 28, 2026. Here $N$ counts all runners and $k=N-1$ counts the moving speeds relative to the chosen observer. Threshold equality counts. A finite grid, a lower bound for the maximum clearance, and an explicit physical witness are different outputs.
+
+## Modular clocks and empty positions
+
+**KNOWN.** In the discrete formulation, a unit multiplier permutes the residues of the speeds modulo a chosen integer. A passing multiplier yields a rational lonely time. Perarnau and Serra give the precise formula in §3.1, discuss prime filtering in §6.5, and list simple sufficient divisibility conditions in §7.1. The common grid clock and its multiplier are established tools. The new question in this study asks which observers can be certified from pairs of empty positions on a particular prime grid and how to repair a missed observer using the actual speeds. [Perarnau and Serra, survey v3, 2025](https://arxiv.org/html/2409.20160v3#S3.SS1)
+
+The relevant sumset bounds also have classical origins. For nonempty subsets of a prime field, Cauchy–Davenport bounds $|A+B|$ below by $\min(p,|A|+|B|-1)$. When both sets contain at least two elements and equality holds at a sumset size at most $p-2$, Vosper's theorem identifies arithmetic progressions with a common difference. These results constrain the set of midpoints of holes once the observer condition has been translated into a sumset. [Vosper, 1956](https://doi.org/10.1112/jlms/s1-31.2.200) · [Tao and Vu, *Additive Combinatorics*, Theorem 5.9](https://www.cs.umd.edu/~gasarch/COURSES/752/S25/BOOKS/AddComb.pdf)
+
+## Spectral weights and relations
+
+**KNOWN precedent.** Gonçalves and Ramos construct speed-dependent trigonometric polynomials with sign restrictions. Theorem 1 gives upper and lower bounds on the maximum clearance. Positive trigonometric weights and optimization over them therefore have a direct Lonely Runner precedent. [Gonçalves and Ramos, Theorem 1](https://arxiv.org/html/2010.02271v2) · [Journal article](https://doi.org/10.1007/s00574-021-00272-7)
+
+Bedert uses the very product $\prod_v (1-\cos(2\pi vt))$ and expands it over signed sums of speeds. For a dissociated set, the constant coefficient is one, and the same holds after any one speed is removed. The proof integrates each runner's obstruction against that product. Since $|1-e^{2\pi i vt}|^2=2(1-\cos(2\pi vt))$, the exponent-one weight in the present experiment is Bedert's weight up to a constant. Our test measures the exact squared coefficient sums for the chosen powers and their one-speed deletions on the specified inputs. [Bedert, v1, 2025, proof of Lemma 4.1 and equation (13)](https://arxiv.org/html/2511.16636v1)
+
+Short relations among speeds are also known to be consequential. In a November 2026 preprint, Beck and Everett's Theorem 2 states that a tight instance or counterexample must have an integer relation with odd coefficient sum and $\ell^1$ norm at most $2k+3$. This is a necessary condition, leaving the task of producing a witness when such a relation exists. [Beck and Everett, v3, 2026](https://arxiv.org/html/2609.06259v3#S2)
+
+## Arithmetic of blocking intervals
+
+**KNOWN.** A speed $v$ blocks a neighborhood of each rational meeting $a/v$. Its half-width is $1/(Nv)$. Use the open interval when the desired clearance is *at least* $1/N$. Tao describes the circle-cover formulation and applies harmonic and additive methods to it. The project had already examined exact handoffs, their failures and the distinction between physical phase and translated coordinates. The question here concerns the information needed to realize a whole chain of individually admissible handoffs. [Tao, 2017](https://terrytao.wordpress.com/2017/01/10/some-remarks-on-the-lonely-runner-conjecture/) · [Earlier project handoff experiment](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/c8a287f52ef0066d2ba6247094bdeba023825081/notes/BLOCKING_CHAINS.md) · [Earlier project survey of representations](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/c8a287f52ef0066d2ba6247094bdeba023825081/notes/DOMAIN_CONNECTIONS.md)
+
+Hu and Jing's October 2026 preprint treats both common-center and distinct-center overlaps. At a common rational center it keeps the widest blocking interval, belonging to the slowest speed that meets there. Its dilation argument tracks how multiplicity changes with radius. It reports a universal lower bound $(1+c)/(2k)$ for some absolute $c>0$, short of the full $1/(k+1)$ conjecture. Thus neither common-center simplification nor overlap multiplicity by itself is a new formulation. [Hu and Jing, v1, §§2–4](https://arxiv.org/html/2610.23790v1)
+
+## Scope of this investigation
+
+**OPEN.** The general bound remains open. Allikvere's September 2026 preprint, for example, reports computer-assisted proofs for fourteen and fifteen total runners by combining projected-lattice bounds, prior smaller cases and modular lifting. It would take an argument for every primitive speed set at a fixed count to claim a new count, and a uniform argument to establish the general conjecture. This source comparison does not audit those computations or establish publication priority for a component of this study. [Allikvere, v2, 2026](https://arxiv.org/abs/2609.02604v2)
+
+Zhang also locates the openings created by deleting a speed from a consecutive baseline. In that paper the baseline is $1,\ldots,n-1$ at the strict target $>1/n$; Propositions 2.5 and 2.6 count and locate components near reduced fractions of denominator $r$. The winding note uses $1,\ldots,N$ minus one speed at the closed target $\ge1/N$. Their related component patterns and the earlier deletion-value results cited by Zhang make priority claims inappropriate. [Zhang, v3, §§2.2–2.3](https://arxiv.org/html/2608.13599v3#S2.SS2)
