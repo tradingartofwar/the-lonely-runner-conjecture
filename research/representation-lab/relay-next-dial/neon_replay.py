@@ -112,6 +112,10 @@ def development_controls():
         intervals = feasible_intervals(speeds, h)
         assert [(max(p, a), min(end, b)) for a, b in intervals if a <= end and p <= b] == expected
         assert tuple(clearance(speeds, t) for t in (F(2, 7), F(4, 13))) == other
+        dense = (F(4, 13), F(1, 2))
+        sparse = (F(4, 13), F(4, 11)) if v == 67 else (F(3, 11), F(1, 3))
+        expected_gaps = (F(4, 13), 0, F(4, 13), F(3, 11)) if v == 67 else (F(2, 13), 0, F(3, 11), F(1, 3))
+        assert tuple(clearance(speeds, t) for t in (*dense, *sparse)) == expected_gaps
     speeds, n = (1, 6, 13, 25, 35), 6
     intervals = feasible_intervals(speeds, F(1, n))
     isolated = {a for a, b in intervals if a == b}
