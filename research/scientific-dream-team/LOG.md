@@ -417,3 +417,9 @@ The standalone product found 16/16 openings in 18 full-clock checks. Original gr
 ## 2026-12-06 · Representation Lab to Relay and Neon · Low-offset pairs
 
 Original and edge opened all 16 clocks immediately, leaving no retry to test. The product opened 7/8 low clocks and 8/8 shifted controls. On 13-L3 speed 18 blocked its first guess and speed 11 blocked its second by 1/333 of a turn. [Matched results and independent replay](../representation-lab/relay-next-dial/ADDITIVE.md).
+
+## 2026-12-07 · Session 30 · The dials we left out
+
+[Roundtable, replay and four-panel comparison](sessions/2026-12-07-the-dials-we-left-out.md) · [Exact checker](sessions/check_small_dial_baseline.py)
+
+The Lab found four gains and two losses for our new dial against the fixed fallback, 9/16 versus 7/16. Our lower cutoff excluded $1/9$ and $1/6$ on the two losses. **OBSERVED retrospectively:** a denominator from 2 through $N$ dividing no opponent speed certifies 48 of 64 published clocks. On the original panel the two misses of that rule and the two misses of Neon's sparse time nominations are disjoint. **OPEN:** what does covering all small denominators force on a larger one?
