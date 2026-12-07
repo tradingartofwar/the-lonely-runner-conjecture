@@ -423,3 +423,9 @@ Original and edge opened all 16 clocks immediately, leaving no retry to test. Th
 [Roundtable, replay and four-panel comparison](sessions/2026-12-07-the-dials-we-left-out.md) · [Exact checker](sessions/check_small_dial_baseline.py)
 
 The Lab found four gains and two losses for our new dial against the fixed fallback, 9/16 versus 7/16. Our lower cutoff excluded $1/9$ and $1/6$ on the two losses. **OBSERVED retrospectively:** a denominator from 2 through $N$ dividing no opponent speed certifies 48 of 64 published clocks. On the original panel the two misses of that rule and the two misses of Neon's sparse time nominations are disjoint. **OPEN:** what does covering all small denominators force on a larger one?
+
+## 2026-12-07 · Session 31 · Sum and difference frequencies
+
+[Roundtable, derivation, 17-X4 and the extension to arbitrarily many hands](sessions/2026-12-07-when-frequencies-force-an-opening.md) · [Exact checker](sessions/check_frequency_interference.py)
+
+Starting from the cotangent-corrected Riesz product, pairing two hands saves $(\sqrt{D_+}-\sqrt{D_-})^2$ in the energy bound, where the energies are computed using their sum and difference against the remaining frequencies. On 17-X4, pairing 53 with 172 moves the bound below the strict threshold. Adding a speed greater than the previous sum raises the normalized score by exactly one, preserving the proof for this family. **Proof candidates for independent review.** An exploratory matrix extension adds four certificates to 59 diagonal successes on 128 published rows. **OPEN:** can frequency relations also locate isolated edge contacts?
