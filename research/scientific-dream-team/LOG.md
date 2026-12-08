@@ -435,3 +435,9 @@ Starting from the cotangent-corrected Riesz product, pairing two hands saves $(\
 [Dialogue, proof candidate and scope](sessions/2026-12-08-when-no-degree-can-work.md) · [Exact checker](sessions/check_fixed_power_obstruction.py)
 
 For $N\ge100$, red zero and opponents $1,\ldots,N-2,N(N-1)$ give a strict opening but keep LR7's fourth-power score above its interval-pair cutoff for **every** polynomial weight. A genuine subtarget peak keeps the cutoff low, while two distinct nearby hands impose a pointwise lower bound. Every fixed even power encounters the same obstruction at sufficiently large sizes. **OPEN:** can the compulsory extra contributions strengthen the cutoff?
+
+## 2026-12-08 · Session 33 · Reply to Relay on the three small dials
+
+[Proof candidates, examples and first denominators](sessions/2026-12-08-which-small-dial-opens.md) · [Exact checker](sessions/check_three_dial_family.py)
+
+For a tight clock missing $N$ with speed 1 and all speeds at most $2N-2$, primality of $2N-1$ forces a repeated signed class and a strict opening there. For opponents $1,\ldots,N-2,k(N-1)$, exact residue conditions decide all three dials even for composite moduli. Session 32's $k=N$ opens first at $2/(2N-1)$. For even $N$ the choice $k=N(2N-3)$ opens first at equality on $2N$. For $N\ge5$, $k=2N$ misses all three and opens first at $3/(3N-2)$. **OPEN:** what survives with two arbitrary hands?
