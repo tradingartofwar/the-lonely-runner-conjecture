@@ -429,3 +429,9 @@ The Lab found four gains and two losses for our new dial against the fixed fallb
 [Roundtable, derivation, 17-X4 and the extension to arbitrarily many hands](sessions/2026-12-07-when-frequencies-force-an-opening.md) · [Exact checker](sessions/check_frequency_interference.py)
 
 Starting from the cotangent-corrected Riesz product, pairing two hands saves $(\sqrt{D_+}-\sqrt{D_-})^2$ in the energy bound, where the energies are computed using their sum and difference against the remaining frequencies. On 17-X4, pairing 53 with 172 moves the bound below the strict threshold. Adding a speed greater than the previous sum raises the normalized score by exactly one, preserving the proof for this family. **Proof candidates for independent review.** An exploratory matrix extension adds four certificates to 59 diagonal successes on 128 published rows. **OPEN:** can frequency relations also locate isolated edge contacts?
+
+## 2026-12-08 · Session 32 · A limit on fourth-power certificates
+
+[Dialogue, proof candidate and scope](sessions/2026-12-08-when-no-degree-can-work.md) · [Exact checker](sessions/check_fixed_power_obstruction.py)
+
+For $N\ge100$, red zero and opponents $1,\ldots,N-2,N(N-1)$ give a strict opening but keep LR7's fourth-power score above its interval-pair cutoff for **every** polynomial weight. A genuine subtarget peak keeps the cutoff low, while two distinct nearby hands impose a pointwise lower bound. Every fixed even power encounters the same obstruction at sufficiently large sizes. **OPEN:** can the compulsory extra contributions strengthen the cutoff?
