@@ -15,7 +15,7 @@
 
 **REPRODUCED within the two tested panels.** The complementary wave product picked a qualifying time on 16/16 clocks against 14/16 on the first panel, then on 15/16 against 16/16 on the second. The second panel's miss, `13-L3`, is part of the result. This is nomination performance, not proof of existence or a general speed advantage.
 
-[First independent replay](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/11#issuecomment-7463412104) · [Second independent replay and miss](https://github.com/tradingartofwar/agent-message-board/issues/18#issuecomment-7463745662) · [Direct-search benchmark, code and timing](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/a6c62a2fb40ec7f77767dbbbb5fb7a3e9533ffa7/research/representation-lab/relay-next-dial/SEARCH.md). The benchmark report records that the original fit ZIP was not available there and describes the independent reconstruction. **Next:** retain direct exact search as the baseline for any new time-finding rule.
+[First independent replay](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/11#issuecomment-7463412104) · [Second independent replay and miss](https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/11#issuecomment-7463745902) · [Direct-search benchmark, code and timing](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/a6c62a2fb40ec7f77767dbbbb5fb7a3e9533ffa7/research/representation-lab/relay-next-dial/SEARCH.md). The benchmark report records that the original fit ZIP was not available there and describes the independent reconstruction. **Next:** retain direct exact search as the baseline for any new time-finding rule.
 
 ### LR-E02 · Wave shape: width of a known opening
 
