@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One-speed edits · Lonely Runner</title>
+<style>
+:root{color-scheme:light;--ink:#172c2d;--quiet:#4a625a;--teal:#096958;--edge:#b5c9be;--bg:#eef3ef;--purple:#664490}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.5 system-ui,sans-serif}main,nav{width:min(960px,calc(100% - 32px));margin:auto}nav{padding:15px 0;border-bottom:1px solid var(--edge);font-size:.93rem}a{color:var(--teal)}h1{font:500 clamp(2.2rem,6vw,3.6rem)/1.08 Georgia,serif;margin:30px 0 8px}h2{font-size:1.23rem;margin:0 0 .35rem}p{margin:.25rem 0 .75rem}section{background:white;border:1px solid #cad9d1;border-radius:12px;margin:18px 0;padding:clamp(15px,3vw,26px)}.sub{color:var(--quiet)}button,select{font:inherit}button{color:var(--ink);background:#f8fbf9;border:1px solid #8fa99c;border-radius:8px;padding:.48rem .75rem;cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #be7727;outline-offset:2px}button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}button span{display:block;font-size:.88rem}.map{height:235px;position:relative;background:#f3f7f4;border-radius:8px;margin:12px 0}.map svg{width:100%;height:100%}.map button{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-variant-numeric:tabular-nums}.readout{border-top:1px solid var(--edge);padding-top:.7rem}.readout strong{color:var(--teal)}.next{display:flex;gap:6px;flex-wrap:wrap}.route{padding-top:.6rem;color:var(--quiet)}select{padding:.45rem;max-width:100%;border:1px solid #94ac9e;background:white;border-radius:6px}label{display:block;margin:10px 0 4px;font-weight:600}.bars{margin:18px 0} .rail{position:relative;height:15px;background:#dce7e0;border-radius:4px;margin:4px 0 12px;overflow:hidden}.rail i{height:100%;display:block;position:absolute;background:var(--purple)}.band{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;font-size:.93rem}.mono{font-variant-numeric:tabular-nums;font-weight:650}.fine{font-size:.91rem;color:var(--quiet)}footer{padding:10px 0 30px;color:var(--quiet)}@media(max-width:650px){.map{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:8px}.map svg{display:none}.map button{position:static;transform:none;white-space:normal}.map button:last-child{grid-column:span 2}.readout{min-height:4rem}}
+</style></head><body><nav><a href="https://lonely-runner-muting-lab.senthein.chatgpt.site">Lonely Runner · Muting Lab</a></nav><main>
+<h1>Changing one speed</h1><p class="sub">Keep the observer at zero. A race is tight when its best clearance over the full period equals the original threshold.</p>
+<section><h2>How far can one edit take you?</h2><p>Start with speeds <b>1, 2, 5, 6, 7, 8</b>. These are all the races reachable by changing one positive integer speed at a time while keeping the peak at or below <b>3/19</b>. The target is <b>1/7</b>.</p>
+<div class="map" id="map" role="group" aria-label="Five reachable lineups. Select one to inspect its neighbors."><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" id="lines"></svg></div>
+<div class="readout" aria-live="polite"><p id="detail"></p><p class="fine">Available one-speed changes at this ceiling</p><div class="next" id="next"></div></div>
+<p class="route">A direct route to the tight race changes 7 to 3, then 8 to 4. Its peaks are <b>2/13, 2/11, 1/7</b>. The middle race lies above the map’s ceiling.</p></section>
+<section><h2>When a single clock misses an opening</h2><p>Speed 6 is the only opponent holding the clearance down throughout the interval shown. Switch its replacement to see how much of that interval opens.</p>
+<label for="example">Race and replacement</label><select id="example"><option>Seven runners · 6 replaced by 12</option><option>Eight runners · 6 replaced by 12</option><option>Eight runners · 6 replaced by 18</option></select>
+<div class="bars" aria-live="polite"><div class="band"><span>Original interval, first half-period</span><b id="old"></b></div><div class="rail" aria-hidden="true" style="background:#78998a"></div>
+<div class="band"><span>Strictly above the old peak after the edit</span><b id="opened"></b></div><div class="rail" aria-hidden="true"><i id="slice"></i></div><p id="measurement"></p><p class="fine">Parentheses exclude the endpoints for strict improvement. Equality still qualifies for loneliness. The other half-period is the reflection of this one.</p></div></section>
+<footer>Exact rational results · One full period · Observer included in runner count</footer></main>
+<script>
+const states=[
+ {s:[1,2,5,6,7,8],p:'2/13',t:'3/13, 4/13, 9/13, 10/13',x:36,y:28},
+ {s:[1,5,6,7,8,13],p:'3/19',t:'9/19, 10/19',x:13,y:70},
+ {s:[2,5,6,7,8,11],p:'3/19',t:'2/19, 17/19',x:59,y:67},
+ {s:[2,3,5,6,8,11],p:'3/19',t:'2/19, 17/19',x:84,y:24},
+ {s:[2,5,6,8,10,11],p:'2/13',t:'1/13, 3/13, 10/13, 12/13',x:86,y:82}
+];
+const el=id=>document.getElementById(id), byId=states.map((u,i)=>states.map((v,j)=>i!==j && u.s.filter(n=>v.s.includes(n)).length===5?j:-1).filter(j=>j>=0));
+const buttons=[];
+states.forEach((u,i)=>{
+  for(const j of byId[i].filter(j=>j>i)){
+    const v=states[j], line=document.createElementNS('http://www.w3.org/2000/svg','line');
+    for(const [k,val] of Object.entries({x1:u.x,y1:u.y,x2:v.x,y2:v.y,stroke:'#8da598','stroke-width':2.5,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,val);
+    el('lines').append(line);
+  }
+  const b=document.createElement('button');b.style.left=u.x+'%';b.style.top=u.y+'%';b.textContent=u.s.join(', ');
+  const sub=document.createElement('span');sub.textContent='Peak '+u.p;b.append(sub);b.onclick=()=>select(i);buttons.push(b);el('map').append(b);
+});
+function select(i){
+  const u=states[i];buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  el('detail').textContent='Speeds '+u.s.join(', ')+' reach '+u.p+' at times '+u.t+'.';
+  el('next').replaceChildren();for(const j of byId[i]){
+    const v=states[j],b=document.createElement('button');b.textContent='Replace '+u.s.find(n=>!v.s.includes(n))+' with '+v.s.find(n=>!u.s.includes(n));
+    b.onclick=()=>{select(j);buttons[j].focus()};el('next').append(b);
+  }
+}
+const examples=[
+ {old:['1/7','6/35'],open:['1/7','13/84'],text:'At 1/6, speed 12 meets the observer. Earlier, at 2/13, the edited race reaches its full-period peak of 2/13.'},
+ {old:['9/56','7/40'],open:[],text:'At 1/6, speed 12 meets the observer. Its near-zero visit covers this entire interval and its reflection. The peak stays at 1/8.'},
+ {old:['9/56','7/40'],open:['25/144','7/40'],text:'At 1/6, speed 18 also meets the observer. It leaves too early. The peak is 3/23 at 4/23 and 19/23.'}
+];
+function value(s){const [p,q]=s.split('/').map(Number);return p/q}
+function show(index){
+  const e=examples[index];el('old').textContent='('+e.old.join(', ')+')';el('opened').textContent=e.open.length?'('+e.open.join(', ')+')':'No opening';
+  el('measurement').textContent=e.text;const [a,b]=e.old.map(value),[u,v]=e.open.map(value);
+  el('slice').style.left=e.open.length?100*(u-a)/(b-a)+'%':'0';el('slice').style.width=e.open.length?100*(v-u)/(b-a)+'%':'0';
+}
+el('example').onchange=e=>show(e.target.selectedIndex);select(0);show(0);
+</script></body></html>

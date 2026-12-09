@@ -1,0 +1,5 @@
+# A challenge to the two-neighbor picture
+
+Before scoring, add a test of whether a chosen runner's two adjacent gaps carry enough information to forecast its first lonely time. Compare A=(0,1,M,2M,...,(n−2)M) and B=(0,1,M+1,2M,...,(n−2)M), for n>=4 and positive multiples M of n. Before the first pass, their speed-ordered gap lists differ only by swapping the entries (M−1)t and Mt. The multiset of all gap sizes and the full time history of the two gaps adjacent to speed 0 agree over this first segment (use the same tie convention at its ends). The complete labeled and cyclically ordered shapes differ in their two interior gaps.
+
+Predict that 0 first qualifies at 1/n+1/(nM) for A and at 1/n+1/(2nM) for B. Up to 1/n speed 1 bars any earlier hit. At 1/n all the multiples reset onto the observer. The slowest remaining resetting multiple is M in A and 2M in B; in B the edited speed M+1 already has phase 1/n. Test both first times by full-period intervals for n=4..12 and M=n and 2n. Check the predicted equality at the named times and the shared unordered first-leg gap multiset. The smallest illustration is (0,1,4,8) against (0,1,5,8).

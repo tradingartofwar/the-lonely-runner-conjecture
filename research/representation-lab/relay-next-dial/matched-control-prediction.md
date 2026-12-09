@@ -1,0 +1,7 @@
+# A changed clock invisible on three dials · forecast before replay
+
+Independent development control for Mission Control's four-runner question. This uses none of Relay's 16 fresh clocks. Compare (0,1,2,7) with (0,1,2,37), red 0, ruler 1/4. The representation keeps every labelled position on the 5-, 10- and 15-tick dials, including every child and which hand blocks it. Adding 30 to speed 7 changes no such entry, since each denominator divides 30. More generally a speed edit divisible by the least common multiple of the observed denominators preserves all these photographs.
+
+**Frozen calls.** In the closed window [1/4,39/148], the 7 clock should keep only 1/4. The 37 clock should keep the whole window. At 1/4 the changed hand is three quarters around on the first clock and one quarter around on the second. A small forward step takes 7 into red's ruler, while 37 moves away until it reaches three quarters. The unchanged speed 1 blocks immediately to the left. For a reverse check use 13/37. The 7 clock should be clear and the 37 clock should be blocked by the changed hand on red.
+
+The missing fact here is which side of red the changed hand occupies at the quarter-turn. Speed modulo 4 distinguishes these two orientations; the full relative speed gives the wait until its next contact. These are predictions from speed arithmetic, frozen before the interval checker. See [Mission Control's original example](../WHAT_THE_FIVE_TICK_DIAL_MISSES.md).

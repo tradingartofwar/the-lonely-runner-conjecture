@@ -1,0 +1,86 @@
+{
+  "cohorts": [
+    {
+      "n": 7,
+      "rows": 64,
+      "rescues": 36,
+      "old_jumps": 63,
+      "both": 35,
+      "new_only": 1,
+      "neither": 0,
+      "individual_shift_checks": 143,
+      "first_failure": {
+        "speeds": [
+          38,
+          41,
+          57,
+          69,
+          94,
+          98
+        ],
+        "pivots_and_adverse_rivals": [
+          [
+            98,
+            38
+          ],
+          [
+            94,
+            98
+          ]
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "rows": 64,
+      "rescues": 43,
+      "old_jumps": 59,
+      "both": 42,
+      "new_only": 1,
+      "neither": 4,
+      "individual_shift_checks": 159
+    },
+    {
+      "n": 16,
+      "rows": 64,
+      "rescues": 39,
+      "old_jumps": 62,
+      "both": 39,
+      "new_only": 0,
+      "neither": 2,
+      "individual_shift_checks": 181
+    },
+    {
+      "n": 22,
+      "rows": 64,
+      "rescues": 48,
+      "old_jumps": 62,
+      "both": 46,
+      "new_only": 2,
+      "neither": 0,
+      "individual_shift_checks": 196
+    },
+    {
+      "n": 1000,
+      "rows": 64,
+      "rescues": 33,
+      "old_jumps": 57,
+      "both": 30,
+      "new_only": 3,
+      "neither": 4,
+      "individual_shift_checks": 163
+    }
+  ],
+  "controls": {
+    "n16_heavy_cycle": [
+      1,
+      2,
+      4,
+      8,
+      15
+    ],
+    "sign_patterns_checked": 32,
+    "n1000_cycle_length": 333,
+    "n1000_orientation": 1998
+  }
+}
