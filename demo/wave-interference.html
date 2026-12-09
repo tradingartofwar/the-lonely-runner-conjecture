@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lonely Runner · When the waves cancel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#172c37;font:16px/1.48 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:32px 24px}header{font-size:12px;font-weight:750;letter-spacing:2px;color:#176657}h1{font:normal clamp(30px,4.6vw,48px)/1.08 Georgia,serif;letter-spacing:-1px;margin:12px 0}p{margin:8px 0 16px;max-width:810px}nav,.row,.key{display:flex;gap:8px;flex-wrap:wrap;align-items:center}button{border:1px solid #b1c4c6;background:white;color:#193443;cursor:pointer;border-radius:9px;font:600 14px system-ui;padding:10px 13px}button[aria-pressed=true]{background:#143d4a;color:white;border-color:#143d4a}section{background:white;border:1px solid #d9dfdb;border-radius:18px;margin:16px 0;padding:20px}.row{justify-content:space-between}#status{padding:6px 13px;border-radius:8px;font-size:15px;font-weight:650}#time{font:600 21px system-ui;font-variant-numeric:tabular-nums}.fig{display:grid;grid-template-columns:28% 72%;align-items:center;margin:8px 0}svg{display:block;width:100%;overflow:visible}.key{justify-content:center;gap:18px;font-size:14px;font-weight:650}.key b{font-variant-numeric:tabular-nums}input{width:100%;margin:18px 0 5px;accent-color:#176657;cursor:ew-resize}.scale{display:flex;justify-content:space-between;font-size:12px;color:#475e67}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.stat{padding:12px;background:#f1f5f6;border-radius:9px;font-size:14px}.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}#detail{border-left:3px solid #187663;padding-left:16px;font-size:17px;min-height:3em}footer{font-size:14px;color:#48616d}a{color:#176657}@media(max-width:680px){main{padding:18px 12px}section{padding:12px}.fig{grid-template-columns:1fr}.fig svg:first-child{max-width:195px;margin:auto}.key{gap:8px;font-size:12px}button{font-size:13px;padding:8px}#status{font-size:13px}.stat{font-size:13px}#time{font-size:16px}}
+</style>
+<main><header>MISSION CONTROL &nbsp; / &nbsp; LONELY RUNNER</header>
+<h1>When the waves cancel, is red alone?</h1>
+<p>Ride along with red. Each other runner casts a shadow on the horizontal axis. A runner on the right half of the track is too close. On the dividing line, the runner is exactly a quarter lap away and counts as clear.</p>
+<nav aria-label="Examples"><button data-v="3" data-t="120">1/8 · Cancellation</button><button data-v="3" data-t="240">1/4 · Handoff</button><button data-v="8" data-t="320">1/3 · Wider opening</button></nav>
+<section><div class="row"><span id="time"></span><span id="status"></span></div>
+<div class="fig"><svg id="ring" viewBox="0 0 250 245" role="img" aria-label="Runner positions relative to red"></svg><svg id="graph" viewBox="0 0 660 252" role="img" aria-label="Three shadows over the first half period. The shaded upper half means a runner is too close."></svg></div>
+<div class="key" id="key"></div>
+<input aria-label="Time in first half period" type="range" min="0" max="480" value="120" step="1" id="slider"><div class="scale"><span>Start</span><span>1/4</span><span>1/2 period</span></div>
+<div class="stats"><div class="stat"><span id="sumlabel"></span><b id="sum"></b></div><div class="stat">Highest of all three shadows<b id="highest"></b></div></div>
+</section>
+<p id="detail" aria-live="polite"></p>
+<footer>Drag the time slider or use the arrow keys. The third example replaces speed 3 with speed 8. The graph shows half a period, with the other half reflected. Values are rounded for display. The two-shadow sum illustrates cancellation. Our research uses a separate fitted score to predict promising times. <a href="https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/01c47bd089d7be80bed128992597de58c8ac263f/notes/RUNNERS_AS_WAVES.md">Research notes ↗</a></footer></main>
+<script>
+const el=id=>document.getElementById(id),colors=['#1961ad','#a85b00','#7544aa'],tau=Math.PI*2,s=el('slider'),gcd=(a,b)=>b?gcd(b,a%b):a,fmt=x=>Math.abs(x)<1e-9?'0':(x>0?'+':'−')+Math.abs(x).toFixed(3);
+let v=3;const text=(x,y,l,c='#50636c',size=14)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+size+'" fill="'+c+'">'+l+'</text>';
+function draw(){
+let n=+s.value,t=n/960,d=gcd(n,960),vs=[1,2,v],a=vs.map(k=>Math.cos(tau*k*t)),bad=vs.filter(k=>Math.min(k*n%960,960-k*n%960)<240),clear=!bad.length;
+el('time').textContent='Time  '+(n?n/d+'/'+960/d:'0');s.setAttribute('aria-valuetext',el('time').textContent);
+let status=el('status');status.textContent=clear?'Red has room':'Too close · '+bad.join(', ');status.style.background=clear?'#d9f3e8':'#fce7e1';status.style.color=clear?'#105c46':'#9e362b';
+let ring='<path d="M120 22 A95 95 0 0 1 120 212Z" fill="#fff0ec"/><circle cx="120" cy="117" r="95" fill="none" stroke="#8aabb1" stroke-width="2"/><path d="M120 15V219 M25 117H215" stroke="#9eafb5" stroke-dasharray="4 3"/><circle cx="215" cy="117" r="7" fill="#d03a39"/>'+text(234,102,'red','#ba342e',13);
+let graph='<rect x="37" y="24" width="600" height="95" fill="#fff0ec"/>'+text(337,15,'Above zero · too close','#924234',15);
+let X=m=>37+m*1.25,Y=z=>119-95*z;
+for(let i=0;i<=4;i++){let x=X(i*120);graph+='<path d="M'+x+' 24V214" stroke="#d7dfe0" />'+text(x,238,['0','1/8','1/4','3/8','1/2'][i],undefined,16)}
+for(let z of [-1,0,1])graph+='<path d="M37 '+Y(z)+'h600" stroke="'+(z?'#d7dfe0':'#314857')+'" />'+text(16,Y(z)+5,z==1?'+1':z);
+if(v==8)graph+='<rect x="'+X(270)+'" y="24" width="75" height="190" fill="#008767" opacity=".10"/>';
+else graph+='<circle cx="337" cy="119" r="10" fill="none" stroke="#16755a" stroke-width="2"/>';
+graph+='<path d="M'+X(n)+' 22V216" stroke="#202b35" stroke-dasharray="4 3" stroke-width="1.7"/>';
+let markers='',groups=new Map();
+vs.forEach((k,i)=>{let path='';for(let m=0;m<=480;m++)path+=(m?' L':'M')+X(m)+' '+Y(Math.cos(tau*k*m/960)).toFixed(3);graph+='<path d="'+path+'" stroke="'+colors[i]+'" stroke-width="2.7" fill="none"/>';markers+='<circle cx="'+X(n)+'" cy="'+Y(a[i])+'" r="'+(7-i)+'" fill="'+colors[i]+'" stroke="white" stroke-width="1.5"/>';let q=k*n%960;if(!groups.has(q))groups.set(q,[]);groups.get(q).push(i)});
+for(let [q,ids] of groups){let u=tau*q/960,co=Math.cos(u),si=Math.sin(u),x=120+95*co,y=117-95*si;ring+='<path d="M'+x+' '+y+'V117" stroke="'+colors[ids[0]]+'" opacity=".55" stroke-dasharray="3 3"/>';ids.forEach((i,j)=>{let off=(j-(ids.length-1)/2)*14;ring+='<circle cx="'+(x+off*si)+'" cy="'+(y+off*co)+'" r="6.5" stroke="white" stroke-width="1.3" fill="'+colors[i]+'"/>'});ring+=text(120+74*co,122-74*si,ids.map(i=>vs[i]).join('·'),'#172c37',14)}
+el('ring').innerHTML=ring;el('graph').innerHTML=graph+markers;el('key').innerHTML=vs.map((k,i)=>'<b style="color:'+colors[i]+'">Speed '+k+' &nbsp; '+fmt(a[i])+'</b>').join('');el('sumlabel').textContent='Sum of shadows at speeds 1 and '+v;el('sum').textContent=fmt(a[0]+a[2]);el('highest').textContent=fmt(Math.max(...a));
+el('detail').textContent=v===3&&n===120?'The blue and purple shadows cancel exactly. Blue is still only an eighth of a lap from red. A sum of zero can hide a blocker.':v===3&&n===240?'The same sum of zero, but now both runners are on the boundary. Blue leaves as purple enters. Move one tick in either direction and the opening disappears.':v===8&&n>=270&&n<=330?'With speed 8, red has room throughout the green band from 9/32 to 11/32. At 1/3 all three shadows equal −0.5. The opening survives a small change in time.':clear?'All three runners are at least a quarter lap away.':'At least one shadow is above zero. Even a strongly negative shadow from another runner cannot clear that blocker.';
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v&&+b.dataset.t===n))}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{v=+b.dataset.v;s.value=b.dataset.t;draw()});s.oninput=draw;draw();
+</script></html>
