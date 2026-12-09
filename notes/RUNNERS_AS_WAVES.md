@@ -18,6 +18,8 @@ Just before the crossing, speed 1 is too close. Just after it, speed 3 is too cl
 
 Replace speed 3 with speed 8. Take a photograph every fifth of a period. The faster runner has made exactly one extra lap between photographs, so every labelled photograph still matches. Yet on this second clock red has a whole interval of room from 9/32 to 11/32. [Compare the two clocks over a full period.](https://github.com/tradingartofwar/the-lonely-runner-conjecture/blob/32986c718cb05826b070784ea953c6c7e4e2a1c6/research/representation-lab/WHEN_ALL_THE_WAVES_ARE_LOW.md)
 
+[Download the interactive example](../demo/wave-interference.html) and open it in a browser. At 1/8 two shadows cancel while one runner still blocks red. At 1/4 the same sum accompanies an exact opening. Switch the last speed to 8 to explore the interval around 1/3.
+
 ## A second use for waves
 
 The curves above describe where the runners are. We can also **build a wave that tells us where to look**. These two kinds of wave have opposite reading instructions. Each runner’s shadow must stay low enough. A high peak in the constructed score earns a closer look.
