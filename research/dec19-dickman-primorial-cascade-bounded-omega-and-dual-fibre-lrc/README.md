@@ -1,4 +1,4 @@
-# PR #120 — Universal Dickman–Primorial Limit, All-Height Bounded-$\omega$ Closure, & Dual-Inverse Fixed-Set Fibre Reduction
+# PR #121 — Universal Dickman–Primorial Limit, All-Height Bounded-$\omega$ Closure, & Dual-Inverse Fixed-Set Fibre Reduction
 
 - **Status:** Analytic theorems and corollaries are **HYPOTHESIS** (proof candidates pending independent human review); all 6 pure-`int`/`Fraction` checks are **REPRODUCED** / **OBSERVED**; single-fibre simultaneous-surjection impossibility is **DISPROVEN** (Theorem 3).
 - **Main note:** [`DICKMAN_PRIMORIAL_CASCADE_BOUNDED_OMEGA_AND_DUAL_FIBRE_LRC.md`](DICKMAN_PRIMORIAL_CASCADE_BOUNDED_OMEGA_AND_DUAL_FIBRE_LRC.md)

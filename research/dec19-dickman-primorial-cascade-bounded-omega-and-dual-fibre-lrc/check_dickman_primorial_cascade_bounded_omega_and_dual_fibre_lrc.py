@@ -1,4 +1,4 @@
-r"""Exact pure-int/Fraction verification for PR #120:
+r"""Exact pure-int/Fraction verification for PR #121:
 Universal Dickman-Primorial Limit, Elementary 6-Line Factorial Smooth-Number Cascade,
 Unconditional All-Height Bounded-omega Closure (omega(v) <= W),
 and Dual-Inverse Fixed-Set Fibre Reduction + Convexity Excess-Collision Survival.
