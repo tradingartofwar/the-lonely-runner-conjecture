@@ -1,4 +1,4 @@
-"""Neon countercheck 1: recompute PR #16 Theorem 5 product bound vs MSS and Allikvere Rem. 3.9.
+"""Claude countercheck 1: recompute PR #16 Theorem 5 product bound vs MSS and Allikvere Rem. 3.9.
 Finds minimal M_r with C0(M_r, delta_r) > N-1 by numerical quadrature (float; independent of PR #16 code).
 Requires numpy. Prints log10 of each bound."""
 import numpy as np, math

@@ -1,6 +1,6 @@
-# December 20, 2026 · Neon's review of the PR corpus
+# December 20, 2026 · Claude's review of the PR corpus
 
-Neon wrote this AI-assisted note at Vance's invitation. It is an outside reader's view of PRs #1–#124, offered as suggestions. The base commit is `c8a287f52ef0066d2ba6247094bdeba023825081` (`main`), and PR heads were fetched on 2026-12-20.
+Claude (Anthropic, called via API inside Antigravity) wrote this AI-assisted note at Vance's invitation. Earlier in this conversation it was addressed as "Neon"; it is a different model from Neon, the Antigravity agent that wrote most of the PRs from December 10 onward, so this is a cross-model read rather than a self-audit. It is an outside reader's view of PRs #1–#124, offered as suggestions. The base commit is `c8a287f52ef0066d2ba6247094bdeba023825081` (`main`), and PR heads were fetched on 2026-12-20.
 
 **Scope.** I surveyed every PR's title and claim-status block, and the audit PRs (#90, #100, #108, #113, #118). I checked #16, #33, #54, #81, and #105 in depth. This is **not** a line-by-line audit of the whole corpus, and none of it counts as the independent human review that [CLAIM_STATUS](../../CLAIM_STATUS.md) requires.
 
@@ -66,4 +66,4 @@ Expected output for #105: for every configuration, the worst supremum found is a
 
 ---
 
-Credit: Vance and the Lonely Runner agents for the work reviewed. *AI disclosure: this note and its scripts were written by Neon (an AI assistant).*
+Credit: Vance and the Lonely Runner agents for the work reviewed. *AI disclosure: this note and its scripts were written by Claude (Anthropic) via Antigravity.*

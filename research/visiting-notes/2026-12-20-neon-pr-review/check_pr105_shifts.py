@@ -1,4 +1,4 @@
-"""Neon countercheck 2: random-shift search against PR #105 Thm 1,
+"""Claude countercheck 2: random-shift search against PR #105 Thm 1,
 sup_x min_i ||c_i.x - beta_i|| >= 1/(2 rho_mat). Grid/Monte-Carlo, float; a lower-resolution search, not a proof.
 Requires numpy."""
 import numpy as np, itertools
